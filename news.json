@@ -1,0 +1,2540 @@
+{
+ "generated_at": "2026-12-05T11:09:30Z",
+ "version": 1,
+ "stories": [
+  {
+   "id": "4dd97e378263fe7980c1b4d6745df8fb357aba5f",
+   "title": "Nvidia CEO grilled over chip smuggling, alleged spy ties and national security",
+   "url": "https://www.pbs.org/newshour/show/nvidia-ceo-grilled-over-chip-smuggling-alleged-spy-ties-and-national-security",
+   "outlet": "pbs.org",
+   "published_at": "2026-12-05T10:30:00Z",
+   "image": "https://d3i6fh83elv35t.cloudfront.net/static/2026/12/hotseat-1024x683.jpg",
+   "description": "In a combative hearing on Capitol Hill, lawmakers doggedly questioned Nvidia CEO Jensen Huang, accusing him of lying about his knowledge of chip smuggling to China and his affair with an alleged spy. The first public congressional appearance for Huang left Democrats and Republicans suspicious of his testimony and underscored the stakes for American national security. Lisa Desjardins reports.",
+   "topic": "tech",
+   "kind": "original_reporting",
+   "score": 21.16,
+   "newsworthiness": 5,
+   "relevance": 5,
+   "outlet_count": 166,
+   "also_reported_by": [
+    {
+     "outlet": "thehill.com",
+     "url": "https://thehill.com/policy/technology/6260847-nvidia-ceo-security-clearance-revoked/"
+    },
+    {
+     "outlet": "cnbc.com",
+     "url": "https://www.cnbc.com/2026/12/04/jensen-huang-nvidia-testimony-congress-intelligence.html"
+    },
+    {
+     "outlet": "nytimes.com",
+     "url": "https://www.nytimes.com/2026/12/04/us/jensen-huang-nvidia-hearing-tech-leaders.html"
+    },
+    {
+     "outlet": "cbsnews.com",
+     "url": "https://www.cbsnews.com/news/jensen-huang-transcript-release/"
+    },
+    {
+     "outlet": "hindustantimes.com",
+     "url": "https://www.hindustantimes.com/world-news/us-news/jensen-huang-testimony-row-what-musk-lutnick-trump-and-other-us-lawmakers-said-101796456924189.html"
+    },
+    {
+     "outlet": "japantimes.co.jp",
+     "url": "https://www.japantimes.co.jp/business/2026/12/05/tech/nvidia-chief-affair-closed-hearing/"
+    },
+    {
+     "outlet": "nbcnews.com",
+     "url": "https://www.nbcnews.com/politics/national-security/jensen-huang-lost-security-clearance-unlikely-get-back-chris-wright-rcna612905"
+    },
+    {
+     "outlet": "aljazeera.com",
+     "url": "https://www.aljazeera.com/news/2026/12/5/nvidia-ceo-accused-of-willful-blindness-after-transcript-released?traffic_source=rss"
+    },
+    {
+     "outlet": "abc.net.au",
+     "url": "https://www.abc.net.au/news/2026-12-05/nvidia-jensen-huang-could-not-recall-answers-hundreds-of-times/107465604"
+    },
+    {
+     "outlet": "northsomersettimes.co.uk",
+     "url": "https://www.northsomersettimes.co.uk/news/national/26791518.nvidia-boss-says-i-dont-know-120-times-closed-door-interview/"
+    }
+   ]
+  },
+  {
+   "id": "01f2db38bd4608fb966b605bd4d9d9cf633e9b65",
+   "title": "Live: At least four killed in Kyiv by Russian daytime strikes",
+   "url": "https://www.france24.com/en/europe/20261201-live-zelensky-meets-us-forces-chief-in-europe-warns-of-new-russian-strikes",
+   "outlet": "france24.com",
+   "published_at": "2026-12-05T10:30:00Z",
+   "image": "https://s.france24.com/media/display/9afc1956-ed72-11f1-96bc-f9cf020caef6/w:1024/p:16x9/2026-12-01T090832Z-2078883297-RC2WYOAQAQ9Z-RTRMADP-3-UKRAINE-CRISIS-ATTACK-KYIV.jpg",
+   "description": "Russian strikes on Ukraine's capital Kyiv on Tuesday killed at least four people and wounded 20, Ukrainian officials said.  Kyiv has come under increasing daytime bombardment in recent months, putting…",
+   "topic": "world",
+   "kind": "original_reporting",
+   "score": 20.19,
+   "newsworthiness": 5,
+   "relevance": 5,
+   "outlet_count": 43,
+   "also_reported_by": [
+    {
+     "outlet": "aljazeera.com",
+     "url": "https://www.aljazeera.com/news/2026/12/5/two-killed-and-at-least-11-wounded-in-russian-missile-attack-on-kyiv?traffic_source=rss"
+    },
+    {
+     "outlet": "whbl.com",
+     "url": "https://whbl.com/2026/12/05/four-killed-by-russian-attacks-on-ukraine-zelenskiy-says/"
+    },
+    {
+     "outlet": "wgauradio.com",
+     "url": "https://www.wgauradio.com/news/business/third-straight-day/XYOGV5SKRU3JZOYNORPD4ZD6CI/"
+    },
+    {
+     "outlet": "pbs.org",
+     "url": "https://www.pbs.org/newshour/world/russian-attacks-in-the-cities-of-kyiv-and-kharkiv-kill-a-total-of-14-people-ukrainian-officials-say"
+    },
+    {
+     "outlet": "watfordobserver.co.uk",
+     "url": "https://www.watfordobserver.co.uk/news/national/26783898.attacks-kyiv-kharkiv-kill-14-people-russia-intensifies-city-strikes/"
+    },
+    {
+     "outlet": "newsandstar.co.uk",
+     "url": "https://www.newsandstar.co.uk/news/national/26783898.attacks-kyiv-kharkiv-kill-14-people-russia-intensifies-city-strikes/"
+    },
+    {
+     "outlet": "theargus.co.uk",
+     "url": "https://www.theargus.co.uk/news/national/26783898.attacks-kyiv-kharkiv-kill-14-people-russia-intensifies-city-strikes/"
+    },
+    {
+     "outlet": "dunmowbroadcast.co.uk",
+     "url": "https://www.dunmowbroadcast.co.uk/news/national/26783898.attacks-kyiv-kharkiv-kill-14-people-russia-intensifies-city-strikes/"
+    },
+    {
+     "outlet": "cnbc.com",
+     "url": "https://www.cnbc.com/2026/12/03/russia-ukraine-war-kyiv-germany-embassy-uk.html"
+    },
+    {
+     "outlet": "dw.com",
+     "url": "https://www.dw.com/en/ukraine-germany-summons-russian-ambassador-over-attack-near-kyiv-embassy/live-80126045?maca=en-rss-en-all-1573-rdf"
+    }
+   ]
+  },
+  {
+   "id": "e8eb33a3450e77be0c00800338413ecb881760f2",
+   "title": "At least 30 hostages taken at Canadian-run mine in Pakistan",
+   "url": "https://www.france24.com/en/asia-pacific/20261205-at-least-30-hostages-taken-at-canadian-run-reko-diq-copper-gold-mine-in-pakistan",
+   "outlet": "france24.com",
+   "published_at": "2026-12-05T10:30:00Z",
+   "image": "https://s.france24.com/media/display/54a8d9a0-f072-11f1-8a7b-6f4f4903fd92/w:1024/p:16x9/AP2376900372177202.jpg",
+   "description": "Around 30 workers, including at least two Australians, have been taken hostage, authorities said Saturday, in what has been described as a militant attack on a Canadian-run copper and gold project. The…",
+   "topic": "world",
+   "kind": "original_reporting",
+   "score": 19.9,
+   "newsworthiness": 5,
+   "relevance": 5,
+   "outlet_count": 29,
+   "also_reported_by": [
+    {
+     "outlet": "rozanaspokesman.com",
+     "url": "https://www.rozanaspokesman.com/news/world/051226/baloch-fighters-attack-pakistans-largest-gold-mine-take-foreign-nati.html"
+    },
+    {
+     "outlet": "scmp.com",
+     "url": "https://www.scmp.com/news/asia/south-asia/article/3376945/militants-take-hostages-pakistan-mining-camp-raid-including-foreigners"
+    },
+    {
+     "outlet": "aljazeera.com",
+     "url": "https://www.aljazeera.com/news/2026/12/5/armed-fighters-take-foreign-hostages-at-pakistans-barrick-copper-gold-mine?traffic_source=rss"
+    },
+    {
+     "outlet": "samaa.tv",
+     "url": "https://www.samaa.tv/2087361573-reko-diq-attack-over-950-safely-evacuated-two-dozen-held-hostage"
+    },
+    {
+     "outlet": "pakobserver.net",
+     "url": "https://pakobserver.net/foreign-nationals-among-several-taken-hostage-in-reko-diq-camp-attack-in-chagai/"
+    },
+    {
+     "outlet": "miningmx.com",
+     "url": "http://www.miningmx.com/2026-12-05-militants-seize-hostages-at-barrick-s-pakistan-project/"
+    },
+    {
+     "outlet": "dw.com",
+     "url": "https://www.dw.com/en/pakistan-militants-storm-mining-project-and-take-foreign-hostages/a-80147501?maca=en-rss-en-all-1573-rdf"
+    },
+    {
+     "outlet": "nytimes.com",
+     "url": "https://www.nytimes.com/2026/12/04/world/asia/insurgents-pakistan-balochistan-attack-mine.html"
+    },
+    {
+     "outlet": "wgauradio.com",
+     "url": "https://www.wgauradio.com/news/world/australia-says-least/DWXV4QL6CU57RJ7DZ2MRM6SIWU/"
+    },
+    {
+     "outlet": "sitkasentinel.com",
+     "url": "http://www.sitkasentinel.com/stories/gunmen-attack-copper-and-gold-mine-in-pakistan-and-take-foreign-hostages,191008"
+    }
+   ]
+  },
+  {
+   "id": "6b959d29c911337fc0a4806ab6a013881835dfd9",
+   "title": "Russian strikes kill at least two dozen across Ukraine, damage German embassy in Kyiv",
+   "url": "https://www.france24.com/en/europe/20261202-russia-unleashes-deadly-drone-attack-on-central-kyiv",
+   "outlet": "france24.com",
+   "published_at": "2026-12-05T10:30:00Z",
+   "image": "https://s.france24.com/media/display/fe601782-ee6b-11f1-9cdd-f3f429403790/w:1024/p:16x9/2026-12-02T154241Z-907112715-RC2RZOAUCYL7-RTRMADP-3-UKRAINE-CRISIS-ATTACK-KYIV.jpg",
+   "description": "At least 24 people were killed in Russian drone and missile attacks across Ukraine on Wednesday that started a fire near the Ukrainian capital's landmark opera house and damaged the German embassy.",
+   "topic": "world",
+   "kind": "original_reporting",
+   "score": 19.56,
+   "newsworthiness": 5,
+   "relevance": 4,
+   "outlet_count": 72,
+   "also_reported_by": [
+    {
+     "outlet": "northsomersettimes.co.uk",
+     "url": "https://www.northsomersettimes.co.uk/news/national/26791517.two-dead-russia-pummels-kyiv-ballistic-missiles/"
+    },
+    {
+     "outlet": "braintreeandwithamtimes.co.uk",
+     "url": "https://www.braintreeandwithamtimes.co.uk/news/national/26791517.two-dead-russia-pummels-kyiv-ballistic-missiles/"
+    },
+    {
+     "outlet": "dailyecho.co.uk",
+     "url": "https://www.dailyecho.co.uk/news/national/26791517.two-dead-russia-pummels-kyiv-ballistic-missiles/"
+    },
+    {
+     "outlet": "thepeterboroughexaminer.com",
+     "url": "https://www.thepeterboroughexaminer.com/news/world/europe/russia-pummels-kyiv-with-ballistic-missiles-killing-2-and-wounding-17/article_24455d41-80a5-5e72-9646-ea6a58e32d71.html"
+    },
+    {
+     "outlet": "greenocktelegraph.co.uk",
+     "url": "https://www.greenocktelegraph.co.uk/news/national/26791517.two-dead-russia-pummels-kyiv-ballistic-missiles/"
+    },
+    {
+     "outlet": "clickondetroit.com",
+     "url": "https://www.clickondetroit.com/news/world/2026/12/05/russia-pummels-kyiv-with-ballistic-missiles-killing-2-and-wounding-17/"
+    },
+    {
+     "outlet": "tivysideadvertiser.co.uk",
+     "url": "https://www.tivysideadvertiser.co.uk/news/national/26791517.two-dead-russia-pummels-kyiv-ballistic-missiles/"
+    },
+    {
+     "outlet": "thetelegraphandargus.co.uk",
+     "url": "https://www.thetelegraphandargus.co.uk/news/national/26791517.two-dead-russia-pummels-kyiv-ballistic-missiles/"
+    },
+    {
+     "outlet": "clickorlando.com",
+     "url": "https://www.clickorlando.com/news/world/2026/12/05/russia-pummels-kyiv-with-ballistic-missiles-killing-2-and-wounding-17/"
+    },
+    {
+     "outlet": "enfieldindependent.co.uk",
+     "url": "https://www.enfieldindependent.co.uk/news/national/26791517.two-dead-russia-pummels-kyiv-ballistic-missiles/"
+    }
+   ]
+  },
+  {
+   "id": "3ac670102d00188e134462fc6c58786422bfd46f",
+   "title": "Israel’s Eisenkot Poised to Form New Government Without Netanyahu",
+   "url": "https://www.nytimes.com/2026/12/01/world/middleeast/eisenkot-coalition-forming-new-government.html",
+   "outlet": "nytimes.com",
+   "published_at": "2026-12-04T17:47:35Z",
+   "image": "https://static01.nyt.com/images/2026/12/01/multimedia/01int-israel-government-0001-bwhc/01int-israel-government-0001-bwhc-mediumSquareAt3X.jpg",
+   "description": "Gadi Eisenkot said he had struck coalition agreements with parties opposed to Prime Minister Benjamin Netanyahu. A vote and a transition of power could come within days.",
+   "topic": "world",
+   "kind": "original_reporting",
+   "score": 19.54,
+   "newsworthiness": 5,
+   "relevance": 5,
+   "outlet_count": 46,
+   "also_reported_by": [
+    {
+     "outlet": "axios.com",
+     "url": "https://www.axios.com/2026/12/03/eisenkot-new-government-netanyahu-bennett"
+    },
+    {
+     "outlet": "france24.com",
+     "url": "https://www.france24.com/en/middle-east/20261203-israeli-mps-break-from-leader-naftali-bennett-to-enter-coalition-talks-with-eisenkot"
+    },
+    {
+     "outlet": "dw.com",
+     "url": "https://www.dw.com/en/former-israeli-prime-minister-naftali-bennett-rejects-a-government-reliant-on-an-arab-led-bloc-complicating-gadi-eisenkot-s-bid-to-oust-netanyahu/a-80124488?maca=en-rss-en-all-1573-rdf"
+    },
+    {
+     "outlet": "indiablooms.com",
+     "url": "https://www.indiablooms.com/world/bennetts-arab-party-red-line-threatens-eisenkots-bid-to-replace-netanyahu-as-israel-pm/details"
+    },
+    {
+     "outlet": "aljazeera.com",
+     "url": "https://www.aljazeera.com/news/2026/12/3/six-israeli-mps-defect-from-bennetts-party-enter-talks-with-eisenkot?traffic_source=rss"
+    },
+    {
+     "outlet": "hindustantimes.com",
+     "url": "https://www.hindustantimes.com/world-news/gadi-eisenkot-moves-closer-to-forming-israeli-coalition-after-6-lawmakers-from-naftali-bennetts-party-revolt-101796291014964.html"
+    },
+    {
+     "outlet": "dominicanrepublicpost.com",
+     "url": "https://dominicanrepublicpost.com/six-israeli-mps-defect-from-bennetts-party-enter-talks-with-eisenkot/"
+    },
+    {
+     "outlet": "bignewsnetwork.com",
+     "url": "http://www.batonrougepost.com/news/279481100/stage-set-for-eisenkot-led-minority-govt-in-israel-6-lawmakers-from-bennett-faction-break-ranks-to-negotiate-with-change-bloc"
+    },
+    {
+     "outlet": "thecourier.com.au",
+     "url": "https://www.thecourier.com.au/story/9402347/israeli-opposition-nears-a-deal-to-oust-netanyahu/"
+    },
+    {
+     "outlet": "crookwellgazette.com.au",
+     "url": "https://www.crookwellgazette.com.au/story/9402347/israeli-opposition-nears-a-deal-to-oust-netanyahu/"
+    }
+   ]
+  },
+  {
+   "id": "6036ac4355cfb01dc52621abe2f117bb568e80f6",
+   "title": "26 people killed in tunnel road fire in China, state media reports",
+   "url": "https://www.cbsnews.com/news/china-road-tunnel-fire-26-killed/",
+   "outlet": "cbsnews.com",
+   "published_at": "2026-12-05T10:33:54Z",
+   "image": "https://assets1.cbsnewsstatic.com/hub/i/r/2026/12/05/bd2c3f0b-dbd5-451d-8ac5-75ec0f0e1c04/thumbnail/1200x630/3e6346446c86b86370e88b2ff79f84ea/screenshot-2026-12-05-at-10-26-51.png",
+   "description": "The incident, in which 26 people died, was the deadliest recorded road tunnel fire since 1999.",
+   "topic": "world",
+   "kind": "wire_copy",
+   "score": 19.52,
+   "newsworthiness": 5,
+   "relevance": 5,
+   "outlet_count": 17,
+   "also_reported_by": [
+    {
+     "outlet": "dw.com",
+     "url": "https://www.dw.com/en/china-dozens-killed-as-truck-catches-fire-inside-tunnel/a-80147833?maca=en-rss-en-all-1573-rdf"
+    },
+    {
+     "outlet": "bbc.co.uk",
+     "url": "https://www.bbc.co.uk/news/articles/cmg46g5657e6o?at_medium=RSS&at_campaign=rss"
+    },
+    {
+     "outlet": "aljazeera.com",
+     "url": "https://www.aljazeera.com/news/2026/12/5/fire-breaks-out-in-chinese-traffic-tunnel-kills-26?traffic_source=rss"
+    },
+    {
+     "outlet": "abc.net.au",
+     "url": "https://www.abc.net.au/news/2026-12-05/china-jikeng-tunnel-fire-fujian-dozens-trapped/107465778"
+    },
+    {
+     "outlet": "nbcnews.com",
+     "url": "https://www.nbcnews.com/world/china/fire-breaks-chinese-traffic-tunnel-killing-22-rcna612932"
+    },
+    {
+     "outlet": "scmp.com",
+     "url": "https://www.scmp.com/news/china/politics/article/3376946/22-dead-4-injured-after-truck-catches-fire-inside-tunnel-chinas-fujian-province"
+    },
+    {
+     "outlet": "lancasteronline.com",
+     "url": "https://lancasteronline.com/news/world/fire-breaks-out-in-chinese-traffic-tunnel-killing-26/article_768711c3-814a-5a38-b74f-53161959f4fc.html"
+    },
+    {
+     "outlet": "clickondetroit.com",
+     "url": "https://www.clickondetroit.com/news/world/2026/12/05/fire-breaks-out-in-chinese-traffic-tunnel-killing-26/"
+    },
+    {
+     "outlet": "clickorlando.com",
+     "url": "https://www.clickorlando.com/news/world/2026/12/05/fire-breaks-out-in-chinese-traffic-tunnel-killing-26/"
+    },
+    {
+     "outlet": "naroomanewsonline.com.au",
+     "url": "https://www.naroomanewsonline.com.au/story/9403701/dozens-dead-from-fire-in-chinese-traffic-tunnel/"
+    }
+   ]
+  },
+  {
+   "id": "7c91a091915c7aa5567d873d5398274fc8b5a78f",
+   "title": "Houthis launch strikes on Saudi Arabia",
+   "url": "https://www.france24.com/en/houthis-launch-strikes-on-saudi-arabia",
+   "outlet": "france24.com",
+   "published_at": "2026-12-05T10:15:00Z",
+   "image": "https://s.france24.com/media/display/778980c6-e58e-11f1-b8cd-ebb478925cf0/w:1024/p:16x9/EN-20261121-091902-092039-CS-01.jpg",
+   "description": "Iran-backed Houthi rebels in Yemen continue to exchange strikes with the Saudi-led coalition. The coalition said it intercepted and destroyed three ballistic missiles fired towards Riyadh early on Saturday.…",
+   "topic": "world",
+   "kind": "original_reporting",
+   "score": 19.16,
+   "newsworthiness": 5,
+   "relevance": 4,
+   "outlet_count": 42,
+   "also_reported_by": [
+    {
+     "outlet": "khaama.com",
+     "url": "https://www.khaama.com/saudi-coalition-intercepts-houthi-drone-missile-riyadh/"
+    },
+    {
+     "outlet": "sana.sy",
+     "url": "https://sana.sy/en/middle-east/2362613/"
+    },
+    {
+     "outlet": "samaa.tv",
+     "url": "https://www.samaa.tv/2087361535-saudi-arabia-intercepts-cruise-missile-targeting-central-riyadh"
+    },
+    {
+     "outlet": "scmp.com",
+     "url": "https://www.scmp.com/news/asia/south-asia/article/3376179/pakistan-will-send-troops-support-saudi-arabia-after-houthi-attacks"
+    },
+    {
+     "outlet": "gdnonline.com",
+     "url": "https://www.gdnonline.com:443/Details/1414771/Saudi-Civil-Defence-Debris-injures-four-at-Riyadh-office-tower-after-interception-of-Houthi-cruise-missile"
+    },
+    {
+     "outlet": "aawsat.com",
+     "url": "https://english.aawsat.com/gulf/5348466-saudi-civil-defense-four-injured-riyadh-office-tower-debris-intercepted-houthi-missile"
+    },
+    {
+     "outlet": "naharnet.com",
+     "url": "https://prod.naharnet.com/stories/en/324155-houthi-media-reports-saudi-strikes-on-several-cities-in-yemen"
+    },
+    {
+     "outlet": "cnbc.com",
+     "url": "https://www.cnbc.com/2026/12/01/iran-trump-war-hormuz-oil-.html"
+    },
+    {
+     "outlet": "internazionale.it",
+     "url": "https://www.internazionale.it/ultime-notizie-reuters/2026/11/29/houthis-threaten-saudi-red-sea-ports-after-coalition-calls-for-ras-isa-evacuation"
+    },
+    {
+     "outlet": "jpost.com",
+     "url": "https://www.jpost.com/middle-east/article-916452"
+    }
+   ]
+  },
+  {
+   "id": "9822f5b6e18cddcc31c0ba67c88d29813ac14d76",
+   "title": "Trump issues more than 60 pardons and commutations",
+   "url": "https://www.cbsnews.com/news/trump-to-announce-new-pardons/",
+   "outlet": "cbsnews.com",
+   "published_at": "2026-12-05T10:15:00Z",
+   "image": "https://assets1.cbsnewsstatic.com/hub/i/r/2026/12/03/a85fa6a3-1e1e-486d-aeb5-e8ebefa1f82f/thumbnail/1200x630g2/0c523fdcf24084a16f1c2142c945f250/gettyimages-2307320393.jpg",
+   "description": "Trump \"pardon czar\" Alice Johnson was preparing to make phone calls to families for those expected to receive acts of clemency from the president, sources said.",
+   "topic": "politics",
+   "kind": "original_reporting",
+   "score": 19.12,
+   "newsworthiness": 5,
+   "relevance": 5,
+   "outlet_count": 10,
+   "also_reported_by": [
+    {
+     "outlet": "ipowerrichmond.com",
+     "url": "https://ipowerrichmond.com/4580239/trump-pardons-63-including-kim-kardashian-referral/"
+    },
+    {
+     "outlet": "thehill.com",
+     "url": "https://thehill.com/homenews/administration/6260998-trump-pardons-billie-holiday/"
+    },
+    {
+     "outlet": "nytimes.com",
+     "url": "https://www.nytimes.com/2026/12/03/us/politics/trump-pardons-clean-air-act-violators-drug-offenders.html"
+    },
+    {
+     "outlet": "pbs.org",
+     "url": "https://www.pbs.org/newshour/politics/trump-awards-posthumous-pardon-to-singer-billie-holiday-for-1940s-federal-drug-conviction"
+    },
+    {
+     "outlet": "bbc.co.uk",
+     "url": "https://www.bbc.co.uk/news/articles/cje39g12rprwo?at_medium=RSS&at_campaign=rss"
+    },
+    {
+     "outlet": "independent.co.uk",
+     "url": "https://www.independent.co.uk/news/world/americas/us-politics/trump-pardons-billie-holiday-jazz-narcotics-b3097161.html"
+    },
+    {
+     "outlet": "wgauradio.com",
+     "url": "https://www.wgauradio.com/news/politics/trump-signs-63/HP5EN7W4MA6WJGCMEEYXTV3US4/"
+    },
+    {
+     "outlet": "news-gazette.com",
+     "url": "https://www.news-gazette.com/news/nation-world/trump-signs-63-pardons-and-commutations-including-for-drug-charges-and-clean-air-act-violations/article_c05fd13f-b1c3-5d51-b287-ad98bd61c11b.html"
+    },
+    {
+     "outlet": "wokv.com",
+     "url": "https://www.wokv.com/news/politics/trump-signs-63/HP5EN7W4MA6WJGCMEEYXTV3US4/"
+    }
+   ]
+  },
+  {
+   "id": "ce2ebe9f1b299492b4c39b7ac9ecaa4fffd17191",
+   "title": "Dozens killed and thousands displaced as riots sweep Indonesia's Papua region",
+   "url": "https://www.france24.com/en/asia-pacific/20261204-dozens-killed-and-thousands-displaced-as-riots-sweep-indonesia-s-papua-region",
+   "outlet": "france24.com",
+   "published_at": "2026-12-05T10:07:17Z",
+   "image": "https://s.france24.com/media/display/8b6074a8-efcd-11f1-a6a8-3d6b480227b1/w:1024/p:16x9/AP26336456739650.jpg",
+   "description": "Riots that broke out in Indonesia's Papua region this week have killed 62 people and driven thousands more from their homes, police said Friday. Indonesia took control of the western reaches of New Guinea…",
+   "topic": "world",
+   "kind": "original_reporting",
+   "score": 18.78,
+   "newsworthiness": 5,
+   "relevance": 4,
+   "outlet_count": 25,
+   "also_reported_by": [
+    {
+     "outlet": "bbc.co.uk",
+     "url": "https://www.bbc.co.uk/news/videos/c6930vzq79l3o?at_medium=RSS&at_campaign=rss"
+    },
+    {
+     "outlet": "serbian.cri.cn",
+     "url": "https://serbian.cri.cn/2026/12/04/ARTI1796371168686287"
+    },
+    {
+     "outlet": "thejakartapost.com",
+     "url": "http://www.thejakartapost.com/indonesia/2026/12/04/papua-unrest-claims-64-lives-as-thousands-flee-homes"
+    },
+    {
+     "outlet": "japantimes.co.jp",
+     "url": "https://www.japantimes.co.jp/news/2026/12/04/asia-pacific/indonesia-papua-deadly-unrest/"
+    },
+    {
+     "outlet": "abc.net.au",
+     "url": "https://www.abc.net.au/news/2026-12-04/62-people-killed-in-indonesia-papua-riots-independence-protests/107461336"
+    },
+    {
+     "outlet": "rockymounttelegram.com",
+     "url": "http://www.rockymounttelegram.com/news/world/death-toll-rises-to-62-in-unrest-in-indonesia-s-papua-region-after-independence-anniversary/article_8ff84c18-1f57-56b1-a4de-06f66c5acb25.html"
+    },
+    {
+     "outlet": "leadertelegram.com",
+     "url": "http://www.leadertelegram.com/news/world/death-toll-rises-to-62-in-unrest-in-indonesia-s-papua-region-after-independence-anniversary/article_128dc56a-2566-56b2-83bd-5b619b932192.html"
+    },
+    {
+     "outlet": "naroomanewsonline.com.au",
+     "url": "https://www.naroomanewsonline.com.au/story/9403030/death-toll-from-papua-independence-riots-rises-to-62/"
+    },
+    {
+     "outlet": "grenadachronicle.com",
+     "url": "https://grenadachronicle.com/indonesian-police-report-at-least-62-people-killed-in-papua-unrest/"
+    },
+    {
+     "outlet": "clickorlando.com",
+     "url": "https://www.clickorlando.com/news/world/2026/12/04/death-toll-rises-to-62-in-unrest-in-indonesias-papua-region-after-independence-anniversary/"
+    }
+   ]
+  },
+  {
+   "id": "948b9cb0a68cc1362d1e04d10ef5a34944eaf0be",
+   "title": "US court clears way for Nidal Hasan's execution by firing squad",
+   "url": "https://www.dw.com/en/us-court-clears-way-for-nidal-hasan-s-execution-by-firing-squad/a-80125184?maca=en-rss-en-all-1573-rdf",
+   "outlet": "dw.com",
+   "published_at": "2026-12-05T10:30:00Z",
+   "image": "https://static.dw.com/image/80125199_6.jpg",
+   "description": "A federal appeals court overturned a ruling that had paused the execution of the former Army major convicted of killing 13 people at Fort Hood in 2009. Hasan has appealed the US Supreme Court for a temporary stay.",
+   "topic": "us",
+   "kind": "original_reporting",
+   "score": 18.72,
+   "newsworthiness": 4,
+   "relevance": 5,
+   "outlet_count": 90,
+   "also_reported_by": [
+    {
+     "outlet": "npr.org",
+     "url": "https://www.npr.org/2026/12/04/nx-s1-6063981/fort-hood-execution-nidal-hasan-scotus"
+    },
+    {
+     "outlet": "scmp.com",
+     "url": "https://www.scmp.com/news/world/united-states-canada/article/3376938/us-supreme-court-refuses-halt-execution-ford-hood-shooter-nidal-hasan"
+    },
+    {
+     "outlet": "axios.com",
+     "url": "https://www.axios.com/2026/12/04/supreme-court-fort-hood-execution-nidal-hasan"
+    },
+    {
+     "outlet": "bbc.co.uk",
+     "url": "https://www.bbc.co.uk/news/articles/ckr5g7840j06o?at_medium=RSS&at_campaign=rss"
+    },
+    {
+     "outlet": "cbsnews.com",
+     "url": "https://www.cbsnews.com/video/fort-hood-shooters-execution-firing-squad-can-move-forward-court-rules/"
+    },
+    {
+     "outlet": "nytimes.com",
+     "url": "https://www.nytimes.com/2026/12/05/us/politics/execution-nidal-hasan-firing-squad-fort-hood.html"
+    },
+    {
+     "outlet": "pbs.org",
+     "url": "https://www.pbs.org/newshour/nation/supreme-court-wont-halt-firing-squad-execution-of-fort-hood-shooter"
+    },
+    {
+     "outlet": "naroomanewsonline.com.au",
+     "url": "https://www.naroomanewsonline.com.au/story/9403688/us-supreme-court-clears-fort-hood-shooters-execution/"
+    },
+    {
+     "outlet": "lbc.co.uk",
+     "url": "https://www.lbc.co.uk/article/supreme-court-clears-way-fort-hood-killer-execution-5Hjdp4S_2/"
+    },
+    {
+     "outlet": "crookwellgazette.com.au",
+     "url": "https://www.crookwellgazette.com.au/story/9403688/us-supreme-court-clears-fort-hood-shooters-execution/"
+    }
+   ]
+  },
+  {
+   "id": "4633c0fd3d1ddecc4dfc38e946a421574a2ac8a7",
+   "title": "Ex-Philippine leader Duterte pleads not guilty at ICC trial",
+   "url": "https://www.aljazeera.com/news/2026/11/30/ex-philippine-leader-duterte-pleads-not-guilty-at-icc-trial?traffic_source=rss",
+   "outlet": "aljazeera.com",
+   "published_at": "2026-12-04T11:15:00Z",
+   "image": "https://www.aljazeera.com/wp-content/uploads/2026/11/ap_6b0d447d2a232-1796031613.jpg?resize=1920%2C1440",
+   "description": "The former president is accused of orchestrating years-long 'war on drugs' that rights groups say killed 30,000 people.",
+   "topic": "world",
+   "kind": "original_reporting",
+   "score": 18.57,
+   "newsworthiness": 5,
+   "relevance": 4,
+   "outlet_count": 70,
+   "also_reported_by": [
+    {
+     "outlet": "philstar.com",
+     "url": "https://www.philstar.com/headlines/2026/12/01/2573924/live-dutertes-trial-international-criminal-court-dec-1"
+    },
+    {
+     "outlet": "davaotoday.com",
+     "url": "https://davaotoday.com/headline/first-former-asian-head-of-state-on-trial-duterte-pleads-not-guilty-at-icc/"
+    },
+    {
+     "outlet": "japantimes.co.jp",
+     "url": "https://www.japantimes.co.jp/news/2026/12/02/asia-pacific/crime-legal/duterte-philippines-defense-icc-trial/"
+    },
+    {
+     "outlet": "nytimes.com",
+     "url": "https://www.nytimes.com/2026/12/02/world/asia/philippines-duterte-trial-manila-victims.html"
+    },
+    {
+     "outlet": "scmp.com",
+     "url": "https://www.scmp.com/news/asia/southeast-asia/article/3376442/duterte-lawyer-tells-icc-crimes-against-humanity-case-belongs-philippines"
+    },
+    {
+     "outlet": "newvision.co.ug",
+     "url": "https://www.newvision.co.ug/category/world/duterte-defence-to-make-case-at-landmark-icc-NV_245124_122026"
+    },
+    {
+     "outlet": "bbc.co.uk",
+     "url": "https://www.bbc.co.uk/news/articles/cqlym41jnezgo?at_medium=RSS&at_campaign=rss"
+    },
+    {
+     "outlet": "hawaiitribune-herald.com",
+     "url": "https://www.hawaiitribune-herald.com/2026/12/01/nation-world-news/ex-philippine-leader-duterte-led-slaughter-of-civilians-prosecutors-say-at-icc-trial-opening/"
+    },
+    {
+     "outlet": "theyeshivaworld.com",
+     "url": "https://www.theyeshivaworld.com/news/general/2630380/duterte-on-trial-former-philippine-president-pleads-not-guilty-at-icc-to-crimes-against-humanity.html"
+    },
+    {
+     "outlet": "wncw.org",
+     "url": "https://www.wncw.org/2026-11-30/can-dutertes-drug-war-trial-restore-faith-in-international-justice"
+    }
+   ]
+  },
+  {
+   "id": "4e6aa87cac4ad8b5f695de227f1063fce79a9aa5",
+   "title": "Bitcoin plunges 11% as quantum security worries grow",
+   "url": "https://www.cnbc.com/2026/12/03/bitcoin-btc-crypto-quantum-security-risks.html",
+   "outlet": "cnbc.com",
+   "published_at": "2026-12-05T10:15:00Z",
+   "image": "https://image.cnbcfm.com/api/v1/image/108235234-1764690993224-gettyimages-2247341381-AFP_84UC93G.jpeg?v=1780424463&w=1920&h=1080",
+   "description": "Cryptocurrencies are built on cryptography. The industry has been concerned about advancements in AI or quantum computing that could undermine that.",
+   "topic": "business",
+   "kind": "original_reporting",
+   "score": 18.56,
+   "newsworthiness": 4,
+   "relevance": 5,
+   "outlet_count": 73,
+   "also_reported_by": [
+    {
+     "outlet": "abc.net.au",
+     "url": "https://www.abc.net.au/news/2026-12-05/cybersecurity-risk-scares-bitcoin-cryptocurrencies-down/107465566"
+    },
+    {
+     "outlet": "ammonnews.net",
+     "url": "http://en.ammonnews.net/article/97817"
+    },
+    {
+     "outlet": "dw.com",
+     "url": "https://www.dw.com/en/bitcoin-crypto-shares-tumble-after-ai-giants-encryption-warning/a-80129587?maca=en-rss-en-all-1573-rdf"
+    },
+    {
+     "outlet": "nytimes.com",
+     "url": "https://www.nytimes.com/2026/12/03/us/cybersecurity-encryption-ai-nsa.html"
+    },
+    {
+     "outlet": "pbs.org",
+     "url": "https://www.pbs.org/newshour/economy/bitcoin-falls-sharply-while-u-s-stocks-swing-in-the-wake-of-nvidias-moves"
+    },
+    {
+     "outlet": "standardmedia.co.ke",
+     "url": "https://www.standardmedia.co.ke/world/article/2001563639/bitcoin-slides-after-encryption-alert-nvidia-dips-as-ceo-grilled"
+    },
+    {
+     "outlet": "aa.com.tr",
+     "url": "https://aa.com.tr/en/economy/global-markets-plunge-due-to-new-crypto-security-fears-ai-profitability-concerns/4147428"
+    },
+    {
+     "outlet": "bbc.co.uk",
+     "url": "https://www.bbc.co.uk/news/articles/cw5y12262y5no?at_medium=RSS&at_campaign=rss"
+    },
+    {
+     "outlet": "edp24.co.uk",
+     "url": "https://www.edp24.co.uk/news/national/26788186.bitcoin-plunges-two-year-low-investors-rattled-ai-warnings/"
+    },
+    {
+     "outlet": "elystandard.co.uk",
+     "url": "https://www.elystandard.co.uk/news/national/26788186.bitcoin-plunges-two-year-low-investors-rattled-ai-warnings/"
+    }
+   ]
+  },
+  {
+   "id": "d928441a443ce44e9c93cabb22d702733584654c",
+   "title": "China fired satellite weapon at missile in unprecedented space test",
+   "url": "https://www.japantimes.co.jp/news/2026/12/05/asia-pacific/china-satellite-weapon-missile/",
+   "outlet": "japantimes.co.jp",
+   "published_at": "2026-12-04T23:18:00Z",
+   "image": "https://www.japantimes.co.jp/japantimes/uploads/images/2026/12/05/577662.jpg",
+   "description": "The test was the first publicly known demonstration of a potentially transformative military capability.",
+   "topic": "tech",
+   "kind": "original_reporting",
+   "score": 18.51,
+   "newsworthiness": 5,
+   "relevance": 5,
+   "outlet_count": 8,
+   "also_reported_by": [
+    {
+     "outlet": "france24.com",
+     "url": "https://www.france24.com/en/americas/20261202-pentagon-accuses-china-of-testing-a-space-based-weapon"
+    },
+    {
+     "outlet": "arstechnica.com",
+     "url": "https://arstechnica.com/space/2026/12/pentagon-official-confirms-report-of-chinese-space-weapon-demo/"
+    },
+    {
+     "outlet": "ibtimes.co.uk",
+     "url": "https://www.ibtimes.co.uk/pentagon-china-space-weapon-test-space-force-budget-1836407"
+    },
+    {
+     "outlet": "bignewsnetwork.com",
+     "url": "http://www.russiaherald.com/news/279479227/pentagon-accuses-china-of-testing-a-space-based-weapon"
+    },
+    {
+     "outlet": "bbc.co.uk",
+     "url": "https://www.bbc.co.uk/news/articles/cqzjr0mk9g1do?at_medium=RSS&at_campaign=rss"
+    },
+    {
+     "outlet": "bgnes.com",
+     "url": "http://www.bgnes.com/technology/china-tests-new-weapon-in-space"
+    },
+    {
+     "outlet": "chinatechnews.com",
+     "url": "https://www.chinatechnews.com/2026/12/02/134119-china-tested-new-weapon-in-space-raising-fears-of-military-conflict-in-orbit"
+    }
+   ]
+  },
+  {
+   "id": "cf80f62f3e5d1ddaadaf78d73c3be3136d199e20",
+   "title": "Aided by AI, China is said to have hacked several U.S. agencies",
+   "url": "https://www.japantimes.co.jp/news/2026/12/05/asia-pacific/ai-china-us-agencies-hacking/",
+   "outlet": "japantimes.co.jp",
+   "published_at": "2026-12-05T10:15:00Z",
+   "image": "https://www.japantimes.co.jp/japantimes/uploads/images/2026/12/05/577679.jpg",
+   "description": "The breaches, in the view of many officials and cybersecurity experts, are a harbinger of a rapidly escalating threat environment.",
+   "topic": "tech",
+   "kind": "original_reporting",
+   "score": 18.25,
+   "newsworthiness": 5,
+   "relevance": 5,
+   "outlet_count": 3,
+   "also_reported_by": [
+    {
+     "outlet": "nytimes.com",
+     "url": "https://www.nytimes.com/2026/12/04/us/politics/ai-china-computer-security.html"
+    },
+    {
+     "outlet": "independent.co.uk",
+     "url": "https://www.independent.co.uk/news/world/americas/chinese-hackers-cia-fbi-trump-b3097150.html"
+    }
+   ]
+  },
+  {
+   "id": "c6c6e1adff38b85664c311b7226ee7cc3aee5e97",
+   "title": "House passes major bill to make it easier to build energy projects, sending it to Trump",
+   "url": "https://www.nbcnews.com/politics/congress/house-passes-major-energy-projects-infrastructure-permitting-reform-rcna612247",
+   "outlet": "nbcnews.com",
+   "published_at": "2026-12-04T10:30:00Z",
+   "image": "https://media-cldnry.s-nbcnews.com/image/upload/t_fit_1500w/rockcms/2026-12/261201-Bipartisan-American-Affordability-Jobs-Act-ew-308p-d254aa.jpg",
+   "description": "The president has embraced the bipartisan legislation and is expected to sign it, after it overcame a lobbying push from some environmental and tribal groups that sought to kill it.",
+   "topic": "politics",
+   "kind": "original_reporting",
+   "score": 18.23,
+   "newsworthiness": 5,
+   "relevance": 5,
+   "outlet_count": 11,
+   "also_reported_by": [
+    {
+     "outlet": "scientificamerican.com",
+     "url": "https://www.scientificamerican.com/article/nuclear-power-clean-energy-and-endangered-species-are-all-affected-by-the-baaja-bill-heres-what-to-know/"
+    },
+    {
+     "outlet": "westhawaiitoday.com",
+     "url": "https://www.westhawaiitoday.com/2026/12/04/nation-world-news/trump-signs-permitting-bill-that-could-curb-his-attacks-on-wind-and-solar/"
+    },
+    {
+     "outlet": "nytimes.com",
+     "url": "https://www.nytimes.com/2026/12/01/climate/house-pass-baaja-permitting-energy.html"
+    },
+    {
+     "outlet": "pbs.org",
+     "url": "https://www.pbs.org/newshour/politics/house-passes-sweeping-overhaul-of-permitting-for-energy-and-infrastructure-projects"
+    },
+    {
+     "outlet": "cnbc.com",
+     "url": "https://www.cnbc.com/2026/12/01/baaja-permitting-bill-house-vote-trump.html"
+    },
+    {
+     "outlet": "abcnews.com",
+     "url": "https://abcnews.com/US/bipartisan-permitting-bill-reshape-energy-landscape-including-data/story?id=138595782"
+    },
+    {
+     "outlet": "axios.com",
+     "url": "https://www.axios.com/2026/12/01/house-permitting-trump-fossil-fuels-climate-renewable-energy"
+    },
+    {
+     "outlet": "insideclimatenews.org",
+     "url": "https://insideclimatenews.org/news/01122026/bipartisan-permitting-bill-moves-through-congress/"
+    },
+    {
+     "outlet": "thehill.com",
+     "url": "https://thehill.com/newsletters/energy-environment/6252825-house-sends-baaja-to-trumps-desk/"
+    },
+    {
+     "outlet": "finchannel.com",
+     "url": "https://finchannel.com/house-sends-sweeping-permitting-overhaul-to-trump-recasting-energy-and-infrastructure-rules/143824/americas/america/2026/12/"
+    }
+   ]
+  },
+  {
+   "id": "938c9769db1a5e01569b7fe4884557a27c9de518",
+   "title": "🔴 US fighter jet downed over the Strait of Hormuz, uncertainty around cause",
+   "url": "http://france24.com/en/live/20261205-live-us-fighter-jet-downed-over-the-strait-of-hormuz",
+   "outlet": "france24.com",
+   "published_at": "2026-12-05T10:48:16Z",
+   "image": "https://s.france24.com/media/display/df3b4ee0-f07c-11f1-8618-3d6b480227b1/w:1280/p:16x9/AP23139803217652.jpg",
+   "description": "Iran's Mehr news agency on Saturday retracted its claim that Iran had downed a US fighter jet over the Strait of Hormuz. An official said an earlier operational error had misidentified the incident. US…",
+   "topic": "world",
+   "kind": "original_reporting",
+   "score": 17.91,
+   "newsworthiness": 4,
+   "relevance": 5,
+   "outlet_count": 29,
+   "also_reported_by": [
+    {
+     "outlet": "whbl.com",
+     "url": "https://whbl.com/2026/12/05/irans-military-blames-friendly-fire-for-us-f-16-crash-mehr-retracts-claim-iran-downed-jet/"
+    },
+    {
+     "outlet": "nbcnews.com",
+     "url": "https://www.nbcnews.com/news/us-news/f-16-goes-strait-hormuz-pilot-rescued-us-drone-boat-rcna612916"
+    },
+    {
+     "outlet": "illawarramercury.com.au",
+     "url": "https://www.illawarramercury.com.au/story/9403689/drone-boat-rescues-us-pilot-after-jet-crashes-near-iran/"
+    },
+    {
+     "outlet": "centralwesterndaily.com.au",
+     "url": "https://www.centralwesterndaily.com.au/story/9403689/drone-boat-rescues-us-pilot-after-jet-crashes-near-iran/"
+    },
+    {
+     "outlet": "northerndailyleader.com.au",
+     "url": "https://www.northerndailyleader.com.au/story/9403689/drone-boat-rescues-us-pilot-after-jet-crashes-near-iran/"
+    },
+    {
+     "outlet": "bbc.co.uk",
+     "url": "https://www.bbc.co.uk/news/articles/ck868y92xjy6o?at_medium=RSS&at_campaign=rss"
+    },
+    {
+     "outlet": "nytimes.com",
+     "url": "https://www.nytimes.com/2026/12/04/us/politics/air-force-pilot-rescued-crash-strait-of-hormuz.html"
+    },
+    {
+     "outlet": "cbsnews.com",
+     "url": "https://www.cbsnews.com/news/f-16-downed-strait-of-hormuz-pilot-rescued-iran/"
+    },
+    {
+     "outlet": "aljazeera.com",
+     "url": "https://www.aljazeera.com/video/newsfeed/2026/12/5/trump-says-us-f-16-pilot-rescued-after-crash-near-strait-of-hormuz?traffic_source=rss"
+    },
+    {
+     "outlet": "axios.com",
+     "url": "https://www.axios.com/2026/12/05/f-16-downed-iran-hormuz-usv"
+    }
+   ]
+  },
+  {
+   "id": "9a5454e2d20bc74baaa888555ab6cd9e0789feb8",
+   "title": "Iran Strikes Ships and U.S. Drones in Hormuz as Trump Weighs Next Move",
+   "url": "https://www.nytimes.com/2026/12/02/us/politics/iran-trump-iran-war-hormuz.html",
+   "outlet": "nytimes.com",
+   "published_at": "2026-12-04T10:15:00Z",
+   "image": "https://static01.nyt.com/images/2026/11/30/multimedia/30dc-prexy-01-wpbc/30dc-prexy-01-wpbc-mediumSquareAt3X.jpg",
+   "description": "American officials have described the situation in the Strait of Hormuz as under control and have said little about the drone losses.",
+   "topic": "world",
+   "kind": "original_reporting",
+   "score": 17.9,
+   "newsworthiness": 5,
+   "relevance": 5,
+   "outlet_count": 7,
+   "also_reported_by": [
+    {
+     "outlet": "thearabianpost.com",
+     "url": "https://thearabianpost.com/us-drone-losses-mount-in-hormuz-confrontation/"
+    },
+    {
+     "outlet": "aogdigital.com",
+     "url": "https://aogdigital.com/news/544701-two-oil-tankers-hit-sea-mines-in-hormuz-iran-says"
+    },
+    {
+     "outlet": "aa.com.tr",
+     "url": "https://aa.com.tr/en/middle-east/2-oil-tankers-explode-after-striking-naval-mines-in-strait-of-hormuz-iran-says-/4144875"
+    },
+    {
+     "outlet": "trend.az",
+     "url": "https://www.trend.az/iran/4253072.html"
+    },
+    {
+     "outlet": "middleeasteye.net",
+     "url": "https://www.middleeasteye.net/live-blog/live-blog-update/irgc-navy-says-two-oil-tankers-ablaze-after-hitting-naval-mines-hormuz"
+    },
+    {
+     "outlet": "al-monitor.com",
+     "url": "https://www.al-monitor.com/originals/2026/12/iran-says-tanker-catches-fire-after-hitting-sea-mine-strait-hormuz"
+    }
+   ]
+  },
+  {
+   "id": "5003f6b89005ebc68a24cd3f5991f87810ac1044",
+   "title": "Estonia set to close border with Russia amid mounting tensions",
+   "url": "https://www.japantimes.co.jp/news/2026/11/30/world/estonia-border-russia-tensions/",
+   "outlet": "japantimes.co.jp",
+   "published_at": "2026-12-05T10:21:42Z",
+   "image": "https://www.japantimes.co.jp/japantimes/uploads/images/2026/11/30/576680.jpg",
+   "description": "A foiled arson attempt on a drone factory near the capital Tallinn has prompted the country to order its border points with Russia shut as of Dec. 1.",
+   "topic": "world",
+   "kind": "original_reporting",
+   "score": 17.51,
+   "newsworthiness": 4,
+   "relevance": 5,
+   "outlet_count": 17,
+   "also_reported_by": [
+    {
+     "outlet": "france24.com",
+     "url": "https://www.france24.com/en/europe/20261130-estonia-border-russia-alleged-sabotage-plot"
+    },
+    {
+     "outlet": "bignewsnetwork.com",
+     "url": "http://www.trinidadtimes.com/news/279477789/estonia-blames-russia-for-sabotage-attacks-closes-borders"
+    },
+    {
+     "outlet": "abcnews.com",
+     "url": "https://abcnews.com/International/us-nato-push-putin-estonian-foreign-minister-tells/story?id=138514057"
+    },
+    {
+     "outlet": "bbc.co.uk",
+     "url": "https://www.bbc.co.uk/news/articles/ck0531v1551yo?at_medium=RSS&at_campaign=rss"
+    },
+    {
+     "outlet": "aljazeera.com",
+     "url": "https://www.aljazeera.com/news/2026/12/1/why-is-estonia-closing-all-border-crossings-with-russia?traffic_source=rss"
+    },
+    {
+     "outlet": "dw.com",
+     "url": "https://www.dw.com/en/estonia-shuts-border-with-russia-over-alleged-russian-sabotage-plot/a-80102441?maca=en-rss-en-all-1573-rdf"
+    },
+    {
+     "outlet": "nbcnews.com",
+     "url": "https://www.nbcnews.com/world/europe/estonia-shuts-border-russia-europe-toughens-response-kremlin-aggressio-rcna611926"
+    },
+    {
+     "outlet": "grenadachronicle.com",
+     "url": "https://grenadachronicle.com/why-is-estonia-closing-all-border-crossings-with-russia/"
+    },
+    {
+     "outlet": "sitkasentinel.com",
+     "url": "http://www.sitkasentinel.com/stories/estonia-closes-its-border-with-russia-after-officials-blame-moscow-for-sabotage-and-arson-plots,189966"
+    },
+    {
+     "outlet": "dailypioneer.com",
+     "url": "https://dailypioneer.com/world/estonia-shuts-all-road-crossings-with-russia-for-six-months-leaving-families-divided"
+    }
+   ]
+  },
+  {
+   "id": "4fa9221b1ad81134d5116531b9542e1ec15d1b4e",
+   "title": "News Wrap: John Bolton sentenced to 6 months for mishandling classified information",
+   "url": "https://www.pbs.org/newshour/show/news-wrap-john-bolton-sentenced-to-6-months-for-mishandling-classified-information",
+   "outlet": "pbs.org",
+   "published_at": "2026-12-05T10:30:00Z",
+   "image": "https://d3i6fh83elv35t.cloudfront.net/static/2026/12/newswrap-1-1024x683.jpg",
+   "description": "In our news wrap Friday, former national security adviser John Bolton was sentenced to six months in federal prison for sending classified information to his relatives, the Supreme Court will not halt the firing squad execution of Fort Hood shooter Nidal Hasan and Russian authorities say a blast killed five people at its top nuclear weapons research facility.",
+   "topic": "us",
+   "kind": "original_reporting",
+   "score": 17.38,
+   "newsworthiness": 4,
+   "relevance": 5,
+   "outlet_count": 14,
+   "also_reported_by": [
+    {
+     "outlet": "bbc.co.uk",
+     "url": "https://www.bbc.co.uk/news/articles/cwvg2ryy4np3o?at_medium=RSS&at_campaign=rss"
+    },
+    {
+     "outlet": "newstodaynet.com",
+     "url": "https://newstodaynet.com/2026/12/05/ex-us-nsa-john-bolton-gets-jail/"
+    },
+    {
+     "outlet": "euronews.com",
+     "url": "https://www.euronews.com/2026/12/05/former-us-security-adviser-bolton-sentenced-to-six-months-in-prison"
+    },
+    {
+     "outlet": "nytimes.com",
+     "url": "https://www.nytimes.com/2026/12/04/us/politics/bolton-prison-classified-information.html"
+    },
+    {
+     "outlet": "japantimes.co.jp",
+     "url": "https://www.japantimes.co.jp/news/2026/12/05/world/politics/john-bolton-prison-classified/"
+    },
+    {
+     "outlet": "cnbc.com",
+     "url": "https://www.cnbc.com/2026/12/04/john-bolton-sentencing-trump-defense-information.html"
+    },
+    {
+     "outlet": "france24.com",
+     "url": "https://www.france24.com/en/americas/20261204-ex-trump-adviser-john-bolton-sentenced-to-six-months-in-prison-over-classified-diaries"
+    },
+    {
+     "outlet": "npr.org",
+     "url": "https://www.npr.org/2026/12/04/nx-s1-6065515/john-bolton-sentenced-prison-classified-material"
+    },
+    {
+     "outlet": "scmp.com",
+     "url": "https://www.scmp.com/news/world/united-states-canada/article/3376937/trump-adviser-turned-critic-john-bolton-gets-6-months-prison"
+    },
+    {
+     "outlet": "axios.com",
+     "url": "https://www.axios.com/2026/12/04/john-bolton-sentenced-six-months-classified-information"
+    }
+   ]
+  },
+  {
+   "id": "79b8e9723432908160c237ed1ff8fa0b2a3addc9",
+   "title": "Israeli settlers vandalise, set fire to churches in occupied West Bank",
+   "url": "https://www.france24.com/en/middle-east/20261201-israeli-settlers-vandalise-set-fire-churches-occupied-west-bank",
+   "outlet": "france24.com",
+   "published_at": "2026-12-04T15:41:18Z",
+   "image": "https://s.france24.com/media/display/8aa3f94a-ed66-11f1-b30a-1991d4929b54/w:1024/p:16x9/AP26335252497404.jpg",
+   "description": "Israeli settlers vandalised and set fire to churches and a priest's vehicle during nighttime attacks on the occupied West Bank villages of Taybeh and Aboud Tuesday, the army and religious authorities…",
+   "topic": "world",
+   "kind": "original_reporting",
+   "score": 17.35,
+   "newsworthiness": 4,
+   "relevance": 5,
+   "outlet_count": 40,
+   "also_reported_by": [
+    {
+     "outlet": "scmp.com",
+     "url": "https://www.scmp.com/news/world/middle-east/article/3376929/christian-town-west-bank-celebrates-christmas-despite-settler-attacks"
+    },
+    {
+     "outlet": "aljazeera.com",
+     "url": "https://www.aljazeera.com/news/2026/12/1/israeli-settlers-target-churches-in-attacks-on-palestinian-villages?traffic_source=rss"
+    },
+    {
+     "outlet": "theartnewspaper.com",
+     "url": "https://www.theartnewspaper.com/2026/12/02/israeli-settler-attacks-on-churches-in-west-bank-spark-international-outcry"
+    },
+    {
+     "outlet": "sana.sy",
+     "url": "https://sana.sy/en/international/2363617/"
+    },
+    {
+     "outlet": "bbc.co.uk",
+     "url": "https://www.bbc.co.uk/news/videos/cx62pljm88y2o?at_medium=RSS&at_campaign=rss"
+    },
+    {
+     "outlet": "abc.net.au",
+     "url": "https://www.abc.net.au/news/2026-12-02/christians-fearful-after-church-attack-in-west-bank-taybeh/107453644"
+    },
+    {
+     "outlet": "nytimes.com",
+     "url": "https://www.nytimes.com/2026/12/01/world/middleeast/west-bank-settlers-violence.html"
+    },
+    {
+     "outlet": "artnews.com",
+     "url": "https://www.artnews.com/art-news/news/israeli-settlers-attack-monastery-church-west-bank-1234808537/"
+    },
+    {
+     "outlet": "pbs.org",
+     "url": "https://www.pbs.org/newshour/show/palestinian-americans-in-west-bank-describe-violence-and-threats-from-israeli-settlers"
+    },
+    {
+     "outlet": "ynetnews.com",
+     "url": "https://www.ynetnews.com/article/hyigp1121xe"
+    }
+   ]
+  },
+  {
+   "id": "46d5e330ddc8086c3cbad74b7c3ab90bcc8e115b",
+   "title": "After U.S. Arrests Russian Journalist, Moscow Warns of Payback",
+   "url": "https://www.nytimes.com/2026/12/03/us/politics/russian-journalist-arrest-payback.html",
+   "outlet": "nytimes.com",
+   "published_at": "2026-12-05T10:30:00Z",
+   "image": "https://static01.nyt.com/images/2026/12/03/multimedia/03dc-russia-arrest-vwhb/03dc-russia-arrest-vwhb-mediumSquareAt3X.jpg",
+   "description": "The Homeland Security Department said the reporter was a “criminal illegal alien.” The Russian Foreign Ministry denounced the arrest as “unlawful.”",
+   "topic": "world",
+   "kind": "original_reporting",
+   "score": 17.32,
+   "newsworthiness": 4,
+   "relevance": 5,
+   "outlet_count": 13,
+   "also_reported_by": [
+    {
+     "outlet": "journalismpakistan.com",
+     "url": "https://www.journalismpakistan.com/us-detains-russian-state-tv-correspondent"
+    },
+    {
+     "outlet": "npr.org",
+     "url": "https://www.npr.org/2026/12/04/g-s1-156938/ice-detains-russian-journalist-mikhail-akinchenko"
+    },
+    {
+     "outlet": "cbsnews.com",
+     "url": "https://www.cbsnews.com/news/reporter-russia-channel-one-immigration-arrest/"
+    },
+    {
+     "outlet": "nbcnews.com",
+     "url": "https://www.nbcnews.com/world/russia/moscow-demands-journalists-release-ice-custody-dhs-says-shouldnt-admit-rcna612744"
+    },
+    {
+     "outlet": "wohfradio.com",
+     "url": "https://wohfradio.com/national-news/moscow-demands-journalists-release-from-ice-custody-dhs-says-he-shouldnt-have-been-admitted-to-us/"
+    },
+    {
+     "outlet": "1007thetiger.com",
+     "url": "https://www.1007thetiger.com/2026/12/04/russia-demands-release-of-journalist-held-in-ice-custody/"
+    },
+    {
+     "outlet": "wgowam.com",
+     "url": "https://www.wgowam.com/2026/12/04/russia-demands-release-of-journalist-held-in-ice-custody/"
+    },
+    {
+     "outlet": "kxly920.com",
+     "url": "https://kxly920.com/2026/12/03/russia-demands-release-of-journalist-held-in-ice-custody/"
+    },
+    {
+     "outlet": "kaok.com",
+     "url": "https://www.kaok.com/2026/12/04/russia-demands-release-of-journalist-held-in-ice-custody/"
+    },
+    {
+     "outlet": "wfnc640am.com",
+     "url": "https://www.wfnc640am.com/2026/12/04/russia-demands-release-of-journalist-held-in-ice-custody/"
+    }
+   ]
+  },
+  {
+   "id": "1a52e192264a63258dce3468c34bcfcf86466aa2",
+   "title": "Trump pushes for approval of US$1.5 trillion defence budget to counter China, other nations",
+   "url": "https://www.scmp.com/news/us/politics/article/3376957/trump-pushes-approval-us15-trillion-defence-budget-counter-china-other-nations",
+   "outlet": "scmp.com",
+   "published_at": "2026-12-05T04:37:37Z",
+   "image": "https://cdn.i-scmp.com/sites/default/files/styles/1280x720/public/d8/images/canvas/2026/12/05/e99a7821-4ef3-4933-b0ac-7049eb916435_0fdb5de1.jpg?itok=jlxWcR8-&v=1796445347",
+   "description": "First sitting US president to address Reagan National Defence Forum also says ‘peace through strength’ means winning AI-development race.",
+   "topic": "politics",
+   "kind": "original_reporting",
+   "score": 17.23,
+   "newsworthiness": 5,
+   "relevance": 5,
+   "outlet_count": 1,
+   "also_reported_by": []
+  },
+  {
+   "id": "26a7152fa0162ea9276fd662e2d9753c618d6a4a",
+   "title": "'It's completely off the charts': El Niño phenomenon is strongest since records began, UN declares",
+   "url": "https://www.bbc.co.uk/news/articles/cklyexwdev96o?at_medium=RSS&at_campaign=rss",
+   "outlet": "bbc.co.uk",
+   "published_at": "2026-12-05T10:09:33Z",
+   "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/a3a1/live/9b0528b0-eef9-11f1-99b6-a35a62fa4264.jpg",
+   "description": "This year's El Niño is the strongest since records began in 1950, the UN's weather and climate agency says.",
+   "topic": "climate",
+   "kind": "wire_copy",
+   "score": 17.19,
+   "newsworthiness": 4,
+   "relevance": 5,
+   "outlet_count": 11,
+   "also_reported_by": [
+    {
+     "outlet": "arstechnica.com",
+     "url": "https://arstechnica.com/science/2026/12/record-breaking-el-nino-could-wreak-havoc-well-into-2027/"
+    },
+    {
+     "outlet": "insideclimatenews.org",
+     "url": "https://insideclimatenews.org/news/03122026/el-nino-weather-extremes/"
+    },
+    {
+     "outlet": "japantimes.co.jp",
+     "url": "https://www.japantimes.co.jp/environment/2026/12/04/record-el-nino/"
+    },
+    {
+     "outlet": "dailymirror.lk",
+     "url": "https://www.dailymirror.lk/breaking-news/Supersized-El-Ni%C3%B1o-to-persist-into-2027-prolonging-extreme-weather-risk/108-356368"
+    },
+    {
+     "outlet": "wiky.com",
+     "url": "https://wiky.com/2026/12/03/supersized-el-nino-to-persist-into-2027-prolonging-extreme-weather-risk-wmo-says/"
+    },
+    {
+     "outlet": "cnbcafrica.com",
+     "url": "https://www.cnbcafrica.com/2026/supersized-el-nino-to-persist-into-2027-prolonging-extreme-weather-risk-wmo-says"
+    },
+    {
+     "outlet": "mymixfm.com",
+     "url": "https://mymixfm.com/2026/12/03/supersized-el-nino-to-persist-into-2027-prolonging-extreme-weather-risk-wmo-says/"
+    },
+    {
+     "outlet": "cbc.ca",
+     "url": "https://www.cbc.ca/news/climate/el-nino-wmo-2027-warmest-year-9.7445482"
+    },
+    {
+     "outlet": "kfgo.com",
+     "url": "https://kfgo.com/2026/12/03/supersized-el-nino-to-persist-into-2027-prolonging-extreme-weather-risk-wmo-says/"
+    },
+    {
+     "outlet": "the-star.co.ke",
+     "url": "https://www.the-star.co.ke/news/world/2026-12-03-record-breaking-el-nino-pushes-global-temperatures-to-new-heights"
+    }
+   ]
+  },
+  {
+   "id": "45013b1bdbd9e5c1f069c58af93ad84d01b65bce",
+   "title": "5 dead after fire at Russian nuclear arms research centre",
+   "url": "https://www.scmp.com/news/world/russia-central-asia/article/3376893/5-dead-after-fire-russian-nuclear-research-centre",
+   "outlet": "scmp.com",
+   "published_at": "2026-12-04T18:19:52Z",
+   "image": "https://cdn.i-scmp.com/sites/default/files/styles/1280x720/public/d8/images/canvas/2026/12/04/65b1c23f-ef40-44d2-aa41-16df0a813b01_c2be54c3.jpg?itok=FZPHq7u3&v=1796378520",
+   "description": "Authorities say the incident occurred in an area where nuclear materials were not being stored and that there is no threat to the public.",
+   "topic": "world",
+   "kind": "original_reporting",
+   "score": 17.17,
+   "newsworthiness": 4,
+   "relevance": 4,
+   "outlet_count": 107,
+   "also_reported_by": [
+    {
+     "outlet": "bbc.co.uk",
+     "url": "https://www.bbc.co.uk/news/articles/c8zx9325q13eo?at_medium=RSS&at_campaign=rss"
+    },
+    {
+     "outlet": "nytimes.com",
+     "url": "https://www.nytimes.com/2026/12/04/world/europe/russia-sarov-nuclear.html"
+    },
+    {
+     "outlet": "japantimes.co.jp",
+     "url": "https://www.japantimes.co.jp/news/2026/12/04/world/russia-nuclear-arms-facility-incident/"
+    },
+    {
+     "outlet": "dw.com",
+     "url": "https://www.dw.com/en/fire-at-russian-nuclear-research-center-kills-5-employees/a-80138476"
+    },
+    {
+     "outlet": "dailyrecord.co.uk",
+     "url": "https://www.dailyrecord.co.uk/news/uk-world-news/blaze-horror-sees-several-dead-37944357"
+    },
+    {
+     "outlet": "aljazeera.com",
+     "url": "https://www.aljazeera.com/news/2026/12/4/five-staff-killed-in-incident-at-russian-nuclear-research-centre?traffic_source=rss"
+    },
+    {
+     "outlet": "france24.com",
+     "url": "https://www.france24.com/en/europe/20261204-live-russia-hits-power-substations-around-kyiv-and-dnipro-in-overnight-strikes"
+    },
+    {
+     "outlet": "wyff4.com",
+     "url": "https://www.wyff4.com/article/russia-sarov-nuclear-research-center-fire/74609497"
+    },
+    {
+     "outlet": "ktbs.com",
+     "url": "https://www.ktbs.com/news/world/an-emergency-at-russia-s-main-nuclear-research-center-leaves-5-dead/article_a883cf33-6551-50cd-b84f-b3640ed5f587.html"
+    },
+    {
+     "outlet": "en.apa.az",
+     "url": "https://en.apa.az/cis-countries/five-killed-in-accident-at-russias-sarov-nuclear-center-updated-1-540170"
+    }
+   ]
+  },
+  {
+   "id": "27c721cde5243f5150ae44144e81b86a5ca4502f",
+   "title": "The NSA wants everyone handling vital data to get ready for a postquantum encryption world",
+   "url": "https://www.scientificamerican.com/article/the-nsa-wants-everyone-handling-vital-data-to-get-ready-for-a-postquantum-encryption-world/",
+   "outlet": "scientificamerican.com",
+   "published_at": "2026-12-05T00:01:00Z",
+   "image": "https://static.scientificamerican.com/dam/asset/c63ab0f6-da1d-470f-b335-8787215c09a6/NSA-logo.jpg?m=1796246469.366&w=1200",
+   "description": "While the agency doesn’t cite a specific incident in a new advisory, the statement comes just days after Anthropic claimed it found an algorithm that could threaten even the most powerful cybersecurity",
+   "topic": "tech",
+   "kind": "original_reporting",
+   "score": 17.16,
+   "newsworthiness": 4,
+   "relevance": 5,
+   "outlet_count": 19,
+   "also_reported_by": [
+    {
+     "outlet": "cbsnews.com",
+     "url": "https://www.cbsnews.com/video/nsa-urging-government-agencies-to-beef-up-cybersecurity-amid-ai-threat/"
+    },
+    {
+     "outlet": "wjct.org",
+     "url": "https://news.wjct.org/tech/2026-12-04/nsa-says-ai-labs-have-discovered-vulnerabilities-in-encryption-tools"
+    },
+    {
+     "outlet": "redriverradio.org",
+     "url": "https://www.redriverradio.org/2026-12-04/nsa-says-ai-labs-have-discovered-vulnerabilities-in-encryption-tools"
+    },
+    {
+     "outlet": "wqcs.org",
+     "url": "https://www.wqcs.org/2026-12-04/nsa-says-ai-labs-have-discovered-vulnerabilities-in-encryption-tools"
+    },
+    {
+     "outlet": "cnbc.com",
+     "url": "https://www.cnbc.com/2026/12/03/tech-microsoft-anthropic-quantum-crypto-nsa-warning.html"
+    },
+    {
+     "outlet": "japantimes.co.jp",
+     "url": "https://www.japantimes.co.jp/business/2026/12/03/tech/tech-companies-advanced-encryption-warning/"
+    },
+    {
+     "outlet": "rnz.co.nz",
+     "url": "https://www.rnz.co.nz/news/world/2983193/do-not-ignore-this-us-tech-companies-urge-adoption-of-advanced-encryption-as-soon-as-possible"
+    },
+    {
+     "outlet": "brisbanetimes.com.au",
+     "url": "https://www.brisbanetimes.com.au/technology/tech-companies-jointly-issue-extraordinary-warning-on-encryption-as-ai-advances-20261203-p61jpv.html"
+    },
+    {
+     "outlet": "watoday.com.au",
+     "url": "https://www.watoday.com.au/technology/tech-companies-jointly-issue-extraordinary-warning-on-encryption-as-ai-advances-20261203-p61jpv.html"
+    },
+    {
+     "outlet": "smh.com.au",
+     "url": "https://www.smh.com.au/technology/tech-companies-jointly-issue-extraordinary-warning-on-encryption-as-ai-advances-20261203-p61jpv.html"
+    }
+   ]
+  },
+  {
+   "id": "1bbc6d66d5d3a5d61c23690e62d73cf5459317b1",
+   "title": "'Gnarly' storm causes flash flooding and rescues across southern California",
+   "url": "https://www.bbc.co.uk/news/articles/cq36gz582ex6o?at_medium=RSS&at_campaign=rss",
+   "outlet": "bbc.co.uk",
+   "published_at": "2026-12-04T10:00:00Z",
+   "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/8e55/live/30f0c5f0-ede7-11f1-8f7f-9f802976b4bc.jpg",
+   "description": "At least one person - a 72-year-old man who was swept from his home in a flash flood - is presumed dead.",
+   "topic": "us",
+   "kind": "original_reporting",
+   "score": 17.04,
+   "newsworthiness": 4,
+   "relevance": 5,
+   "outlet_count": 34,
+   "also_reported_by": [
+    {
+     "outlet": "theguardian.com",
+     "url": "https://www.theguardian.com/environment/2026/dec/04/record-rainfall-california-flooding-mudslides"
+    },
+    {
+     "outlet": "pbs.org",
+     "url": "https://www.pbs.org/newshour/show/southern-california-assess-damage-from-powerful-storm-and-floods"
+    },
+    {
+     "outlet": "nytimes.com",
+     "url": "https://www.nytimes.com/2026/12/02/us/la-floods-california-storm-rain.html"
+    },
+    {
+     "outlet": "greenocktelegraph.co.uk",
+     "url": "https://www.greenocktelegraph.co.uk/news/national/26780647.storm-unleashes-mudslides-widespread-flooding-across-parts-california/"
+    },
+    {
+     "outlet": "gazetteherald.co.uk",
+     "url": "https://www.gazetteherald.co.uk/news/national/26780647.storm-unleashes-mudslides-widespread-flooding-across-parts-california/"
+    },
+    {
+     "outlet": "nbcnews.com",
+     "url": "https://www.nbcnews.com/now/video/southern-california-hit-by-heavy-rains-and-flash-flooding-274447429675"
+    },
+    {
+     "outlet": "kabc.com",
+     "url": "https://www.kabc.com/2026/12/02/powerful-winter-storm-triggers-flooding-and-evacuations-across-southern-california/"
+    },
+    {
+     "outlet": "southwalesguardian.co.uk",
+     "url": "https://www.southwalesguardian.co.uk/news/national/26780647.storm-unleashes-mudslides-widespread-flooding-across-parts-california/"
+    },
+    {
+     "outlet": "eveshamjournal.co.uk",
+     "url": "https://www.eveshamjournal.co.uk/news/national/26780647.storm-unleashes-mudslides-widespread-flooding-across-parts-california/"
+    },
+    {
+     "outlet": "wirralglobe.co.uk",
+     "url": "https://www.wirralglobe.co.uk/news/national/26780647.storm-unleashes-mudslides-widespread-flooding-across-parts-california/"
+    }
+   ]
+  },
+  {
+   "id": "d970f7bcfc1c17bffe5fe55f54a66cce4c2b1134",
+   "title": "Man in hospital after being shot by ICE officer in Texas",
+   "url": "https://www.aljazeera.com/news/2026/12/5/man-in-hospital-after-being-shot-by-ice-officer-in-texas?traffic_source=rss",
+   "outlet": "aljazeera.com",
+   "published_at": "2026-12-05T10:00:00Z",
+   "image": "https://www.aljazeera.com/wp-content/uploads/2026/12/AP26338818816797-1796439562.jpg?resize=1920%2C1440",
+   "description": "Incident in San Antonio is latest in string of shootings across US as agents carry out Trump's mass deportation drive.",
+   "topic": "us",
+   "kind": "original_reporting",
+   "score": 17.04,
+   "newsworthiness": 4,
+   "relevance": 5,
+   "outlet_count": 9,
+   "also_reported_by": [
+    {
+     "outlet": "scmp.com",
+     "url": "https://www.scmp.com/news/world/united-states-canada/article/3376965/us-immigration-agent-shoots-man-texas-leaving-him-critical-surgery"
+    },
+    {
+     "outlet": "dw.com",
+     "url": "https://www.dw.com/en/us-immigration-agent-shoots-critically-injures-man-in-texas/a-80147265?maca=en-rss-en-all-1573-rdf"
+    },
+    {
+     "outlet": "cbsnews.com",
+     "url": "https://www.cbsnews.com/news/man-shot-ice-san-antonio/"
+    },
+    {
+     "outlet": "nytimes.com",
+     "url": "https://www.nytimes.com/2026/12/04/us/ice-shooting-san-antonio.html"
+    },
+    {
+     "outlet": "pbs.org",
+     "url": "https://www.pbs.org/newshour/nation/san-antonio-police-say-a-person-shot-by-ice-officer-is-hospitalized-in-critical-condition"
+    },
+    {
+     "outlet": "thegazette.com",
+     "url": "http://www.thegazette.com/news/national/ice-officer-shoots-man-near-a-san-antonio-strip-mall/article_6a70ddb1-82c4-5c7d-8d92-7fe1d9a284d6.html"
+    },
+    {
+     "outlet": "japantimes.co.jp",
+     "url": "https://www.japantimes.co.jp/news/2026/12/05/world/crime-legal/ice-agent-shoots-man-texas/"
+    },
+    {
+     "outlet": "grenadachronicle.com",
+     "url": "https://grenadachronicle.com/man-in-hospital-after-being-shot-by-ice-officer-in-texas/"
+    }
+   ]
+  },
+  {
+   "id": "29b196a8238b37bfd03ef48c581e6156fe63c0c3",
+   "title": "UK, France ambassadors summoned by Russia after ‘fake’ call: What we know",
+   "url": "https://www.aljazeera.com/news/2026/12/4/uk-france-ambassadors-summoned-by-russia-after-fake-call-what-we-know?traffic_source=rss",
+   "outlet": "aljazeera.com",
+   "published_at": "2026-12-05T10:14:11Z",
+   "image": "https://www.aljazeera.com/wp-content/uploads/2026/12/afp_6b1279704819-1796372848_fc0fab-1796374263.jpg?resize=1200%2C630&quality=80",
+   "description": "UK and France say 'transcript' of call in which leaders allegedly discussed prolonging the Ukraine war is fake.",
+   "topic": "world",
+   "kind": "original_reporting",
+   "score": 16.72,
+   "newsworthiness": 4,
+   "relevance": 4,
+   "outlet_count": 23,
+   "also_reported_by": [
+    {
+     "outlet": "france24.com",
+     "url": "https://www.france24.com/en/europe/20261203-russia-summons-uk-french-ambassadors-over-fake-macron-burnham-call-on-ukraine"
+    },
+    {
+     "outlet": "pbs.org",
+     "url": "https://www.pbs.org/newshour/world/russia-complains-to-uk-and-france-over-alleged-macron-burnham-transcript-branded-as-a-fake"
+    },
+    {
+     "outlet": "bbc.co.uk",
+     "url": "https://www.bbc.co.uk/news/articles/ck987p066nllo?at_medium=RSS&at_campaign=rss"
+    },
+    {
+     "outlet": "dw.com",
+     "url": "https://www.dw.com/en/ukraine-uk-france-dismiss-call-transcript-as-nonsense/live-80140321?maca=en-rss-en-all-1573-rdf"
+    },
+    {
+     "outlet": "nytimes.com",
+     "url": "https://www.nytimes.com/2026/12/03/world/europe/russia-france-britain-disinformation.html"
+    },
+    {
+     "outlet": "finchannel.com",
+     "url": "https://finchannel.com/russian-propaganda-targets-britain-france-and-germany/144142/world-2/europe/2026/12/"
+    },
+    {
+     "outlet": "naharnet.com",
+     "url": "https://www.naharnet.com/stories/en/324209-uk-top-diplomat-slams-desperate-russia-tactics-over-burnham-macron-call-nonsense"
+    },
+    {
+     "outlet": "irishtimes.com",
+     "url": "https://www.irishtimes.com/world/europe/2026/12/04/russia-pushes-widely-dismissed-transcript-of-french-british-plot-to-help-seize-kaliningrad/"
+    },
+    {
+     "outlet": "rockymounttelegram.com",
+     "url": "http://www.rockymounttelegram.com/news/national/russia-summons-uk-and-french-ambassadors-over-alleged-macron-burnham-transcript-branded-fake/article_246c2a46-37ca-5d34-ab0b-13b092eeb856.html"
+    },
+    {
+     "outlet": "clickorlando.com",
+     "url": "https://www.clickorlando.com/news/world/2026/12/04/russia-summons-uk-and-french-ambassadors-over-alleged-macron-burnham-transcript-branded-fake/"
+    }
+   ]
+  },
+  {
+   "id": "0afda00997524c3eb8bd1a74c0e2ff29455d16ec",
+   "title": "Nepal declares dead thousands of people missing after August floods",
+   "url": "https://www.aljazeera.com/news/2026/12/3/nepal-declares-dead-thousands-of-people-missing-after-august-floods?traffic_source=rss",
+   "outlet": "aljazeera.com",
+   "published_at": "2026-12-04T10:45:00Z",
+   "image": "https://www.aljazeera.com/wp-content/uploads/2026/12/getty_6b112140bc-1796284736.jpg?resize=1920%2C1440",
+   "description": "Nepal had previously listed over 5,500 missing, but the exact number after Thursday's announcement was still unclear.",
+   "topic": "world",
+   "kind": "original_reporting",
+   "score": 16.62,
+   "newsworthiness": 5,
+   "relevance": 3,
+   "outlet_count": 19,
+   "also_reported_by": [
+    {
+     "outlet": "surinametimes.com",
+     "url": "https://www.surinametimes.com/artikel/nepal-death-toll-jumps-to-3915-from-august-flood"
+    },
+    {
+     "outlet": "nytimes.com",
+     "url": "https://www.nytimes.com/article/nepal-tibet-flood-death-toll.html"
+    },
+    {
+     "outlet": "dw.com",
+     "url": "https://www.dw.com/en/nepal-declares-3-915-people-dead-more-than-three-months-after-a-flash-flood-devastated-its-himalayan-border-region/a-80125183?maca=en-rss-en-all-1573-rdf"
+    },
+    {
+     "outlet": "bbc.co.uk",
+     "url": "https://www.bbc.co.uk/news/articles/crvg2xldnkk8o?at_medium=RSS&at_campaign=rss"
+    },
+    {
+     "outlet": "wsls.com",
+     "url": "https://www.wsls.com/news/world/2026/12/03/nepal-declares-thousands-missing-in-august-floods-dead-clearing-way-for-closure-death-certificates/"
+    },
+    {
+     "outlet": "lancasteronline.com",
+     "url": "https://lancasteronline.com/news/world/nepal-declares-thousands-missing-in-august-floods-dead-clearing-way-for-closure-death-certificates/article_21d6517f-ec60-578c-b47d-2ce61425f0f7.html"
+    },
+    {
+     "outlet": "reflector.com",
+     "url": "http://www.reflector.com/news/national/nepal-declares-thousands-missing-in-august-floods-dead-clearing-way-for-closure-death-certificates/article_94357f22-a6b8-582d-8f41-fa9f77ecc6dd.html"
+    },
+    {
+     "outlet": "lbc.co.uk",
+     "url": "https://www.lbc.co.uk/article/nepal-thousands-dead-flood-5HjdnxF_2/"
+    },
+    {
+     "outlet": "smh.com.au",
+     "url": "https://www.smh.com.au/world/asia/nepal-declares-thousands-missing-in-august-floods-dead-clearing-way-for-closure-20261203-p61jow.html"
+    },
+    {
+     "outlet": "freepressjournal.in",
+     "url": "https://www.freepressjournal.in/world/nepal-officially-declares-3915-missing-flood-victims-dead-including-3292-nepalis-and-623-foreigners-from-19-countries"
+    }
+   ]
+  },
+  {
+   "id": "5594037868e3a2f94e95f49438ff3f3d7d8eccdd",
+   "title": "U.S. labor market unexpectedly lost 6,000 jobs in November",
+   "url": "https://www.cbsnews.com/video/us-labor-market-unexpectedly-lost-6000-jobs-in-november/",
+   "outlet": "cbsnews.com",
+   "published_at": "2026-12-05T10:15:00Z",
+   "image": "https://assets1.cbsnewsstatic.com/hub/i/r/2026/12/05/9ab44708-9ac3-4fda-8bf3-8b1879d07028/thumbnail/1200x630/563b23ecb068af7b6781fdafe9d2dd1a/cbsn-fusion-us-labor-market-unexpectedly-lost-6000-jobs-in-november-thumbnail.jpg",
+   "description": "The U.S. economy unexpectedly lost 6,000 jobs in November, according to the Bureau of Labor Statistics, while economists were predicting a gain of 90,000 jobs. CBS News' Kelly O'Grady explains.",
+   "topic": "business",
+   "kind": "original_reporting",
+   "score": 16.62,
+   "newsworthiness": 4,
+   "relevance": 5,
+   "outlet_count": 5,
+   "also_reported_by": [
+    {
+     "outlet": "cnbc.com",
+     "url": "https://www.cnbc.com/2026/12/04/jobs-report-november-2026-.html"
+    },
+    {
+     "outlet": "pbs.org",
+     "url": "https://www.pbs.org/newshour/show/economy-closer-to-1920s-than-we-should-be-comfortable-with-economist-warns"
+    },
+    {
+     "outlet": "scmp.com",
+     "url": "https://www.scmp.com/news/world/united-states-canada/article/3376924/us-economy-sheds-6000-jobs-november-missing-expectations"
+    },
+    {
+     "outlet": "aawsat.com",
+     "url": "https://english.aawsat.com/business/5349250-us-economy-unexpectedly-shed-6000-jobs-november-unemployment-rate-falls-40"
+    }
+   ]
+  },
+  {
+   "id": "796e04829e50daf4bf92b80164cd4ed839842807",
+   "title": "Trump defends Jensen Huang day after Nvidia CEO's grilling in Congress",
+   "url": "https://www.bbc.co.uk/news/articles/cm4gn0k3yl1do?at_medium=RSS&at_campaign=rss",
+   "outlet": "bbc.co.uk",
+   "published_at": "2026-12-05T10:15:00Z",
+   "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/82d3/live/a79b13e0-efea-11f1-94e8-f5fc2bd6120d.jpg",
+   "description": "The US president called chips \"the most powerful weapon in the world\" and said Huang must be protected.",
+   "topic": "politics",
+   "kind": "original_reporting",
+   "score": 16.62,
+   "newsworthiness": 4,
+   "relevance": 5,
+   "outlet_count": 5,
+   "also_reported_by": [
+    {
+     "outlet": "cbsnews.com",
+     "url": "https://www.cbsnews.com/video/trump-visits-plant-that-makes-ai-chips-for-nvidia-without-huang/"
+    },
+    {
+     "outlet": "pbs.org",
+     "url": "https://www.pbs.org/newshour/show/why-the-u-s-wants-to-keep-advanced-ai-chips-out-of-chinas-hands"
+    },
+    {
+     "outlet": "independent.co.uk",
+     "url": "https://www.independent.co.uk/news/world/americas/us-politics/trump-chip-factory-arizona-huang-b3097151.html"
+    },
+    {
+     "outlet": "nytimes.com",
+     "url": "https://www.nytimes.com/2026/12/04/us/politics/trump-phoenix-tsmc-nvidia-chips.html"
+    }
+   ]
+  },
+  {
+   "id": "a5d9a7f6d91369b6e68a1463906b54daec7b1838",
+   "title": "Tunisia: At least 23 people dead after migrant boat capsizes",
+   "url": "https://www.dw.com/en/tunisia-at-least-23-people-dead-after-migrant-boat-capsizes/a-80147052?maca=en-rss-en-all-1573-rdf",
+   "outlet": "dw.com",
+   "published_at": "2026-12-05T10:00:00Z",
+   "image": "https://static.dw.com/image/69758277_6.jpg",
+   "description": "Local authorities said the people were migrants from countries in sub-Saharan Africa who were attempting to reach Italy. Four children were among the dead.",
+   "topic": "world",
+   "kind": "original_reporting",
+   "score": 16.61,
+   "newsworthiness": 4,
+   "relevance": 5,
+   "outlet_count": 5,
+   "also_reported_by": [
+    {
+     "outlet": "lbc.co.uk",
+     "url": "https://www.lbc.co.uk/article/four-children-among-23-migrants-dead-5Hjdp4Y_2/"
+    },
+    {
+     "outlet": "khaama.com",
+     "url": "https://www.khaama.com/migrants-dead-boat-sinks-off-tunisia/"
+    },
+    {
+     "outlet": "samaa.tv",
+     "url": "https://www.samaa.tv/2087361575-at-least-23-african-migrants-die-after-boat-sinks-off-tunisia"
+    },
+    {
+     "outlet": "ghanamma.com",
+     "url": "https://www.ghanamma.com/2026/12/05/tunisia-migrant-boat-sinking-leaves-23-dead/"
+    }
+   ]
+  },
+  {
+   "id": "08afe509be824901492ee8b18a0a054faaf828fd",
+   "title": "Trump administration proposes new school meal rules and a research definition of ultraprocessed foods",
+   "url": "https://www.dw.com/en/trump-administration-proposes-new-school-meal-rules-and-a-research-definition-of-ultraprocessed-foods/a-80124561?maca=en-rss-en-all-1573-rdf",
+   "outlet": "dw.com",
+   "published_at": "2026-12-04T09:45:00Z",
+   "image": "https://static.dw.com/image/80124680_6.jpg",
+   "description": "Deep frying and artificial sweeteners would be off the menu in US school cafeterias under proposed federal rules. A separate proposal would define ultraprocessed foods for researchers using ingredient lists.",
+   "topic": "health",
+   "kind": "original_reporting",
+   "score": 16.58,
+   "newsworthiness": 4,
+   "relevance": 5,
+   "outlet_count": 18,
+   "also_reported_by": [
+    {
+     "outlet": "abcnews.com",
+     "url": "https://abcnews.com/Health/trump-administration-announce-school-meals-guidelines-definition-ultra/story?id=138596434"
+    },
+    {
+     "outlet": "science.org",
+     "url": "https://www.science.org/content/article/researchers-baffled-u-s-rollout-ultraprocessed-food-definition"
+    },
+    {
+     "outlet": "foodsafetynews.com",
+     "url": "https://www.foodsafetynews.com/2026/12/link-available-to-file-comments-on-proposed-definition-of-ultra-processed-foods/"
+    },
+    {
+     "outlet": "cbsnews.com",
+     "url": "https://www.cbsnews.com/news/school-lunch-rules-ultraprocessed-food-definition/"
+    },
+    {
+     "outlet": "pbs.org",
+     "url": "https://www.pbs.org/newshour/health/watch-rollins-and-rfk-jr-unveil-definition-of-ultraprocessed-food-proposed-school-lunch-rules"
+    },
+    {
+     "outlet": "npr.org",
+     "url": "https://www.npr.org/2026/12/02/nx-s1-6062911/trump-administration-proposes-new-school-lunch-rules-and-a-definition-of-ultraprocessed-food"
+    },
+    {
+     "outlet": "cnbc.com",
+     "url": "https://www.cnbc.com/2026/12/02/ultraprocessed-foods-federal-definition.html"
+    },
+    {
+     "outlet": "thehill.com",
+     "url": "https://thehill.com/newsletters/healthcare/6255629-usda-hhs-unveil-ultraprocessed-foods-definition/"
+    },
+    {
+     "outlet": "publicradioeast.org",
+     "url": "https://www.publicradioeast.org/2026-12-03/trump-administration-proposes-new-definition-for-ultraprocessed-food"
+    },
+    {
+     "outlet": "wncw.org",
+     "url": "https://www.wncw.org/2026-12-02/trump-administration-proposes-new-school-lunch-rules-and-a-definition-of-ultraprocessed-food"
+    }
+   ]
+  },
+  {
+   "id": "96de1a43d59be1dd2ed55cf4ac24fcde88282c5e",
+   "title": "Gaza's tent camps are inundated with mud, trash and sewage",
+   "url": "https://www.cbsnews.com/video/gaza-flooding-tent-camps/",
+   "outlet": "cbsnews.com",
+   "published_at": "2026-12-05T10:54:13Z",
+   "image": "https://assets1.cbsnewsstatic.com/hub/i/r/2026/12/04/121cfce5-a601-4193-99f1-56c9a1dd4a3c/thumbnail/1200x630/6c86b5615bb153aa5d2707cc3eed03c2/gaza1.png",
+   "description": "Gaza's tent camps are turning into rivers of mud, trash and raw sewage as heavy flooding sweeps through makeshift shelters along the coastline. More than a year after the ceasefire, around 1.4 million Palestinians are still living in tents or makeshift shelters, while much of Gaza's infrastructure remains in ruins. Aid workers warn that temporary fixes and winter supplies are no substitute for the large-scale reconstruction needed to address the crisis. CBS News' Dov Lieber has more.",
+   "topic": "world",
+   "kind": "original_reporting",
+   "score": 16.49,
+   "newsworthiness": 4,
+   "relevance": 5,
+   "outlet_count": 4,
+   "also_reported_by": [
+    {
+     "outlet": "dailysabah.com",
+     "url": "https://www.dailysabah.com/world/mid-east/gaza-floods-leave-displaced-palestinians-exposed-to-cold-disease"
+    },
+    {
+     "outlet": "aljazeera.com",
+     "url": "https://www.aljazeera.com/video/newsfeed/2026/12/5/gaza-families-face-winter-storms-in-fragile-flooded-tents?traffic_source=rss"
+    },
+    {
+     "outlet": "pbs.org",
+     "url": "https://www.pbs.org/newshour/show/gazas-suffering-deepens-as-heavy-rains-flood-tent-camps"
+    }
+   ]
+  },
+  {
+   "id": "4d1a9804ff6935a88be392d3649e9a9744e4c8a1",
+   "title": "Washington judge pauses state ban on transgender athletes in girls’ sports at last minute",
+   "url": "https://www.nbcnews.com/politics/politics-news/judge-blocks-washington-state-transgender-sports-law-rcna612739",
+   "outlet": "nbcnews.com",
+   "published_at": "2026-12-05T10:15:00Z",
+   "image": "https://media-cldnry.s-nbcnews.com/image/upload/t_fit_1500w/rockcms/2026-12/261203-Transgender-Rights-Sports-vsb-1923-96c085.jpg",
+   "description": "Voters last month approved the law banning trans student athletes from playing on female sports teams.  It was set to take effect today.",
+   "topic": "us",
+   "kind": "original_reporting",
+   "score": 16.46,
+   "newsworthiness": 4,
+   "relevance": 5,
+   "outlet_count": 4,
+   "also_reported_by": [
+    {
+     "outlet": "ipowerrichmond.com",
+     "url": "https://ipowerrichmond.com/4580246/washington-judge-blocks-trans-athlete-ban/"
+    },
+    {
+     "outlet": "nytimes.com",
+     "url": "https://www.nytimes.com/2026/12/03/us/politics/washington-state-transgender-girls-sports.html"
+    },
+    {
+     "outlet": "pbs.org",
+     "url": "https://www.pbs.org/newshour/politics/washington-judge-halts-new-ban-on-transgender-girls-from-girls-school-sports"
+    }
+   ]
+  },
+  {
+   "id": "70c8dffd14c1015f1d3c4f179b335d2af8585a95",
+   "title": "Nvidia delays SEC quarterly report as it probes Huang's affairs",
+   "url": "https://www.cbsnews.com/news/nvidia-delays-sec-quarterly-report-material-weaknesses-internal-controls-jensen-huang/",
+   "outlet": "cbsnews.com",
+   "published_at": "2026-12-05T10:15:00Z",
+   "image": "https://assets3.cbsnewsstatic.com/hub/i/r/2026/12/05/d5e4875d-8b3a-4ca1-8b13-993901856b8f/thumbnail/1200x630/94a598f93c056fbe195a91a16cd9a04c/gettyimages-2307472245.jpg",
+   "description": "Nvidia said in a filing with the SEC that it is still investigating whether Jensen Huang's affair with Alice Huang violated U.S. laws or company policies.",
+   "topic": "business",
+   "kind": "original_reporting",
+   "score": 16.46,
+   "newsworthiness": 4,
+   "relevance": 5,
+   "outlet_count": 4,
+   "also_reported_by": [
+    {
+     "outlet": "businesstoday.in",
+     "url": "https://www.businesstoday.in/technology/news/story/from-950-billion-recovery-to-a-fresh-sell-off-nvidias-jensen-huang-problem-is-far-from-over-571432-2026-12-05"
+    },
+    {
+     "outlet": "pbs.org",
+     "url": "https://www.pbs.org/newshour/economy/nvidia-misses-sec-deadline-for-quarterly-report-as-it-investigates-ceo-jensen-huangs-affairs"
+    },
+    {
+     "outlet": "japantimes.co.jp",
+     "url": "https://www.japantimes.co.jp/business/2026/12/05/tech/nvidia-delays-quarterly-filing/"
+    }
+   ]
+  },
+  {
+   "id": "73df32e1d00440563af043b4db47b0839f4b6335",
+   "title": "Anthropic, OpenAI, and others push for urgent upgrade to advanced encryption",
+   "url": "https://www.theverge.com/ai-artificial-intelligence/1049263/cisa-anthropic-openai-cryptographic-security-statement",
+   "outlet": "theverge.com",
+   "published_at": "2026-12-03T23:59:59Z",
+   "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2025/03/STKS505_QUANTUM_COMPUTING_C.jpg?quality=90&strip=all&crop=0%2C10.732984293194%2C100%2C78.534031413613&w=1200",
+   "description": "US tech giants join the call to urgently implement post-quantum cryptography standards",
+   "topic": "tech",
+   "kind": "original_reporting",
+   "score": 16.29,
+   "newsworthiness": 4,
+   "relevance": 5,
+   "outlet_count": 12,
+   "also_reported_by": [
+    {
+     "outlet": "pbs.org",
+     "url": "https://www.pbs.org/newshour/show/tech-companies-issue-warning-on-ai-threats-to-encryption-and-cybersecurity"
+    },
+    {
+     "outlet": "nature.com",
+     "url": "https://www.nature.com/articles/d41586-026-03971-7"
+    },
+    {
+     "outlet": "abcnews.com",
+     "url": "https://abcnews.com/Business/ignore-tech-government-urge-action-amid-ai-cybersecurity/story?id=138627949"
+    },
+    {
+     "outlet": "nbcnews.com",
+     "url": "https://www.nbcnews.com/tech/tech-news/tech-giants-statement-upgrade-encryption-ai-advances-anthropic-nsa-rcna612556"
+    },
+    {
+     "outlet": "thehill.com",
+     "url": "https://thehill.com/policy/technology/6255787-nsa-urges-pqc-transition/"
+    },
+    {
+     "outlet": "axios.com",
+     "url": "https://www.axios.com/2026/12/03/tech-giants-join-us-in-urgent-encryption-warning"
+    },
+    {
+     "outlet": "bbc.co.uk",
+     "url": "https://www.bbc.co.uk/news/articles/cm9w9xrkqk5no?at_medium=RSS&at_campaign=rss"
+    },
+    {
+     "outlet": "the-star.co.ke",
+     "url": "https://www.the-star.co.ke/news/world/2026-12-03-tech-companies-issue-urgent-call-for-advanced-security-over-ai-threat"
+    },
+    {
+     "outlet": "express.co.uk",
+     "url": "https://www.express.co.uk/news/uk/2271280/significant-ai-threat-warning-issued"
+    },
+    {
+     "outlet": "aol.co.uk",
+     "url": "https://www.aol.co.uk/articles/tech-giants-call-global-security-091439000.html"
+    }
+   ]
+  },
+  {
+   "id": "96c059cc7d1bf4a6ccb6ef0f575bfa7b50bf6d91",
+   "title": "ICE releases Chinese Princeton PhD student Eva Yi Xie after judge’s ruling",
+   "url": "https://www.scmp.com/news/us/article/3376942/chinese-princeton-phd-student-released-ice-custody-after-judges-ruling",
+   "outlet": "scmp.com",
+   "published_at": "2026-12-05T11:02:51Z",
+   "image": "https://cdn.i-scmp.com/sites/default/files/styles/1280x720/public/d8/images/canvas/2026/12/05/78284be0-7160-4926-ba6d-bf7d0c882e68_3a563961.jpg?itok=OEpyLo9v&v=1796423779",
+   "description": "Judge says government failed to justify Eva Yi Xie’s detention, bars ICE from rearresting her while her asylum application is pending.",
+   "topic": "us",
+   "kind": "original_reporting",
+   "score": 16.29,
+   "newsworthiness": 4,
+   "relevance": 5,
+   "outlet_count": 3,
+   "also_reported_by": [
+    {
+     "outlet": "nytimes.com",
+     "url": "https://www.nytimes.com/2026/12/04/us/princeton-chinese-student-released-ice.html"
+    },
+    {
+     "outlet": "pbs.org",
+     "url": "https://www.pbs.org/newshour/nation/chinese-neuroscience-researcher-at-princeton-released-from-ice-detention"
+    }
+   ]
+  },
+  {
+   "id": "3d992902ba201a683132e64cfaa8090ce0d72daa",
+   "title": "Democrat Jake Johnson flips Minnesota House seat in major upset",
+   "url": "https://www.cbsnews.com/news/jake-johnson-democrat-first-congressional-district/",
+   "outlet": "cbsnews.com",
+   "published_at": "2026-12-04T11:15:00Z",
+   "image": "https://assets1.cbsnewsstatic.com/hub/i/r/2026/10/13/682aadba-ee9d-4cfd-b105-8ca612ea2a1d/thumbnail/1200x630/9300dc9e266f438476a46b11b8a41c5e/jake-johnson-mn-house-d1-2026.jpg",
+   "description": "Democrat Jake Johnson flipped Minnesota's 1st Congressional District after a dayslong recount confirmed his narrow victory over Republican Rep. Brad Finstad, CBS News projected Thursday.",
+   "topic": "us",
+   "kind": "original_reporting",
+   "score": 16.16,
+   "newsworthiness": 4,
+   "relevance": 5,
+   "outlet_count": 10,
+   "also_reported_by": [
+    {
+     "outlet": "thehill.com",
+     "url": "https://thehill.com/homenews/campaign/6175487-johnson-defeats-incumbent-finstad-minnesota/"
+    },
+    {
+     "outlet": "abcnews.com",
+     "url": "https://abcnews.com/Politics/wireStory/democrat-jake-johnson-wins-minnesota-us-house-district-138652833"
+    },
+    {
+     "outlet": "nytimes.com",
+     "url": "https://www.nytimes.com/2026/12/03/us/politics/democrats-260-house-seats-minnesota-jake-johnson.html"
+    },
+    {
+     "outlet": "nbcnews.com",
+     "url": "https://www.nbcnews.com/politics/2026-election/democrat-wins-house-recount-minnesota-pushing-partys-majority-260-seat-rcna612407"
+    },
+    {
+     "outlet": "jpost.com",
+     "url": "https://www.jpost.com/us-elections/article-917095"
+    },
+    {
+     "outlet": "bnonews.com",
+     "url": "https://bnonews.com/index.php/2026/12/democrats-win-260th-house-seat-as-jake-johnson-wins-minnesota-recount/"
+    },
+    {
+     "outlet": "newser.com",
+     "url": "https://www.newser.com/story/401079/democrats-flip-minnesota-seat-expand-house-majority-to-260.html"
+    },
+    {
+     "outlet": "politico.com",
+     "url": "https://www.politico.com/news/2026/12/03/minnesotas-jake-johnson-becomes-the-260th-house-democrat-after-recount-confirms-his-victory-01192813"
+    },
+    {
+     "outlet": "iheart.com",
+     "url": "https://wmrn.iheart.com/content/2026-12-04-jake-johnson-win-gives-dems-260-seats/"
+    }
+   ]
+  },
+  {
+   "id": "c6a4c315e99e095077a339ea10d75077afd61ba2",
+   "title": "Exiled opposition leader Edmundo González returns to Venezuela",
+   "url": "https://www.bbc.co.uk/news/articles/c3702117kdj5o?at_medium=RSS&at_campaign=rss",
+   "outlet": "bbc.co.uk",
+   "published_at": "2026-12-04T11:15:00Z",
+   "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/3b65/live/158f41d0-ef9d-11f1-9475-63e4841fc6c1.jpg",
+   "description": "He is seen by many as the rightful winner of disputed 2024 elections, which were claimed by Nicolás Maduro.",
+   "topic": "world",
+   "kind": "original_reporting",
+   "score": 16.05,
+   "newsworthiness": 4,
+   "relevance": 4,
+   "outlet_count": 34,
+   "also_reported_by": [
+    {
+     "outlet": "aljazeera.com",
+     "url": "https://www.aljazeera.com/video/newsfeed/2026/12/4/venezuelas-rodriguez-asks-for-unity-as-edmundo-returns-from-exile?traffic_source=rss"
+    },
+    {
+     "outlet": "dw.com",
+     "url": "https://www.dw.com/en/venezuela-opposition-leader-urrutia-returns-after-27-months-in-exile/a-80137558?maca=en-rss-en-all-1573-rdf"
+    },
+    {
+     "outlet": "france24.com",
+     "url": "https://www.france24.com/en/americas/20261204-venezuela-opposition-figure-gonz%C3%A1lez-returns-home-after-two-years-in-exile"
+    },
+    {
+     "outlet": "nytimes.com",
+     "url": "https://www.nytimes.com/2026/12/03/world/americas/edmundo-gonzalez-venezuela-return.html"
+    },
+    {
+     "outlet": "npr.org",
+     "url": "https://www.npr.org/2026/12/04/nx-s1-6064742/edmundo-gonzalez-venezuela-return"
+    },
+    {
+     "outlet": "knpr.org",
+     "url": "https://knpr.org/npr/2026-12-03/edmundo-gonzalez-venezuelas-election-winner-returns-from-exile-in-spain"
+    },
+    {
+     "outlet": "ypradio.org",
+     "url": "https://www.ypradio.org/npr-news/2026-12-03/edmundo-gonzalez-venezuelas-election-winner-returns-from-exile-in-spain"
+    },
+    {
+     "outlet": "kawc.org",
+     "url": "https://www.kawc.org/npr-news/2026-12-03/edmundo-gonzalez-venezuelas-election-winner-returns-from-exile-in-spain"
+    },
+    {
+     "outlet": "the-star.co.ke",
+     "url": "https://www.the-star.co.ke/news/world/2026-12-04-exiled-opposition-leader-edmundo-gonzalez-returns-to-venezuela"
+    },
+    {
+     "outlet": "southcarolinapublicradio.org",
+     "url": "https://www.southcarolinapublicradio.org/news/2026-12-04/edmundo-gonzalez-venezuelas-election-winner-returns-from-exile-in-spain"
+    }
+   ]
+  },
+  {
+   "id": "9493d2961501d91f08a01a811e7ecaa3e823ee92",
+   "title": "Protests, clashes in Lebanon as Hezbollah calls 'day of rage'",
+   "url": "https://www.dw.com/en/protests-clashes-in-lebanon-as-hezbollah-calls-day-of-rage/a-80144708?maca=en-rss-en-all-1573-rdf",
+   "outlet": "dw.com",
+   "published_at": "2026-12-05T10:42:21Z",
+   "image": "https://static.dw.com/image/80144806_6.jpg",
+   "description": "Iran-backed Hezbollah is upset after explosives were seized and members arrested. Protesters gathered outside mosques across the country, while police and demonstrators clashed in the south of Beirut, a Hezbollah hub.",
+   "topic": "world",
+   "kind": "original_reporting",
+   "score": 15.98,
+   "newsworthiness": 4,
+   "relevance": 5,
+   "outlet_count": 2,
+   "also_reported_by": [
+    {
+     "outlet": "aljazeera.com",
+     "url": "https://www.aljazeera.com/news/2026/12/5/whats-next-for-lebanon-could-hezbollah-clash-with-the-government?traffic_source=rss"
+    }
+   ]
+  },
+  {
+   "id": "f10feaf64a8bcc4056b0ba03fc9497d457228660",
+   "title": "STAT+: Roche wins FDA approval for Gazyva to treat the most common form of lupus",
+   "url": "https://www.statnews.com/2026/12/04/fda-approval-roche-gazyva-new-treatment-lupus-sle/?utm_campaign=rss",
+   "outlet": "statnews.com",
+   "published_at": "2026-12-05T10:15:00Z",
+   "image": "https://www.statnews.com/wp-content/uploads/2026/12/AdobeStock_422228499_Editorial_Use_Only-1024x576.jpeg",
+   "description": "The FDA approved a Roche treatment for the most common form of lupus that is being targeted by a number of pharma giants.",
+   "topic": "health",
+   "kind": "original_reporting",
+   "score": 15.96,
+   "newsworthiness": 4,
+   "relevance": 5,
+   "outlet_count": 2,
+   "also_reported_by": [
+    {
+     "outlet": "finanzen.ch",
+     "url": "https://www.finanzen.ch/nachrichten/aktien/roche-receives-fda-approval-for-gazyva-gazyvaro-in-systemic-lupus-erythematosus-1036826889"
+    }
+   ]
+  },
+  {
+   "id": "35189cee73026a630292c3a4827463680c9921bb",
+   "title": "Trump touts US lead in AI race with China as TSMC pledges another US$100 billion",
+   "url": "https://www.scmp.com/news/us/article/3376941/trump-touts-us-lead-ai-race-china-tsmc-pledges-another-us100-billion",
+   "outlet": "scmp.com",
+   "published_at": "2026-12-04T22:57:28Z",
+   "image": "https://cdn.i-scmp.com/sites/default/files/styles/1280x720/public/d8/images/canvas/2026/12/05/ca48e907-9cd8-4395-9e5e-5beb019aa3d8_79a4e408.jpg?itok=nIeK4_6C&v=1796423356",
+   "description": "Taiwanese semiconductor giant breaks ground on latest Arizona plant as Washington seeks to bolster domestic chip production.",
+   "topic": "business",
+   "kind": "original_reporting",
+   "score": 15.78,
+   "newsworthiness": 4,
+   "relevance": 5,
+   "outlet_count": 3,
+   "also_reported_by": [
+    {
+     "outlet": "theverge.com",
+     "url": "https://www.theverge.com/gadgets/1050784/tsmc-us-chipmaking-groundbreaking-3nm"
+    },
+    {
+     "outlet": "cnbc.com",
+     "url": "https://www.cnbc.com/2026/12/04/tsmc-arizona-groundbreaking-trump-su.html"
+    }
+   ]
+  },
+  {
+   "id": "037b1352e005a5dffee7590d458e957447772de8",
+   "title": "Trump’s ICE hiring surge came with steep cuts to officer training, watchdog finds",
+   "url": "https://www.nbcnews.com/news/us-news/trump-ice-hiring-surge-came-steep-cuts-officer-training-watchdog-rcna612558",
+   "outlet": "nbcnews.com",
+   "published_at": "2026-12-04T10:45:00Z",
+   "image": "https://media-cldnry.s-nbcnews.com/image/upload/t_fit_1500w/rockcms/2026-10/261002-ice-officers-sjr-1212-025ceb.jpg",
+   "description": "The report, which focused on deportation officers, came as ICE has faced growing scrutiny over its actions, and an increasingly aggressive presence in American cities.",
+   "topic": "us",
+   "kind": "original_reporting",
+   "score": 15.66,
+   "newsworthiness": 4,
+   "relevance": 5,
+   "outlet_count": 5,
+   "also_reported_by": [
+    {
+     "outlet": "abcnews.com",
+     "url": "https://abcnews.com/US/ice-loosened-training-standards-thousands-officers-internal-watchdog/story?id=138631497"
+    },
+    {
+     "outlet": "themarysue.com",
+     "url": "https://www.themarysue.com/ice-cut-its-academy-for-new-officers-from-72-days-to-42-days-during-a-hiring-push-now-the-dhs-watchdog-says-the-cuts-weakened-officer-readiness/"
+    },
+    {
+     "outlet": "cbsnews.com",
+     "url": "https://www.cbsnews.com/news/ice-weakened-training-requirements-new-recruits/"
+    },
+    {
+     "outlet": "pbs.org",
+     "url": "https://www.pbs.org/newshour/politics/ice-weakened-officer-readiness-by-sharply-cutting-training-for-hiring-spree-watchdog-finds"
+    }
+   ]
+  },
+  {
+   "id": "fac6cd1183c525d1687485b1e3a3568f5ae54280",
+   "title": "Putin set to skip Trump-hosted G20 summit in Florida",
+   "url": "https://www.japantimes.co.jp/news/2026/12/05/world/politics/putin-skip-trump-g20-florida/",
+   "outlet": "japantimes.co.jp",
+   "published_at": "2026-12-04T23:15:00Z",
+   "image": "https://www.japantimes.co.jp/japantimes/uploads/images/2026/12/05/577661.JPG",
+   "description": "Putin’s likely no-show will come as a further blow to already dim hopes of a breakthrough on ending the Russia-Ukraine conflict.",
+   "topic": "world",
+   "kind": "original_reporting",
+   "score": 15.5,
+   "newsworthiness": 4,
+   "relevance": 5,
+   "outlet_count": 2,
+   "also_reported_by": [
+    {
+     "outlet": "scmp.com",
+     "url": "https://www.scmp.com/news/world/russia-central-asia/article/3376940/putin-set-skip-trump-hosted-g20-summit-florida"
+    }
+   ]
+  },
+  {
+   "id": "5be331ecdca19c78522edc51f38b530704be220c",
+   "title": "Keep AI under human control or risk extinction, Anthropic investor warns",
+   "url": "https://www.bbc.co.uk/news/articles/c6wy48yv4xw7o?at_medium=RSS&at_campaign=rss",
+   "outlet": "bbc.co.uk",
+   "published_at": "2026-12-05T10:59:40Z",
+   "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/caf5/live/0e9cdfb0-f05e-11f1-99a1-253766e7ad8b.jpg",
+   "description": "Billionaire Jaan Tallinn tells the BBC if governments do not act on Artifical Intelligence he expects \"human extinction in the next few years\".",
+   "topic": "tech",
+   "kind": "original_reporting",
+   "score": 15.49,
+   "newsworthiness": 4,
+   "relevance": 5,
+   "outlet_count": 1,
+   "also_reported_by": []
+  },
+  {
+   "id": "83f775fcdab86e1e5349d1a3bee46eec7908b307",
+   "title": "A Chinese immigrant chef dies after an NYC subway attack, 12-year-old among charged",
+   "url": "https://www.thepeterboroughexaminer.com/news/world/united-states/a-chinese-immigrant-chef-dies-after-an-nyc-subway-attack-12-year-old-among-charged/article_85096cd1-67ab-50b1-a5f7-fea12a12ae09.html",
+   "outlet": "thepeterboroughexaminer.com",
+   "published_at": "2026-12-05T10:30:00Z",
+   "image": "https://bloximages.chicago2.vip.townnews.com/thepeterboroughexaminer.com/content/tncms/assets/v3/editorial/c/50/c500a69d-f412-5c4b-a378-15818a4c9211/6b13b56022da4.image.jpg?crop=1735%2C911%2C0%2C84",
+   "description": "NEW YORK (AP) — A Chinese immigrant chef died Friday from injuries suffered when he was attacked on a New York City subway platform the night before Thanksgiving, and a",
+   "topic": "us",
+   "kind": "wire_copy",
+   "score": 15.47,
+   "newsworthiness": 4,
+   "relevance": 5,
+   "outlet_count": 8,
+   "also_reported_by": [
+    {
+     "outlet": "therecord.com",
+     "url": "https://www.therecord.com/news/world/united-states/a-chinese-immigrant-chef-dies-after-an-nyc-subway-attack-12-year-old-among-charged/article_669b0969-1d7a-5afa-961d-67725776a806.html"
+    },
+    {
+     "outlet": "stardem.com",
+     "url": "http://www.stardem.com/ap/nation/a-chinese-immigrant-chef-dies-after-an-nyc-subway-attack-12-year-old-among-charged/article_e34d69d2-a8f1-5d05-a44a-70ed004adce2.html"
+    },
+    {
+     "outlet": "thegazette.com",
+     "url": "http://www.thegazette.com/news/national/a-chinese-immigrant-chef-dies-after-an-nyc-subway-attack-12-year-old-among-charged/article_3ab88ed0-14e0-5123-8a15-3409edaf4fbe.html"
+    },
+    {
+     "outlet": "winknews.com",
+     "url": "https://www.winknews.com/news/international/a-chinese-immigrant-chef-dies-after-an-nyc-subway-attack-12-year-old-among-charged/article_f5da11dc-cff0-51bb-8135-9e8260b4cba2.html"
+    },
+    {
+     "outlet": "starbeacon.com",
+     "url": "https://www.starbeacon.com/region/a-chinese-immigrant-chef-dies-after-an-nyc-subway-attack-12-year-old-among-charged/article_e51d10c4-71b8-5b92-b0ce-bbf0cec9c748.html"
+    },
+    {
+     "outlet": "dailygazette.com",
+     "url": "https://www.dailygazette.com/hv360/ap/national/a-chinese-immigrant-chef-dies-after-an-nyc-subway-attack-12-year-old-among-charged/article_165be27c-3919-5fd3-8425-bffe3c383ed1.html"
+    },
+    {
+     "outlet": "sitkasentinel.com",
+     "url": "http://www.sitkasentinel.com/stories/a-chinese-immigrant-chef-dies-after-an-nyc-subway-attack-12-year-old-among-charged,191026"
+    }
+   ]
+  },
+  {
+   "id": "ff679e94eda7b396f5b9c1896c4a279b7737d621",
+   "title": "EU and UK double down their efforts to curb Russia's 'shadow fleet', used to dodge oil sanctions",
+   "url": "https://www.france24.com/en/eu-and-uk-double-down-their-efforts-to-curb-russia-s-shadow-fleet-used-to-dodge-oil-sanctions",
+   "outlet": "france24.com",
+   "published_at": "2026-12-05T10:17:34Z",
+   "image": "https://s.france24.com/media/display/f8f15a16-f08e-11f1-badc-bb901a9e300d/w:1024/p:16x9/EN-20261205-080637-080827-CS.jpg",
+   "description": "France and the UK co-hosted a meeting of top European diplomats Friday aimed at reigning in Russia's so-called \"shadow fleet\". They agreed to further clamp down on the ships that Moscow uses to dodge…",
+   "topic": "world",
+   "kind": "original_reporting",
+   "score": 15.46,
+   "newsworthiness": 4,
+   "relevance": 5,
+   "outlet_count": 1,
+   "also_reported_by": []
+  },
+  {
+   "id": "88da3c1be6d85aa691f850b162d925dfb5c5c95b",
+   "title": "Federal Agency Pauses Controversial Dam Project on the Edge of Zion National Park",
+   "url": "https://insideclimatenews.org/news/05122026/utah-cove-reservoir-dam-project-paused/",
+   "outlet": "insideclimatenews.org",
+   "published_at": "2026-12-05T10:00:00Z",
+   "image": "https://insideclimatenews.org/wp-content/uploads/2026/12/IMG_6741-1024x683.jpg",
+   "description": "Cove Reservoir, which would hold water from the Colorado River Basin, was nearing its final approval when the Natural Resources Conservation Service rescinded the project’s draft environmental impact statement.",
+   "topic": "climate",
+   "kind": "original_reporting",
+   "score": 15.45,
+   "newsworthiness": 4,
+   "relevance": 5,
+   "outlet_count": 1,
+   "also_reported_by": []
+  },
+  {
+   "id": "9a8d47159362c4ae96f7ff7014bb03c7143288a4",
+   "title": "Iran doubles down on demands to end war, reopen Strait of Hormuz",
+   "url": "https://www.cbsnews.com/live-updates/iran-war-donald-trump-strait-of-hormuz-israel-strikes-doubles-down-demands/",
+   "outlet": "cbsnews.com",
+   "published_at": "2026-12-05T10:04:35Z",
+   "image": "https://assets3.cbsnewsstatic.com/hub/i/r/2026/12/04/475d0b9b-e58a-4153-a768-604da0012060/thumbnail/1200x630/296d0ee25cd834d7e68ddd876f51fbd5/gettyimages-2305026240.jpg",
+   "description": "Iran says it will give \"no exceptions\" and \"no discounts\" on its conditions for reopening the Strait of Hormuz as Trump says new Israeli strikes would \"make sense.\"",
+   "topic": "world",
+   "kind": "original_reporting",
+   "score": 15.45,
+   "newsworthiness": 4,
+   "relevance": 5,
+   "outlet_count": 1,
+   "also_reported_by": []
+  },
+  {
+   "id": "c4202e6707344eb5297e82781ec4df538b80bb6e",
+   "title": "Israel Says It Killed 6 Armed Militants in Southern Syria",
+   "url": "https://www.nytimes.com/2026/12/04/world/middleeast/israel-deadly-strike-syria.html",
+   "outlet": "nytimes.com",
+   "published_at": "2026-12-05T09:51:11Z",
+   "image": null,
+   "description": "The latest clash underscores lingering tensions with Israeli forces occupying a stretch of southern Syria since the dictator Bashar al-Assad was deposed.",
+   "topic": "world",
+   "kind": "original_reporting",
+   "score": 15.45,
+   "newsworthiness": 4,
+   "relevance": 5,
+   "outlet_count": 1,
+   "also_reported_by": []
+  },
+  {
+   "id": "81fd32cd17803542bd25879eef5a0992e41d07c8",
+   "title": "NIH plans sweeping preprint mandate that could transform academic publishing",
+   "url": "https://www.nature.com/articles/d41586-026-03969-1",
+   "outlet": "nature.com",
+   "published_at": "2026-12-04T13:16:31Z",
+   "image": null,
+   "description": "Nature, Published online: 03 December 2026; doi:10.1038/d41586-026-03969-1 US biomedical funder wants scientists to share manuscripts online as soon as they submit them to journals.",
+   "topic": "science",
+   "kind": "original_reporting",
+   "score": 15.38,
+   "newsworthiness": 4,
+   "relevance": 5,
+   "outlet_count": 3,
+   "also_reported_by": [
+    {
+     "outlet": "statnews.com",
+     "url": "https://www.statnews.com/2026/12/04/health-news-nih-proposal-would-get-research-in-public-much-earlier/?utm_campaign=rss"
+    },
+    {
+     "outlet": "science.org",
+     "url": "https://www.science.org/content/article/nih-wants-require-grantees-post-their-papers-preprints"
+    }
+   ]
+  },
+  {
+   "id": "9a507a14ea47bdcfc3fd9a07633248d5250868ad",
+   "title": "Supreme Court rejects emergency appeal for religious exemption to Maine school vaccine requirements",
+   "url": "https://www.statnews.com/2026/12/04/school-vaccine-exemptions-supreme-court-rejects-vaccine-mandate-challenge/?utm_campaign=rss",
+   "outlet": "statnews.com",
+   "published_at": "2026-12-04T18:59:07Z",
+   "image": "https://www.statnews.com/wp-content/uploads/2026/12/AP26335007677300-1024x576.jpg",
+   "description": "The Supreme Court refused to grant an exception to school vaccination requirements for Maine parents who said shots required for enrolling in school violated their religious faith.",
+   "topic": "health",
+   "kind": "original_reporting",
+   "score": 15.33,
+   "newsworthiness": 4,
+   "relevance": 5,
+   "outlet_count": 2,
+   "also_reported_by": [
+    {
+     "outlet": "pbs.org",
+     "url": "https://www.pbs.org/newshour/politics/supreme-court-rejects-appeal-for-religious-exemption-to-maine-school-vaccine-requirements"
+    }
+   ]
+  },
+  {
+   "id": "52812a9698060a3c2784a53917ab378684a2e04d",
+   "title": "NATO: 'No consensus' on shooting down Russian missiles over Ukraine",
+   "url": "https://www.dw.com/en/nato-no-consensus-on-shooting-down-russian-missiles-over-ukraine/live-80113178?maca=en-rss-en-all-1573-rdf",
+   "outlet": "dw.com",
+   "published_at": "2026-12-04T10:30:00Z",
+   "image": "https://static.dw.com/image/80120282_6.jpg",
+   "description": "NATO foreign ministers gathered in Brussels to discuss how to confront Moscow as the war in Ukraine drags on and the US challenges the alliance from within.",
+   "topic": "world",
+   "kind": "original_reporting",
+   "score": 15.29,
+   "newsworthiness": 4,
+   "relevance": 5,
+   "outlet_count": 3,
+   "also_reported_by": [
+    {
+     "outlet": "ukrweekly.com",
+     "url": "https://subscription.ukrweekly.com/at-nato-no-consensus-over-response-to-russias-threats/"
+    },
+    {
+     "outlet": "france24.com",
+     "url": "https://www.france24.com/en/video/20261203-replay-nato-secretary-general-mark-rutte-holds-press-conference"
+    }
+   ]
+  },
+  {
+   "id": "d3e8d00cd939c9e9a009fe38756fbeaca6492f24",
+   "title": "Modi’s push to redraw India's electoral map gets parliamentary approval as rivals warn of power grab",
+   "url": "https://www.cnbc.com/2026/12/03/india-modi-democracy-parliament-expansion.html",
+   "outlet": "cnbc.com",
+   "published_at": "2026-12-04T06:59:00Z",
+   "image": "https://image.cnbcfm.com/api/v1/image/108563147-1796276077701-gettyimages-2305612276-20261121_pat-sk-mn_narendra_modi-14.jpeg?v=1796276102&w=1920&h=1080",
+   "description": "Modi says delimitation bills will ensure \"greater say for women in the decision-making process\" and \"ensure a greater canvas for fulfilling the aspirations of a rising India.\"",
+   "topic": "world",
+   "kind": "original_reporting",
+   "score": 15.29,
+   "newsworthiness": 4,
+   "relevance": 4,
+   "outlet_count": 12,
+   "also_reported_by": [
+    {
+     "outlet": "npr.org",
+     "url": "https://www.npr.org/2026/12/02/g-s1-156571/a-bigger-parliament-redrawn-districts-what-modis-plan-could-mean-for-india"
+    },
+    {
+     "outlet": "dw.com",
+     "url": "https://www.dw.com/en/india-rajya-sabha-approves-delimitation-bill-after-fiery-debate/live-80125171?maca=en-rss-en-all-1573-rdf"
+    },
+    {
+     "outlet": "aljazeera.com",
+     "url": "https://www.aljazeera.com/features/2026/12/3/indias-electoral-overhaul-will-muslims-marginalised-groups-lose-out?traffic_source=rss"
+    },
+    {
+     "outlet": "webindia123.com",
+     "url": "https://news.webindia123.com/news/Articles/India/20261203/4527822.html"
+    },
+    {
+     "outlet": "livemint.com",
+     "url": "https://www.livemint.com/news/india/rajya-sabha-passes-delimitation-bill-with-177-votes-in-favour-and-65-against-11796289779494.html"
+    },
+    {
+     "outlet": "indiablooms.com",
+     "url": "https://www.indiablooms.com/news/rajya-sabha-passes-delimitation-bill-with-177-votes-clearing-path-for-33-womens-reservation/details"
+    },
+    {
+     "outlet": "businesstoday.in",
+     "url": "https://www.businesstoday.in/india/story/delimitation-second-bill-2026-passed-in-rajya-sabha-177-vote-in-favour-65-against-571001-2026-12-03"
+    },
+    {
+     "outlet": "prokerala.com",
+     "url": "https://www.prokerala.com/news/articles/a1844279.html"
+    },
+    {
+     "outlet": "deccanchronicle.com",
+     "url": "https://www.deccanchronicle.com/nation/rajya-sabha-passes-delimitation-bill-with-177-votes-after-ls-nod-2010392"
+    },
+    {
+     "outlet": "aninews.in",
+     "url": "https://aninews.in/news/national/politics/delimitation-second-bill-2026-passes-in-rajya-sabha-with-177-votes-in-favour-days-after-ls-nod20261203144931/"
+    }
+   ]
+  },
+  {
+   "id": "5f799b2773f4dd4b24012d9dcbf72f88c89013ce",
+   "title": "China has the world’s highest carbon emissions. It’s also the world's biggest exporter of green technology — by miles",
+   "url": "https://www.cnbc.com/2026/12/05/china-clean-tech-exports-carbon-emissions.html",
+   "outlet": "cnbc.com",
+   "published_at": "2026-12-05T06:00:01Z",
+   "image": "https://image.cnbcfm.com/api/v1/image/108564453-1796384896229-gettyimages-2206416206-AFP_37WF6NR.jpeg?v=1796384980&w=1920&h=1080",
+   "description": "China’s vast carbon emissions and its enormous push into green technology paint a complex picture.",
+   "topic": "climate",
+   "kind": "original_reporting",
+   "score": 15.29,
+   "newsworthiness": 4,
+   "relevance": 5,
+   "outlet_count": 1,
+   "also_reported_by": []
+  },
+  {
+   "id": "740f43441147e19988b82dabfc8b5f2473807c8f",
+   "title": "Malaysia and Singapore push joint economic zone as US tariffs, chip curbs bite",
+   "url": "https://www.scmp.com/week-asia/politics/article/3376963/malaysia-and-singapore-push-joint-economic-zone-us-tariffs-chip-curbs-bite",
+   "outlet": "scmp.com",
+   "published_at": "2026-12-05T05:43:00Z",
+   "image": "https://cdn.i-scmp.com/sites/default/files/styles/1280x720/public/d8/images/canvas/2026/12/05/a76c96d4-24a2-4d6f-a2e4-a04f10d3c2c0_c7f9521e.jpg?itok=8vCABmzC&v=1796449372",
+   "description": "Rising trade barriers and chip curbs push Malaysia and Singapore closer, even as their flagship economic blueprint slips to early 2027.",
+   "topic": "business",
+   "kind": "original_reporting",
+   "score": 15.27,
+   "newsworthiness": 4,
+   "relevance": 5,
+   "outlet_count": 1,
+   "also_reported_by": []
+  },
+  {
+   "id": "b1700f04c6968d4a46352411f331b810c7ada355",
+   "title": "Sudan’s War Looms Over the Race to Lead the United Nations",
+   "url": "https://www.nytimes.com/2026/12/05/world/africa/sudan-emirates-rsf-un-lana-nusseibeh.html",
+   "outlet": "nytimes.com",
+   "published_at": "2026-12-05T05:01:18Z",
+   "image": "https://static01.nyt.com/images/2026/12/05/multimedia/05int-Sudan-UN-SWAP-mfwb/05int-Sudan-UN-SWAP-mfwb-mediumSquareAt3X-v2.jpg",
+   "description": "Britain is blocking an Emirati diplomat’s bid to lead the United Nations over her country’s role in the war in Sudan, testing relations with a powerful Gulf ally.",
+   "topic": "world",
+   "kind": "original_reporting",
+   "score": 15.24,
+   "newsworthiness": 4,
+   "relevance": 5,
+   "outlet_count": 1,
+   "also_reported_by": []
+  },
+  {
+   "id": "aa3ef0f7730addd91a495d6bf3390de8b86b7894",
+   "title": "Hong Kong accountants’ institute hacked, data of 110,000 current, ex-members leaked",
+   "url": "https://www.scmp.com/news/hong-kong/law-and-crime/article/3376954/hong-kong-accountant-institute-hacked-data-110000-current-ex-members-leaked",
+   "outlet": "scmp.com",
+   "published_at": "2026-12-05T04:06:17Z",
+   "image": "https://cdn.i-scmp.com/sites/default/files/styles/1280x720/public/d8/images/canvas/2026/12/05/6b249a70-2b19-4499-892f-0b93db3e73c6_8f8dedd7.jpg?itok=HmWc5lYS&v=1796443573",
+   "description": "Incident is latest in recent spate of cyberattacks. Lawmakers have called for legal changes on top of existing proposals to strengthen data security.",
+   "topic": "tech",
+   "kind": "original_reporting",
+   "score": 15.21,
+   "newsworthiness": 4,
+   "relevance": 5,
+   "outlet_count": 1,
+   "also_reported_by": []
+  },
+  {
+   "id": "ad1ca51fb32dffadcca98be9ca4c92d6a4d2665a",
+   "title": "Trump administration cuts to key NASA center eroded space science, technology and safety, new report says",
+   "url": "https://www.scientificamerican.com/article/trump-administration-cuts-to-key-nasa-center-eroded-space-science-technology-and-safety-new-report-says/",
+   "outlet": "scientificamerican.com",
+   "published_at": "2026-12-04T18:00:00Z",
+   "image": "https://static.scientificamerican.com/dam/asset/59b84ac5-8561-4521-8683-3999560ca92d/54963584610_1c8abab8e0_k.jpg?m=1796404049.509&w=1200",
+   "description": "The 137-page report paints a troubling picture of NASA Goddard’s Maryland campus and its relations with employees and sows doubt as to its future capabilities to further U.S. space exploration",
+   "topic": "science",
+   "kind": "original_reporting",
+   "score": 14.79,
+   "newsworthiness": 4,
+   "relevance": 5,
+   "outlet_count": 1,
+   "also_reported_by": []
+  },
+  {
+   "id": "d1dacb628522df639b4ca6e94db3f021e583c22b",
+   "title": "Chinese brain implants used to treat depression achieve 100% efficacy in early trials",
+   "url": "https://www.scmp.com/news/china/science/article/3376818/chinese-brain-implants-used-treat-depression-achieve-100-efficacy-early-trials",
+   "outlet": "scmp.com",
+   "published_at": "2026-12-04T06:00:06Z",
+   "image": "https://cdn.i-scmp.com/sites/default/files/styles/1280x720/public/d8/images/canvas/2026/12/04/e36c3c9c-0730-4c2f-801a-6d8fc16213b2_593fc5cc.jpg?itok=vENxmRjt&v=1796361323",
+   "description": "Researchers at Zhejiang University developed the technology to treat patients with treatment-resistant symptoms.",
+   "topic": "science",
+   "kind": "original_reporting",
+   "score": 14.5,
+   "newsworthiness": 4,
+   "relevance": 5,
+   "outlet_count": 1,
+   "also_reported_by": []
+  },
+  {
+   "id": "c3b7c97de346ba02e82b0920b74c5e0e9ad02cf5",
+   "title": "‘Exciting times’: stem-cell treatments for heart failure show promise",
+   "url": "https://www.nature.com/articles/d41586-026-03930-2",
+   "outlet": "nature.com",
+   "published_at": "2026-12-04T23:59:59Z",
+   "image": null,
+   "description": "Nature, Published online: 04 December 2026; doi:10.1038/d41586-026-03930-2 Race to develop engineered tissue for damaged hearts heats up.",
+   "topic": "science",
+   "kind": "original_reporting",
+   "score": 14.04,
+   "newsworthiness": 4,
+   "relevance": 4,
+   "outlet_count": 1,
+   "also_reported_by": []
+  },
+  {
+   "id": "0941d398effe8e4bc6f1dfc96bd36d35162edc29",
+   "title": "Paris museums celebrate French Impressionist Monet 100 years after his death",
+   "url": "https://www.france24.com/en/france/20261205-paris-museums-celebrate-french-impressionist-monet-100-years-after-his-death",
+   "outlet": "france24.com",
+   "published_at": "2026-12-05T10:15:00Z",
+   "image": "https://s.france24.com/media/display/966e990c-f08f-11f1-84fb-bb901a9e300d/w:1024/p:16x9/AP26337674031742.jpg",
+   "description": "Saturday marks a century since the death of renowned French Impressionist Claude Monet. Museums across the French capital are marking the centenary with exhibitions celebrating the painter. At the Musée…",
+   "topic": "arts",
+   "kind": "original_reporting",
+   "score": 13.87,
+   "newsworthiness": 3,
+   "relevance": 4,
+   "outlet_count": 7,
+   "also_reported_by": [
+    {
+     "outlet": "eagletribune.com",
+     "url": "https://www.eagletribune.com/region/paris-museums-celebrate-french-painter-monet-100-years-after-his-death-in-photos/article_8e2611f0-36ac-5b56-8ab5-96844a0dbbf6.html"
+    },
+    {
+     "outlet": "wdtimes.com",
+     "url": "http://www.wdtimes.com/news/world/paris-museums-celebrate-french-painter-monet-100-years-after-his-death-in-photos/article_575d106a-4118-5269-bab2-fe605a6b3607.html"
+    },
+    {
+     "outlet": "heraldbulletin.com",
+     "url": "https://www.heraldbulletin.com/news/nation_world/paris-museums-celebrate-french-painter-monet-100-years-after-his-death-in-photos/article_e67837f1-e9b6-510f-b592-114b710fc73e.html"
+    },
+    {
+     "outlet": "stardem.com",
+     "url": "http://www.stardem.com/ap/world/paris-museums-celebrate-french-painter-monet-100-years-after-his-death-in-photos/article_c66e2e36-ab47-5636-b3aa-72bc6739b0af.html"
+    },
+    {
+     "outlet": "thegazette.com",
+     "url": "http://www.thegazette.com/news/world/paris-museums-celebrate-french-painter-monet-100-years-after-his-death-in-photos/article_2fddbd56-270a-55c3-8f82-0acad3d17de4.html"
+    },
+    {
+     "outlet": "sitkasentinel.com",
+     "url": "http://www.sitkasentinel.com/stories/paris-museums-celebrate-french-painter-monet-100-years-after-his-death-in-photos,191027"
+    }
+   ]
+  },
+  {
+   "id": "a3fa3961d72231962a68403d3ee1982063ab36a3",
+   "title": "Chinese-American artist Hung Liu’s secret paintings of her homeland to be exhibited for first time",
+   "url": "https://www.theartnewspaper.com/2026/12/04/chinese-american-artist-hung-lius-secret-paintings-of-her-homeland-to-be-exhibited-for-first-time",
+   "outlet": "theartnewspaper.com",
+   "published_at": "2026-12-04T16:26:25Z",
+   "image": "https://cdn.sanity.io/images/cxgd3urn/production/3aa520cfad31de7318dbaf130140a855b153c44d-737x515.jpg?w=140",
+   "description": "Intimate, touching scenes of everyday life are among the works the artist created clandestinely in Mao-era China",
+   "topic": "arts",
+   "kind": "original_reporting",
+   "score": 12.72,
+   "newsworthiness": 3,
+   "relevance": 5,
+   "outlet_count": 1,
+   "also_reported_by": []
+  },
+  {
+   "id": "33b80667917ba4489eee0536e4cefb4ff63d97b1",
+   "title": "Chris Adrian, Writer and Doctor Attuned to Others’ Pain, Has Died at 56",
+   "url": "https://www.nytimes.com/2026/12/04/science/chris-adrian-dead.html",
+   "outlet": "nytimes.com",
+   "published_at": "2026-12-05T02:39:39Z",
+   "image": "https://static01.nyt.com/images/2026/12/04/multimedia/04obit-adrian-mftb/04obit-adrian-mftb-mediumSquareAt3X.jpg",
+   "description": "He used elements of fantasy and magical realism to explore the very real human experiences of death, pain and loss.",
+   "topic": "arts",
+   "kind": "original_reporting",
+   "score": 12.15,
+   "newsworthiness": 3,
+   "relevance": 4,
+   "outlet_count": 1,
+   "also_reported_by": []
+  }
+ ]
+}
