@@ -55,10 +55,14 @@ def parse_page(html: str) -> PageInfo:
         if not any(t.endswith(("Article", "BlogPosting", "Report")) for t in types):
             continue
         info.ld_types = types
-        section = obj.get("articleSection", "")
-        info.section = ", ".join(section) if isinstance(section, list) else str(section)
+        # Publishers' JSON-LD is messy: values can be null, numbers or nested objects.
+        section = obj.get("articleSection")
+        sections = section if isinstance(section, list) else [section]
+        info.section = ", ".join(s.strip() for s in sections if isinstance(s, str) and s.strip())
         info.has_byline = info.has_byline or bool(obj.get("author"))
-        info.description = info.description or str(obj.get("description", ""))
+        description = obj.get("description")
+        if not info.description and isinstance(description, str):
+            info.description = description.strip()
         break
     return info
 
@@ -107,8 +111,12 @@ async def _enrich(candidates: list[list[Article]]) -> list[tuple[Article, PageIn
             for article in members[:MAX_ATTEMPTS]:
                 async with sem:
                     html = await fetch_html(client, article.url)
-                if html:
+                if not html:
+                    continue
+                try:
                     return article, parse_page(html)
+                except Exception:   # one odd page must not sink the whole run
+                    log.warning("could not parse %s", article.url, exc_info=True)
             return None
 
         return await asyncio.gather(*(one(m) for m in candidates))
