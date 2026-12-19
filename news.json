@@ -1,0 +1,2365 @@
+{
+ "generated_at": "2026-12-19T11:07:09Z",
+ "version": 1,
+ "stories": [
+  {
+   "id": "173b696c59b59b866e0e08444e0ce242c5acf837",
+   "title": "Trump vetoes Epstein files bill minutes before deadline",
+   "url": "https://www.bbc.co.uk/news/articles/c6x2wvzz2ez1o?at_medium=RSS&at_campaign=rss",
+   "outlet": "bbc.co.uk",
+   "published_at": "2026-12-18T11:15:00Z",
+   "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/93dd/live/4eaed790-f9ee-11f1-b462-6bbda1ac84cb.jpg",
+   "description": "The bill, which mandates the release of more documents, could still become law if Congress votes to override the veto.",
+   "topic": "politics",
+   "kind": "original_reporting",
+   "score": 19.96,
+   "newsworthiness": 5,
+   "relevance": 5,
+   "outlet_count": 120,
+   "also_reported_by": [
+    {
+     "outlet": "abcnews.com",
+     "url": "https://abcnews.com/Politics/wireStory/strong-rebuke-trumps-epstein-veto-preview-influence-wane-139029318"
+    },
+    {
+     "outlet": "ksat.com",
+     "url": "https://www.ksat.com/news/politics/2026/12/18/a-strong-rebuke-of-trumps-epstein-veto-is-a-preview-how-his-influence-may-wane-as-a-lame-duck/"
+    },
+    {
+     "outlet": "pbs.org",
+     "url": "https://www.pbs.org/newshour/show/congress-pushes-back-against-trump-overriding-his-epstein-files-veto"
+    },
+    {
+     "outlet": "france24.com",
+     "url": "https://www.france24.com/en/tv-shows/a-propos/20261217-us-congress-override-veto-of-epstein-bill"
+    },
+    {
+     "outlet": "sentinelassam.com",
+     "url": "https://www.sentinelassam.com/more-news/international/trump-stands-firm-vows-to-veto-epstein-transparency-bill-again-despite-bipartisan-push"
+    },
+    {
+     "outlet": "nbcnews.com",
+     "url": "https://www.nbcnews.com/nightly-news/video/congress-overrides-trump-s-veto-of-epstein-files-bill-275497029511"
+    },
+    {
+     "outlet": "cbsnews.com",
+     "url": "https://www.cbsnews.com/news/trump-vetoes-epstein-bill-ahead-of-midnight-deadline/"
+    },
+    {
+     "outlet": "japantimes.co.jp",
+     "url": "https://www.japantimes.co.jp/news/2026/12/18/world/politics/congress-overrides-epstein-veto/"
+    },
+    {
+     "outlet": "nytimes.com",
+     "url": "https://www.nytimes.com/2026/12/16/us/politics/trump-epstein-bill.html"
+    },
+    {
+     "outlet": "axios.com",
+     "url": "https://www.axios.com/2026/12/17/trump-epstein-files-bill-veto"
+    }
+   ]
+  },
+  {
+   "id": "10985af72c95ed7d758f8c6d107cd7f0b21d6fe7",
+   "title": "U.S. disputes Iran's claim that five oil tankers hit mines and caught fire in the Strait of Hormuz",
+   "url": "https://www.cnbc.com/2026/12/13/iran-strait-of-hormuz-tankers-mine-strikes.html",
+   "outlet": "cnbc.com",
+   "published_at": "2026-12-19T11:00:00Z",
+   "image": "https://image.cnbcfm.com/api/v1/image/108438225-17925170852026-10-20t163544z_1490129806_rc2p1oalm2ym_rtrmadp_0_syria-saudi-aramco.jpeg?v=1792517248&w=1920&h=1080",
+   "description": "Iran's Islamic Revolutionary Guard Corps Navy said the incidents happened despite U.S. military escorts of tankers through the economically crucial strait.",
+   "topic": "world",
+   "kind": "original_reporting",
+   "score": 19.66,
+   "newsworthiness": 5,
+   "relevance": 5,
+   "outlet_count": 20,
+   "also_reported_by": [
+    {
+     "outlet": "freemalaysiatoday.com",
+     "url": "https://www.freemalaysiatoday.com/category/world/2026/12/19/ships-in-hormuz-hit-by-strikes-not-mines"
+    },
+    {
+     "outlet": "aa.com.tr",
+     "url": "https://aa.com.tr/en/middle-east/iran-says-2-oil-tankers-catch-fire-after-hitting-naval-mines-in-strait-of-hormuz/4164434"
+    },
+    {
+     "outlet": "presstv.co.uk",
+     "url": "https://www.presstv.co.uk/Detail/2026/12/14/783118/three-oil-tankers-catch-fire-after-striking-naval-mines-in-strait-of-hormuz-irans-army"
+    },
+    {
+     "outlet": "omanobserver.om",
+     "url": "https://www.omanobserver.om/article/1201352/oman/ships-in-hormuz-hit-by-strikes-not-mines"
+    },
+    {
+     "outlet": "al-monitor.com",
+     "url": "https://www.al-monitor.com/originals/2026/12/ships-hormuz-hit-strikes-not-mines-sources-afp-analysis"
+    },
+    {
+     "outlet": "morungexpress.com",
+     "url": "https://www.morungexpress.com/irans-army-says-two-violating-tankers-ablaze-east-of-hormuz-strait"
+    },
+    {
+     "outlet": "wn.com",
+     "url": "https://article.wn.com/view/2026/12/15/Qatari_LNG_tanker_hit_by_unknown_object_in_Hormuz_no_crew_me/"
+    },
+    {
+     "outlet": "euronews.com",
+     "url": "https://www.euronews.com/2026/12/18/at-least-six-tankers-hit-near-hormuz-as-irgc-announces-new-phase-of-control"
+    },
+    {
+     "outlet": "japantimes.co.jp",
+     "url": "https://www.japantimes.co.jp/news/2026/12/18/world/iran-eight-tankers-one-day/"
+    },
+    {
+     "outlet": "juancole.com",
+     "url": "https://www.juancole.com/2026/12/strikes-record-tankers.html"
+    }
+   ]
+  },
+  {
+   "id": "5034262829cc3e06ce13059f8253a4cb956c9774",
+   "title": "State Dept. cable warned of \"systemic\" diversion of Nvidia chips",
+   "url": "https://www.cbsnews.com/news/state-department-warning-nvidia-chips-industrial-scale-diversion/",
+   "outlet": "cbsnews.com",
+   "published_at": "2026-12-18T00:08:31Z",
+   "image": "https://assets2.cbsnewsstatic.com/hub/i/r/2026/12/16/65fefb99-bf95-4de1-bb1d-e404f164fa6c/thumbnail/1200x630/25a4264ac67304a95218f0f88ae0f50b/gettyimages-2278839904.jpg",
+   "description": "The cable, which says there is evidence that at least $1.2 billion of chips and hardware had been diverted to China, comes as Commerce Secretary Howard Lutnick prepares to testify before the Senate Thursday.",
+   "topic": "tech",
+   "kind": "original_reporting",
+   "score": 18.58,
+   "newsworthiness": 5,
+   "relevance": 5,
+   "outlet_count": 18,
+   "also_reported_by": [
+    {
+     "outlet": "nbcnews.com",
+     "url": "https://www.nbcnews.com/business/economy/lutnick-senate-hearing-commerce-nvidia-scandal-rcna615008"
+    },
+    {
+     "outlet": "dw.com",
+     "url": "https://www.dw.com/en/us-commerce-chief-howard-lutnick-denies-criticism-over-nvidia-scandal/a-80260301?maca=en-rss-en-all-1573-rdf"
+    },
+    {
+     "outlet": "aljazeera.com",
+     "url": "https://www.aljazeera.com/economy/2026/12/17/why-is-us-commerce-secretary-lutnick-testifying-on-ai-chip-exports?traffic_source=rss"
+    },
+    {
+     "outlet": "nytimes.com",
+     "url": "https://www.nytimes.com/2026/12/16/us/politics/lutnick-republicans-senate.html"
+    },
+    {
+     "outlet": "cnbc.com",
+     "url": "https://www.cnbc.com/2026/12/17/tim-scott-lutnick-chip-exports-china.html"
+    },
+    {
+     "outlet": "axios.com",
+     "url": "https://www.axios.com/2026/12/17/senate-lutnick-hearing-commerce-nvidia"
+    },
+    {
+     "outlet": "politico.com",
+     "url": "https://www.politico.com/video/2026/12/17/lutnick-takes-the-hot-seat-2257094"
+    },
+    {
+     "outlet": "abcnews.com",
+     "url": "https://abcnews.com/Politics/lutnick-face-questions-restricted-nvidia-chips-allegedly-ended/story?id=138827082"
+    },
+    {
+     "outlet": "npr.org",
+     "url": "https://www.npr.org/2026/12/17/nx-s1-6071882/commerce-howard-lutnick-senate-hearing-nvidia"
+    },
+    {
+     "outlet": "pbs.org",
+     "url": "https://www.pbs.org/newshour/politics/watch-live-lutnick-faces-senate-questioning-on-oversight-of-nvidia-chip-exports-to-china"
+    }
+   ]
+  },
+  {
+   "id": "a5382735aa5d4a76d8cb55762f40dab22d10c458",
+   "title": "Several UN peacekeepers from Nepal killed in Israeli strike in Syria",
+   "url": "https://www.dw.com/en/several-un-peacekeepers-from-nepal-killed-in-israeli-strike-in-syria/a-80243384?maca=en-rss-en-all-1573-rdf",
+   "outlet": "dw.com",
+   "published_at": "2026-12-18T11:15:00Z",
+   "image": "https://static.dw.com/image/80245772_6.jpg",
+   "description": "Israel's military confirmed that an artillery shell hit a UN facility in southern Syria, expressing regret over the \"unintended hit\" that it says killed four people. Syria has called the strike a \"blatant attack.\"",
+   "topic": "world",
+   "kind": "original_reporting",
+   "score": 18.55,
+   "newsworthiness": 5,
+   "relevance": 5,
+   "outlet_count": 17,
+   "also_reported_by": [
+    {
+     "outlet": "chinamil.com.cn",
+     "url": "http://eng.chinamil.com.cn/2025xb/W/N/16506656.html"
+    },
+    {
+     "outlet": "scmp.com",
+     "url": "https://www.scmp.com/news/asia/south-asia/article/3378591/nepalis-demand-israel-answer-attack-after-un-peacekeepers-killed-syria"
+    },
+    {
+     "outlet": "aa.com.tr",
+     "url": "https://aa.com.tr/en/europe/11-peacekeepers-receiving-treatment-after-israeli-fire-kills-4-in-syria-undof/4162226"
+    },
+    {
+     "outlet": "aljazeera.com",
+     "url": "https://www.aljazeera.com/news/2026/12/17/nepal-demands-probe-after-israeli-attack-kills-un-peacekeepers-in-syria"
+    },
+    {
+     "outlet": "kathmandupost.com",
+     "url": "https://kathmandupost.com/national/2026/12/18/nepali-army-begins-process-to-repatriate-bodies-of-four-peacekeepers-killed-in-israeli-strike"
+    },
+    {
+     "outlet": "nytimes.com",
+     "url": "https://www.nytimes.com/2026/12/16/world/middleeast/israel-un-peacekeepers-syria.html"
+    },
+    {
+     "outlet": "qatar-tribune.com",
+     "url": "https://www.qatar-tribune.com/article/270250/latest-news/qatar-condemns-israeli-occupation-forces-targeting-of-united-nations-site-in-syria"
+    },
+    {
+     "outlet": "rediff.com",
+     "url": "https://www.rediff.com/news/report/india-condemns-israels-accidental-shelling-that-killed-3-un-peacekeepers/20261217.htm"
+    },
+    {
+     "outlet": "naharnet.com",
+     "url": "https://www.naharnet.com/stories/en/324492-2-un-troops-killed-many-hurt-as-israel-says-accidentally-hit-un-post-in-syria"
+    },
+    {
+     "outlet": "breakingnews.ie",
+     "url": "https://www.breakingnews.ie/world/israel-inadvertently-kills-four-un-peacekeepers-in-strike-in-southern-syria-1025817346.html"
+    }
+   ]
+  },
+  {
+   "id": "1e0be5eac25ba500eba13aa4a0b8997125b1ff9e",
+   "title": "Philippine Senate ousts VP Sara Duterte as impeachment trial ends",
+   "url": "https://www.scmp.com/news/asia/southeast-asia/article/3378457/first-vote-goes-against-sara-duterte-philippine-senate-decides-impeachment-fate",
+   "outlet": "scmp.com",
+   "published_at": "2026-12-18T19:35:37Z",
+   "image": "https://cdn.i-scmp.com/sites/default/files/styles/1280x720/public/d8/images/canvas/2026/12/17/18ca58e6-b150-4ab1-b2fc-d1b325532281_513c7954.jpg?itok=vv7jmgET&v=1797500747",
+   "description": "Duterte, who was accused of accumulating unexplained wealth as vice-president, will be barred from running for future public office.",
+   "topic": "world",
+   "kind": "original_reporting",
+   "score": 18.38,
+   "newsworthiness": 5,
+   "relevance": 4,
+   "outlet_count": 33,
+   "also_reported_by": [
+    {
+     "outlet": "dw.com",
+     "url": "https://www.dw.com/en/what-sara-duterte-s-ouster-means-for-philippine-politics/a-80262201?maca=en-rss-en-all-1573-rdf"
+    },
+    {
+     "outlet": "pbs.org",
+     "url": "https://www.pbs.org/newshour/world/ex-philippine-vice-president-accepts-her-removal-from-office-asks-followers-not-to-protest"
+    },
+    {
+     "outlet": "bbc.co.uk",
+     "url": "https://www.bbc.co.uk/news/articles/c6e9kkejj9gzo?at_medium=RSS&at_campaign=rss"
+    },
+    {
+     "outlet": "justiceinfo.net",
+     "url": "https://www.justiceinfo.net/en/170599-deposed-philippine-vp-says-accepts-senate-verdict.html"
+    },
+    {
+     "outlet": "aljazeera.com",
+     "url": "https://www.aljazeera.com/video/newsfeed/2026/12/17/filipino-senator-casts-decisive-vote-in-sara-duterte-impeachment?traffic_source=rss"
+    },
+    {
+     "outlet": "japantimes.co.jp",
+     "url": "https://www.japantimes.co.jp/news/2026/12/17/asia-pacific/philippines-sara-duterte-ousted/"
+    },
+    {
+     "outlet": "bordermail.com.au",
+     "url": "https://www.bordermail.com.au/story/9411072/cliffhanger-vote-set-to-oust-philippines-vp-duterte/"
+    },
+    {
+     "outlet": "westernadvocate.com.au",
+     "url": "https://www.westernadvocate.com.au/story/9411072/cliffhanger-vote-set-to-oust-philippines-vp-duterte/"
+    },
+    {
+     "outlet": "maitlandmercury.com.au",
+     "url": "https://www.maitlandmercury.com.au/story/9411072/cliffhanger-vote-set-to-oust-philippines-vp-duterte/"
+    },
+    {
+     "outlet": "standard.net.au",
+     "url": "https://www.standard.net.au/story/9411072/cliffhanger-vote-set-to-oust-philippines-vp-duterte/"
+    }
+   ]
+  },
+  {
+   "id": "66c35c666aa9676b6a413a81d9cd39a70d0e96d5",
+   "title": "Israel launches large-scale ‘military operation’ in occupied West Bank",
+   "url": "https://www.aljazeera.com/video/newsfeed/2026/12/19/israel-launches-large-scale-military-operation-in-occupied-west-bank?traffic_source=rss",
+   "outlet": "aljazeera.com",
+   "published_at": "2026-12-19T11:00:00Z",
+   "image": "https://www.aljazeera.com/wp-content/uploads/2026/12/image-1797669573.jpg?resize=1920%2C1080&quality=80",
+   "description": "Israeli forces have launched raids across the occupied West Bank, disrupting life for over two million.",
+   "topic": "world",
+   "kind": "original_reporting",
+   "score": 18.29,
+   "newsworthiness": 5,
+   "relevance": 5,
+   "outlet_count": 3,
+   "also_reported_by": [
+    {
+     "outlet": "aa.com.tr",
+     "url": "https://aa.com.tr/en/middle-east/israeli-army-tightens-restrictions-closes-roads-across-occupied-west-bank/4164415"
+    },
+    {
+     "outlet": "news.az",
+     "url": "https://news.az/news/israeli-forces-step-up-west-bank-raids-arrest-16-palestinians"
+    }
+   ]
+  },
+  {
+   "id": "8478c0e8ab4b6f2ff731eede384a7a25514a65f2",
+   "title": "Congress passes long-awaited farm bill, with 2-year delay to federal SNAP cuts",
+   "url": "https://www.npr.org/2026/12/18/nx-s1-6076328/farm-bill-snap-food-assistance-delay-cuts",
+   "outlet": "npr.org",
+   "published_at": "2026-12-19T10:45:00Z",
+   "image": null,
+   "description": "The legislation includes several other SNAP-related provisions, such as allowing recipients to purchase hot rotisserie chickens using their food benefits.",
+   "topic": "politics",
+   "kind": "original_reporting",
+   "score": 18.28,
+   "newsworthiness": 5,
+   "relevance": 5,
+   "outlet_count": 3,
+   "also_reported_by": [
+    {
+     "outlet": "ivpressonline.com",
+     "url": "https://www.ivpressonline.com/news/congress-passes-first-five-year-farm-bill-since-2018-drawing-praise-from-usda-and-california/article_cc537096-2bbf-4998-bb7b-8beb574a5575.html"
+    },
+    {
+     "outlet": "nytimes.com",
+     "url": "https://www.nytimes.com/2026/12/18/us/politics/senate-passes-farm-bill.html"
+    }
+   ]
+  },
+  {
+   "id": "96209d0d782ec15492a8497533939477d9e58236",
+   "title": "US Congress votes overwhelmingly to ban Chinese cars",
+   "url": "https://www.dw.com/en/us-congress-votes-overwhelmingly-to-ban-chinese-cars/a-80260621?maca=en-rss-en-all-1573-rdf",
+   "outlet": "dw.com",
+   "published_at": "2026-12-18T11:15:00Z",
+   "image": null,
+   "description": "The US House of Representatives and Senate have approved a bill to keep Chinese automobiles out of the US market for at least 15 years. It now needs President Donald Trump's assent.",
+   "topic": "business",
+   "kind": "original_reporting",
+   "score": 18.09,
+   "newsworthiness": 5,
+   "relevance": 5,
+   "outlet_count": 9,
+   "also_reported_by": [
+    {
+     "outlet": "cnbc.com",
+     "url": "https://www.cnbc.com/2026/12/17/connected-vehicle-security-act-china-us-car-restrictions.html"
+    },
+    {
+     "outlet": "carnewschina.com",
+     "url": "https://carnewschina.com/2026/12/17/us-senate-passes-amended-chinese-car-ban-bill-raising-ownership-limits-to-25-house-vote-next/"
+    },
+    {
+     "outlet": "wisn.com",
+     "url": "https://www.wisn.com/article/congress-approves-15-year-ban-on-chinese-vehicles/74740462"
+    },
+    {
+     "outlet": "4029tv.com",
+     "url": "https://www.4029tv.com/article/congress-approves-15-year-ban-on-chinese-vehicles/74740462"
+    },
+    {
+     "outlet": "gulfcoastnewsnow.com",
+     "url": "https://www.gulfcoastnewsnow.com/article/congress-approves-15-year-ban-on-chinese-vehicles/74740462"
+    },
+    {
+     "outlet": "wyff4.com",
+     "url": "https://www.wyff4.com/article/congress-approves-15-year-ban-on-chinese-vehicles/74740462"
+    },
+    {
+     "outlet": "koco.com",
+     "url": "https://www.koco.com/article/congress-approves-15-year-ban-on-chinese-vehicles/74740462"
+    },
+    {
+     "outlet": "wmur.com",
+     "url": "https://www.wmur.com/article/congress-approves-15-year-ban-on-chinese-vehicles/74740462"
+    }
+   ]
+  },
+  {
+   "id": "e62c039eda0c92e42a51549355ead0146fd60c2c",
+   "title": "House leadership strikes bipartisan deal on FISA 702 spy powers",
+   "url": "https://thehill.com/homenews/house/6286619-democrats-secure-fisa-extension-deal/",
+   "outlet": "thehill.com",
+   "published_at": "2026-12-18T10:30:00Z",
+   "image": "https://thehill.com/wp-content/uploads/sites/2/2026/12/AP26350801058874-e1797475694824.jpg?w=900",
+   "description": "House leadership struck a deal to extend the nation’s warrantless spy powers for six months after securing a deal with Democrats for the White House to reveal more about its political payouts to al…",
+   "topic": "politics",
+   "kind": "original_reporting",
+   "score": 18.0,
+   "newsworthiness": 5,
+   "relevance": 5,
+   "outlet_count": 8,
+   "also_reported_by": [
+    {
+     "outlet": "whittierdailynews.com",
+     "url": "https://www.whittierdailynews.com/2026/12/17/house-short-term-extension-national-security-surveillance/"
+    },
+    {
+     "outlet": "coast1009.com",
+     "url": "https://coast1009.com/uncategorized/house-approves-short-term-extension-of-divisive-national-security-surveillance-measure/"
+    },
+    {
+     "outlet": "nbclosangeles.com",
+     "url": "https://www.nbclosangeles.com/news/politics/house-approves-short-term-extension-national-security-surveillance-measure/3983765/"
+    },
+    {
+     "outlet": "nbcsandiego.com",
+     "url": "https://www.nbcsandiego.com/news/politics/house-approves-short-term-extension-national-security-surveillance-measure/4115187/"
+    },
+    {
+     "outlet": "politicalwire.com",
+     "url": "https://politicalwire.com/2026/12/17/house-approves-short-term-extension-of-surveillance-law/"
+    },
+    {
+     "outlet": "nbcdfw.com",
+     "url": "https://www.nbcdfw.com/news/politics/house-approves-short-term-extension-national-security-surveillance-measure/4119272/"
+    },
+    {
+     "outlet": "cbsnews.com",
+     "url": "https://www.cbsnews.com/news/house-fisa-section-702-reauthorization-vote-surveillance-warrant-senate/"
+    }
+   ]
+  },
+  {
+   "id": "03f484348eb7d67eea602e5d1ada6c194fab3721",
+   "title": "With Wary Eye on China, Japan Increases Military Spending to Record $410 Billion",
+   "url": "https://www.nytimes.com/2026/12/18/world/asia/japan-china-takaichi-military-defense.html",
+   "outlet": "nytimes.com",
+   "published_at": "2026-12-19T10:45:00Z",
+   "image": "https://static01.nyt.com/images/2026/12/18/multimedia/18int-japan-security-zkvq/18int-japan-security-zkvq-mediumSquareAt3X.jpg",
+   "description": "Prime Minister Sanae Takaichi said the government would increase spending by 54 percent, part of an effort to counter Beijing’s growing military might.",
+   "topic": "world",
+   "kind": "original_reporting",
+   "score": 17.98,
+   "newsworthiness": 5,
+   "relevance": 4,
+   "outlet_count": 8,
+   "also_reported_by": [
+    {
+     "outlet": "france24.com",
+     "url": "https://www.france24.com/en/video/20261218-japan-overhauls-defence-strategy-citing-strong-sense-of-crisis"
+    },
+    {
+     "outlet": "scmp.com",
+     "url": "https://www.scmp.com/news/china/military/article/3378665/missile-subs-pacific-defence-how-japans-military-overhaul-could-challenge-china"
+    },
+    {
+     "outlet": "bbc.co.uk",
+     "url": "https://www.bbc.co.uk/news/articles/c804w4evprzko?at_medium=RSS&at_campaign=rss"
+    },
+    {
+     "outlet": "kenya-today.com",
+     "url": "https://kenya-today.com/report-japan-approves-record-defence-spending-surge-amid-regional-tensions-45310/"
+    },
+    {
+     "outlet": "aol.co.uk",
+     "url": "https://www.aol.co.uk/articles/japan-announces-record-defence-spending-101412000.html"
+    },
+    {
+     "outlet": "theguardian.com",
+     "url": "https://www.theguardian.com/world/2026/dec/18/japan-announces-record-defence-spending-tells-citizens-prepare-for-conflict"
+    },
+    {
+     "outlet": "japantimes.co.jp",
+     "url": "https://www.japantimes.co.jp/news/2026/12/18/japan/politics/japan-revises-national-security-documents/"
+    }
+   ]
+  },
+  {
+   "id": "4ca708815a36339b266f8d3124bd8d58da817651",
+   "title": "Huge quake advisory issued after Hokkaido temblor",
+   "url": "https://www.japantimes.co.jp/news/2026/12/19/japan/hokkaido-quake-december/",
+   "outlet": "japantimes.co.jp",
+   "published_at": "2026-12-19T11:15:00Z",
+   "image": "https://www.japantimes.co.jp/japantimes/uploads/images/2026/12/19/580038.jpg",
+   "description": "An advisory was issued for a potential subsequent massive earthquake off Hokkaido or the Sanriku coastal areas facing the Pacific.",
+   "topic": "world",
+   "kind": "original_reporting",
+   "score": 17.91,
+   "newsworthiness": 5,
+   "relevance": 4,
+   "outlet_count": 7,
+   "also_reported_by": [
+    {
+     "outlet": "nypost.com",
+     "url": "https://nypost.com/2026/12/19/world-news/japan-issues-megaquake-warning-after-magnitude-7-4-earthquake/"
+    },
+    {
+     "outlet": "arynews.tv",
+     "url": "https://arynews.tv/japan-warns-risk-quakes-after-magnitude-7-2-tremor"
+    },
+    {
+     "outlet": "wn.com",
+     "url": "https://article.wn.com/view/2026/12/19/Japan_warns_of_risk_of_further_quakes_after_magnitude_72_tre_6/"
+    },
+    {
+     "outlet": "scmp.com",
+     "url": "https://www.scmp.com/news/asia/east-asia/article/3378690/japan-issues-week-long-megaquake-advisory-after-earthquake-hokkaido"
+    },
+    {
+     "outlet": "tribune.net.ph",
+     "url": "https://tribune.net.ph/2026/12/19/japan-issues-advisory-after-magnitude-72-earthquake-off-hokkaido"
+    },
+    {
+     "outlet": "gdnonline.com",
+     "url": "https://www.gdnonline.com:443/Details/1416285"
+    }
+   ]
+  },
+  {
+   "id": "8aa683f14604d7f4cf7f1d6ba5af95f0d1b6a4dd",
+   "title": "Ukraine strikes Russian bridge to Crimea, Moscow-installed official says",
+   "url": "https://www.bbc.co.uk/news/articles/cvglrr7804rro?at_medium=RSS&at_campaign=rss",
+   "outlet": "bbc.co.uk",
+   "published_at": "2026-12-18T17:24:50Z",
+   "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/1aa6/live/9d822fb0-fab7-11f1-911a-e113cdce18ed.jpg",
+   "description": "Train services were temporarily suspended following the strikes but the extent of the damage is unclear.",
+   "topic": "world",
+   "kind": "original_reporting",
+   "score": 17.9,
+   "newsworthiness": 4,
+   "relevance": 5,
+   "outlet_count": 77,
+   "also_reported_by": [
+    {
+     "outlet": "scmp.com",
+     "url": "https://www.scmp.com/news/world/russia-central-asia/article/3378677/ukraine-hits-crimeas-kerch-bridge-again-zelensky-urges-extended-ceasefire"
+    },
+    {
+     "outlet": "newsweek.com",
+     "url": "https://www.newsweek.com/ukraine-hits-putins-prized-bridge-in-strike-weeks-after-forcing-collapse-12838725"
+    },
+    {
+     "outlet": "dw.com",
+     "url": "https://www.dw.com/en/ukraine-reportedly-strikes-kerch-bridge-linking-crimea-with-russia/a-80261172?maca=en-rss-en-all-1573-rdf"
+    },
+    {
+     "outlet": "aljazeera.com",
+     "url": "https://www.aljazeera.com/news/2026/12/18/ukraine-strikes-key-bridge-that-connects-russia-with-crimea?traffic_source=rss"
+    },
+    {
+     "outlet": "france24.com",
+     "url": "https://www.france24.com/en/europe/20261218-live-ukraine-attacks-russia-bridge-crimea-moscow-installed-official-says"
+    },
+    {
+     "outlet": "hackneygazette.co.uk",
+     "url": "https://www.hackneygazette.co.uk/news/national/26828762.ukraine-strikes-kerch-bridge-crimea/"
+    },
+    {
+     "outlet": "chesterstandard.co.uk",
+     "url": "https://www.chesterstandard.co.uk/news/national/26828762.ukraine-strikes-kerch-bridge-crimea/"
+    },
+    {
+     "outlet": "thecomet.net",
+     "url": "https://www.thecomet.net/news/national/26828762.ukraine-strikes-kerch-bridge-crimea/"
+    },
+    {
+     "outlet": "times-series.co.uk",
+     "url": "https://www.times-series.co.uk/news/national/26828762.ukraine-strikes-kerch-bridge-crimea/"
+    },
+    {
+     "outlet": "yorkpress.co.uk",
+     "url": "https://www.yorkpress.co.uk/news/national/26828762.ukraine-strikes-kerch-bridge-crimea/"
+    }
+   ]
+  },
+  {
+   "id": "b25d9fab592a956a54d3b103d91588fe287bdc60",
+   "title": "Chinese immigrant chef dies after NYC subway attack, 12-year-old among charged",
+   "url": "https://www.pbs.org/newshour/nation/chinese-immigrant-chef-dies-after-nyc-subway-attack-12-year-old-among-charged",
+   "outlet": "pbs.org",
+   "published_at": "2026-12-19T03:22:00Z",
+   "image": "https://d3i6fh83elv35t.cloudfront.net/static/2026/12/2026-12-04T194515Z_633604458_RC241PAIB9LP_RTRMADP_3_USA-DAILYLIFE-1024x683.jpg",
+   "description": "Liang Jie Cai, 42, was heading back from work when three people approached him in a subway car, according to officials and graphic video shared across social media. Liang was punched and kicked in the attack, which spilled out onto the platform.",
+   "topic": "us",
+   "kind": "original_reporting",
+   "score": 17.82,
+   "newsworthiness": 4,
+   "relevance": 5,
+   "outlet_count": 39,
+   "also_reported_by": [
+    {
+     "outlet": "dw.com",
+     "url": "https://www.dw.com/en/nyc-subway-killing-jacky-liang-s-family-demands-tougher-juvenile-laws/a-80265465?maca=en-rss-en-all-1573-rdf"
+    },
+    {
+     "outlet": "nytimes.com",
+     "url": "https://www.nytimes.com/2026/12/18/us/liang-jiecai-protests-chinese-americans.html"
+    },
+    {
+     "outlet": "bbc.co.uk",
+     "url": "https://www.bbc.co.uk/news/articles/cm36grdj5wd5o?at_medium=RSS&at_campaign=rss"
+    },
+    {
+     "outlet": "cbsnews.com",
+     "url": "https://www.cbsnews.com/video/latest-on-court-proceedings-in-fatal-nyc-subway-beating-of-1/"
+    },
+    {
+     "outlet": "aljazeera.com",
+     "url": "https://www.aljazeera.com/video/newsfeed/2026/12/15/mamdani-vows-justice-after-not-guilty-plea-in-subway-killing?traffic_source=rss"
+    },
+    {
+     "outlet": "nbcnews.com",
+     "url": "https://www.nbcnews.com/nightly-news/video/thousands-march-for-chef-who-died-after-brooklyn-subway-beating-275176005832"
+    },
+    {
+     "outlet": "koreatimes.co.kr",
+     "url": "https://www.koreatimes.co.kr/world/20261215/17-year-old-charged-in-brooklyn-subway-killing-should-be-tried-as-adult-judge-says"
+    },
+    {
+     "outlet": "netscape.com",
+     "url": "https://isp.netscape.com:443/news/story/0001/20261214/b85842a8f6862ed4724c642b22b8c93c"
+    },
+    {
+     "outlet": "wfmz.com",
+     "url": "https://www.wfmz.com/news/ap/ap-national/a-17-year-old-faces-arraignment-on-murder-charges-in-chinese-immigrant-s-nyc-subway-beating-death/article_0474c7b6-0ec6-55c9-9cc8-0958270ff3da.html"
+    },
+    {
+     "outlet": "clickorlando.com",
+     "url": "https://www.clickorlando.com/news/2026/12/14/a-17-year-old-faces-arraignment-on-murder-charges-in-chinese-immigrants-nyc-subway-beating-death/"
+    }
+   ]
+  },
+  {
+   "id": "72cf89d0477876a6fd6e277c4b8d5262d4efe06a",
+   "title": "US military strike on boat in the Caribbean kills three people",
+   "url": "https://www.aljazeera.com/news/2026/12/18/us-military-strike-on-boat-in-the-caribbean-kills-three-people?traffic_source=rss",
+   "outlet": "aljazeera.com",
+   "published_at": "2026-12-18T11:15:00Z",
+   "image": "https://www.aljazeera.com/wp-content/uploads/2026/12/reuters_6b24d00b-1797574667.jpg?resize=1920%2C1440",
+   "description": "A fourth such strike in three weeks, with the Trump administration having killed more than 250 people on vessels.",
+   "topic": "world",
+   "kind": "original_reporting",
+   "score": 17.67,
+   "newsworthiness": 5,
+   "relevance": 5,
+   "outlet_count": 5,
+   "also_reported_by": [
+    {
+     "outlet": "dw.com",
+     "url": "https://www.dw.com/en/us-strike-kills-three-narco-terrorists-in-caribbean/a-80260429?maca=en-rss-en-all-1573-rdf"
+    },
+    {
+     "outlet": "cbsnews.com",
+     "url": "https://www.cbsnews.com/news/us-strike-alleged-drug-boat-caribbean/"
+    },
+    {
+     "outlet": "riotimesonline.com",
+     "url": "https://www.riotimesonline.com/us-strike-kills-three-caribbean-boat-december-2026/"
+    },
+    {
+     "outlet": "bignewsnetwork.com",
+     "url": "http://www.caribbeanherald.com/news/279511022/us-military-says-3-killed-in-strike-on-suspected-drug-boat-in-caribbean"
+    }
+   ]
+  },
+  {
+   "id": "4940622695c50ac139056498859897954a45ac53",
+   "title": "Rubio clears way to deport Somali refugees without permanent residence",
+   "url": "https://www.aljazeera.com/news/2026/12/19/rubio-clears-way-to-deport-somali-refugees-without-permanent-residence?traffic_source=rss",
+   "outlet": "aljazeera.com",
+   "published_at": "2026-12-19T10:15:00Z",
+   "image": "https://www.aljazeera.com/wp-content/uploads/2026/12/AP26349833918471-1797651267.jpg?resize=1920%2C1440",
+   "description": "US State Department deems Somali refugees who lack green cards a potential threat to national security.",
+   "topic": "us",
+   "kind": "original_reporting",
+   "score": 17.31,
+   "newsworthiness": 4,
+   "relevance": 5,
+   "outlet_count": 13,
+   "also_reported_by": [
+    {
+     "outlet": "bbc.co.uk",
+     "url": "https://www.bbc.co.uk/news/articles/c60qjqldx1kxo?at_medium=RSS&at_campaign=rss"
+    },
+    {
+     "outlet": "dw.com",
+     "url": "https://www.dw.com/en/somali-somalia-refugees-deported-us-rubio/a-80265534"
+    },
+    {
+     "outlet": "nytimes.com",
+     "url": "https://www.nytimes.com/2026/12/18/us/politics/trump-somalis-deportations.html"
+    },
+    {
+     "outlet": "kake.com",
+     "url": "https://www.kake.com/news/national/trump-administration-clears-way-to-begin-deporting-thousands-of-somali-refugees/article_2e3b00de-1eea-58bf-975f-557b8f4105dd.html"
+    },
+    {
+     "outlet": "bbc.com",
+     "url": "https://www.bbc.com/news/articles/c60qjqldx1kxo"
+    },
+    {
+     "outlet": "bignewsnetwork.com",
+     "url": "http://www.heraldglobe.com/news/279512784/rubio-clears-way-to-deport-thousands-of-somali-refugees-citing-terror-threats-and-welfare-fraud"
+    },
+    {
+     "outlet": "cbsnews.com",
+     "url": "https://www.cbsnews.com/news/marco-rubio-determines-somali-refugees-without-permanent-residence-national-security-risk-deported/"
+    },
+    {
+     "outlet": "abcnews.com",
+     "url": "https://abcnews.com/US/wireStory/rubio-determines-somali-refugees-permanent-residence-deported-139050659"
+    },
+    {
+     "outlet": "pbs.org",
+     "url": "https://www.pbs.org/newshour/politics/somali-refugees-without-permanent-residence-can-be-deported-rubio-determines"
+    },
+    {
+     "outlet": "indiapost.com",
+     "url": "https://indiapost.com/rubio-clears-way-to-deport-thousands-of-somali-refugees-citing-terror-threats-and-welfare-fraud/"
+    }
+   ]
+  },
+  {
+   "id": "b2a232c13efea9c3d3c7e225cafabb972a751e2a",
+   "title": "At least 50 trapped after Indian mine blast as carbon monoxide blocks rescuers",
+   "url": "https://www.abc.net.au/news/2026-12-14/india-mine-blast-traps-miners-rescue-efforts/107498602",
+   "outlet": "abc.net.au",
+   "published_at": "2026-12-19T07:27:06Z",
+   "image": "https://live-production.wcms.abc-cdn.net.au/12a67f73f64e957ecb851fd95506684e?impolicy=wcms_crop_resize&cropH=906&cropW=1611&xPos=0&yPos=40&width=862&height=485",
+   "description": "A deadly explosion has triggered a large-scale rescue operation involving India's air force as well as teams from the national ⁠disaster response agency.",
+   "topic": "world",
+   "kind": "original_reporting",
+   "score": 17.21,
+   "newsworthiness": 4,
+   "relevance": 4,
+   "outlet_count": 53,
+   "also_reported_by": [
+    {
+     "outlet": "france24.com",
+     "url": "https://www.france24.com/en/asia-pacific/20261218-dozens-dead-in-india-coal-mine-explosion-rescuers-still-searching-for-survivors"
+    },
+    {
+     "outlet": "aljazeera.com",
+     "url": "https://www.aljazeera.com/news/2026/12/17/death-toll-rises-to-33-in-india-coal-mine-explosion?traffic_source=rss"
+    },
+    {
+     "outlet": "scmp.com",
+     "url": "https://www.scmp.com/news/asia/south-asia/article/3378700/hopes-fade-missing-indian-miners-after-blast-kills-42"
+    },
+    {
+     "outlet": "dw.com",
+     "url": "https://www.dw.com/en/india-news-west-bengal-coal-mine-blast-toll-rises-to-42/live-80260614?maca=en-rss-en-all-1573-rdf"
+    },
+    {
+     "outlet": "kathmandupost.com",
+     "url": "https://kathmandupost.com/world/2026/12/18/death-toll-in-india-coal-mine-blast-rises-to-42-as-rescue-hopes-fade"
+    },
+    {
+     "outlet": "lancasteronline.com",
+     "url": "https://lancasteronline.com/news/world/death-toll-at-explosion-hit-coal-mine-in-eastern-india-rises-to-42/article_16de140b-7511-506c-815d-be0d664ca84b.html"
+    },
+    {
+     "outlet": "gdnonline.com",
+     "url": "https://www.gdnonline.com:443/Details/1416131"
+    },
+    {
+     "outlet": "bbc.com",
+     "url": "https://www.bbc.com/news/articles/c9zr55xdvexlo"
+    },
+    {
+     "outlet": "wgauradio.com",
+     "url": "https://www.wgauradio.com/news/world/death-toll-explosion/XAGFM35WSMYTVB7ORASNOPGNWI/"
+    },
+    {
+     "outlet": "dailymaverick.co.za",
+     "url": "https://www.dailymaverick.co.za/article/2026-12-18-india-coal-mine-blast-kills-42-few-hopes-left-for-trapped-workers/"
+    }
+   ]
+  },
+  {
+   "id": "8e465736cc88124015ee056e613906d09e93059d",
+   "title": "E.P.A. Weakens Limits on Pollution From Trucks",
+   "url": "https://www.nytimes.com/2026/12/18/climate/epa-truck-pollution-rule.html",
+   "outlet": "nytimes.com",
+   "published_at": "2026-12-19T02:17:18Z",
+   "image": "https://static01.nyt.com/images/2026/12/18/multimedia/18cli-truck-rollback-jvgw/18cli-truck-rollback-jvgw-mediumSquareAt3X.jpg",
+   "description": "A new rule loosens measures designed to reduce poisonous gases that can cause asthma and other health problems.",
+   "topic": "climate",
+   "kind": "original_reporting",
+   "score": 17.13,
+   "newsworthiness": 5,
+   "relevance": 5,
+   "outlet_count": 1,
+   "also_reported_by": []
+  },
+  {
+   "id": "76d0b2c3b89bfa484b71325cd60a8c26a8e30b16",
+   "title": "Trump eyes talks with North Korea's Kim Jong Un 'next year'",
+   "url": "https://www.dw.com/en/trump-eyes-talks-with-north-korea-s-kim-jong-un-next-year/a-80265667?maca=en-rss-en-all-1573-rdf",
+   "outlet": "dw.com",
+   "published_at": "2026-12-19T10:30:00Z",
+   "image": null,
+   "description": "While hosting South Korea's president, US President Donald Trump said he expected to meet with Kim Jong Un. He also threatened to withdraw US troops from South Korea unless the governments reach a deal over costs.",
+   "topic": "politics",
+   "kind": "original_reporting",
+   "score": 17.06,
+   "newsworthiness": 4,
+   "relevance": 5,
+   "outlet_count": 9,
+   "also_reported_by": [
+    {
+     "outlet": "japantimes.co.jp",
+     "url": "https://www.japantimes.co.jp/news/2026/12/19/asia-pacific/politics/trump-north-korea-kim-next-year/"
+    },
+    {
+     "outlet": "nytimes.com",
+     "url": "https://www.nytimes.com/2026/12/18/us/politics/trump-north-south-korea-nuclear-troops.html"
+    },
+    {
+     "outlet": "scmp.com",
+     "url": "https://www.scmp.com/news/world/united-states-canada/article/3378683/trump-says-meeting-north-koreas-kim-jong-un-will-be-scheduled-next-year"
+    },
+    {
+     "outlet": "freemalaysiatoday.com",
+     "url": "https://www.freemalaysiatoday.com/category/world/2026/12/19/trump-says-to-meet-north-korea-s-kim-sometime-next-year"
+    },
+    {
+     "outlet": "thenews.com.pk",
+     "url": "https://www.thenews.com.pk/latest/1428274-trump-hints-at-fresh-talks-with-kim-jong-un-in-2027"
+    },
+    {
+     "outlet": "aawsat.com",
+     "url": "https://english.aawsat.com/world/5354450-trump-says-meet-north-koreas-kim-sometime-next-year"
+    },
+    {
+     "outlet": "morungexpress.com",
+     "url": "https://www.morungexpress.com/trump-expects-to-meet-kim-jong-un-in-2027"
+    },
+    {
+     "outlet": "bignewsnetwork.com",
+     "url": "http://www.japanherald.com/news/279512767/trump-expects-to-meet-kim-jong-un-next-year-urges-dialogue-between-seoul-and-pyongyang"
+    }
+   ]
+  },
+  {
+   "id": "0139d23d273366dc7e5f6aceb7a5eafcf48fabaf",
+   "title": "Trump threatens to pull U.S. troops from South Korea over trade deficit",
+   "url": "https://www.japantimes.co.jp/news/2026/12/19/asia-pacific/politics/trump-us-troops-south-korea/",
+   "outlet": "japantimes.co.jp",
+   "published_at": "2026-12-19T11:15:00Z",
+   "image": "https://www.japantimes.co.jp/japantimes/uploads/images/2026/12/19/580048.jpg",
+   "description": "Trump issued his ultimatum during a meeting with South Korean President Lee Jae Myung at his Mar-a-Lago club in Palm Beach, Florida, on Friday.",
+   "topic": "politics",
+   "kind": "original_reporting",
+   "score": 16.91,
+   "newsworthiness": 4,
+   "relevance": 5,
+   "outlet_count": 7,
+   "also_reported_by": [
+    {
+     "outlet": "scmp.com",
+     "url": "https://www.scmp.com/news/asia/east-asia/article/3378696/trump-ties-future-us-troops-south-korea-trade-deficit"
+    },
+    {
+     "outlet": "cnbc.com",
+     "url": "https://www.cnbc.com/2026/12/19/trump-presses-south-korea-on-trade-gap-troop-costs-at-summit.html"
+    },
+    {
+     "outlet": "pbs.org",
+     "url": "https://www.pbs.org/newshour/politics/trump-threatens-to-pull-u-s-troops-from-south-korea-unless-deal-on-trade-is-reached"
+    },
+    {
+     "outlet": "newstodaynet.com",
+     "url": "https://newstodaynet.com/2026/12/19/trump-threatens-to-withdraw-us-troops-from-south-korea/"
+    },
+    {
+     "outlet": "aljazeera.com",
+     "url": "https://www.aljazeera.com/news/2026/12/19/trump-threatens-to-pull-us-troops-from-south-korea-over-trade-deficit"
+    },
+    {
+     "outlet": "thejournal.ie",
+     "url": "https://www.thejournal.ie/trump-south-korea-troop-threat-7264331-Dec2026/"
+    }
+   ]
+  },
+  {
+   "id": "578123297ab8e4e611368f2c90e269cdbe8ae441",
+   "title": "Congo races to contain Ebola as outbreak nears city of 17 million",
+   "url": "https://www.pbs.org/newshour/show/congo-races-to-contain-ebola-as-outbreak-nears-city-of-17-million",
+   "outlet": "pbs.org",
+   "published_at": "2026-12-18T23:50:58Z",
+   "image": "https://d3i6fh83elv35t.cloudfront.net/static/2026/12/ebola-1024x683.jpg",
+   "description": "The Democratic Republic of the Congo is in the grip of the second-largest Ebola outbreak on record, with more than 13,000 confirmed cases, over 6,500 deaths and no approved vaccine for the rare strain driving it. Geoff Bennett discussed the growing crisis with Anne Rimoin, a professor of epidemiology at the UCLA Fielding School of Public Health who has spent more than two decades working in Congo.",
+   "topic": "health",
+   "kind": "original_reporting",
+   "score": 16.82,
+   "newsworthiness": 5,
+   "relevance": 4,
+   "outlet_count": 3,
+   "also_reported_by": [
+    {
+     "outlet": "gdnonline.com",
+     "url": "https://www.gdnonline.com:443/Details/1416134"
+    },
+    {
+     "outlet": "dailysabah.com",
+     "url": "https://www.dailysabah.com/world/africa/violence-threatens-drcs-ebola-response-as-death-toll-hits-6700"
+    }
+   ]
+  },
+  {
+   "id": "486de32ea4d41db226362ff183f642a264345779",
+   "title": "D.C. attorney general sues to block key vote on Trump’s proposed construction projects",
+   "url": "https://www.nbcnews.com/politics/trump-administration/dc-attorney-general-sues-block-key-vote-trumps-proposed-construction-p-rcna615260",
+   "outlet": "nbcnews.com",
+   "published_at": "2026-12-19T11:00:00Z",
+   "image": "https://media-cldnry.s-nbcnews.com/image/upload/t_fit_1500w/rockcms/2026-12/261204-trump-arch-rs-39db62.jpg",
+   "description": "The attorney general called the last-minute, New Year’s Eve meeting “an illegal attempt” to get President Donald Trump’s proposals approved.",
+   "topic": "politics",
+   "kind": "original_reporting",
+   "score": 16.79,
+   "newsworthiness": 4,
+   "relevance": 5,
+   "outlet_count": 6,
+   "also_reported_by": [
+    {
+     "outlet": "abcnews.com",
+     "url": "https://abcnews.com/Politics/dc-sues-block-trumps-minute-push-reshape-nations/story?id=139026733"
+    },
+    {
+     "outlet": "bostonglobe.com",
+     "url": "https://www.bostonglobe.com/2026/12/18/nation/dc-files-suit-block-last-minute-approvals-trump-projects/"
+    },
+    {
+     "outlet": "cbsnews.com",
+     "url": "https://www.cbsnews.com/news/lawsuit-trump-admin-ram-through-dc-golf-course-new-years-eve/"
+    },
+    {
+     "outlet": "kten.com",
+     "url": "https://www.kten.com/news/politics/dc-sues-trump-admin-to-halt-eleventh-hour-push-to-approve-president-s-pet-projects/article_4f005b12-7d00-5c50-9188-d89c312b6e2b.html"
+    },
+    {
+     "outlet": "nytimes.com",
+     "url": "https://www.nytimes.com/2026/12/17/us/politics/trump-dc-projects-lawsuit.html"
+    }
+   ]
+  },
+  {
+   "id": "fa3697af5ee2eae9fbafada7812a06b0e440fc57",
+   "title": "Commerce Department adds more foreign companies to exports blacklist",
+   "url": "https://www.cbsnews.com/video/commerce-department-adds-more-foreign-companies-to-blacklist/",
+   "outlet": "cbsnews.com",
+   "published_at": "2026-12-19T11:00:00Z",
+   "image": "https://assets2.cbsnewsstatic.com/hub/i/r/2026/12/19/0f7a696f-4856-4ec6-9a69-69a8fe967e79/thumbnail/1200x630/7497d29f20bd734ef18e70a75f203e01/cbsn-fusion-commerce-department-adds-more-foreign-companies-to-blacklist-thumbnail.jpg",
+   "description": "The Commerce Department on Friday added 47 entities and individuals to its export blacklist. The move blocks them from getting products like Nvidia's most advanced AI chips. CBS News' Sam Vinograd has more.",
+   "topic": "business",
+   "kind": "original_reporting",
+   "score": 16.79,
+   "newsworthiness": 4,
+   "relevance": 5,
+   "outlet_count": 6,
+   "also_reported_by": [
+    {
+     "outlet": "nikkei.com",
+     "url": "https://asia.nikkei.com/economy/trade-war/us-adds-3-japan-based-companies-to-trade-blacklist-to-prevent-chip-access"
+    },
+    {
+     "outlet": "scmp.com",
+     "url": "https://www.scmp.com/news/world/united-states-canada/article/3378679/amid-nvidia-scandal-trump-administration-blacklists-megaspeed-unit"
+    },
+    {
+     "outlet": "cnbc.com",
+     "url": "https://www.cnbc.com/2026/12/18/commerce-megaspeed-indonesia-lutnick-nvidia.html"
+    },
+    {
+     "outlet": "thehill.com",
+     "url": "https://thehill.com/policy/technology/6292331-commerce-department-megaspeed-indonesia-blacklist-lutnick/"
+    },
+    {
+     "outlet": "axios.com",
+     "url": "https://www.axios.com/2026/12/18/commerce-department-entity-list-nvidia-howard-lutnick"
+    }
+   ]
+  },
+  {
+   "id": "ff316518aff9a55b335599a235c3c253da601385",
+   "title": "News Wrap: Farm bill clears procedural hurdle in Senate",
+   "url": "https://www.pbs.org/newshour/show/news-wrap-farm-bill-clears-procedural-hurdle-in-senate",
+   "outlet": "pbs.org",
+   "published_at": "2026-12-19T10:15:00Z",
+   "image": "https://d3i6fh83elv35t.cloudfront.net/static/2026/12/newswrap-5-1024x683.jpg",
+   "description": "In our news wrap Thursday, the Senate overwhelmingly cleared the final procedural hurdle to passing a five-year farm bill, President Trump fired Deputy U.N. Ambassador Tammy Bruce today amid reports of tensions within the U.S. mission to the United Nations and British Prime Minister Andy Burnham announced plans to abolish the House of Lords before 2030.",
+   "topic": "politics",
+   "kind": "original_reporting",
+   "score": 16.76,
+   "newsworthiness": 4,
+   "relevance": 5,
+   "outlet_count": 6,
+   "also_reported_by": [
+    {
+     "outlet": "klem1410.com",
+     "url": "https://klem1410.com/2026/12/19/u-s-senate-passes-farm-bill-trump-expected-to-sign-legislation-into-law/"
+    },
+    {
+     "outlet": "lockhaven.com",
+     "url": "https://www.lockhaven.com/news/local-news/2026/12/senate-passes-5-year-farm-bill-to-shore-up-food-and-agriculture-support-and-trump-says-hell-sign-it/"
+    },
+    {
+     "outlet": "nytimes.com",
+     "url": "https://www.nytimes.com/2026/12/17/us/trump-fires-deputy-un-ambassador-tammy-bruce.html"
+    },
+    {
+     "outlet": "axios.com",
+     "url": "https://www.axios.com/2026/12/17/trump-fires-tammy-bruce-un"
+    },
+    {
+     "outlet": "aginfo.net",
+     "url": "https://www.aginfo.net/report/66692/11/Senate-Vote-Moves-Farm-Bill"
+    }
+   ]
+  },
+  {
+   "id": "87f798fc94197ba34a708292cc0898e11cd4578f",
+   "title": "Epstein files fight enters a new phase after Trump's veto defeat",
+   "url": "https://www.axios.com/2026/12/17/epstein-files-veto-trump-congress-lawsuit-courts-victims",
+   "outlet": "axios.com",
+   "published_at": "2026-12-18T20:48:00Z",
+   "image": "https://images.axios.com/wrqpmIixFDnL9_Pdze0uHaFuDb0=/0x0:5694x3203/1366x768/2026/12/17/1797539520629.jpeg",
+   "description": "The fight over releasing more Epstein files is moving from Congress to the courts, as survivors seek additional privacy protections and the Trump administration weighs legal action to the newly enacted law. The big picture: Congress overwhelmingly voted to override Trump's veto of the second Epstein Transparency Act on Thursday, but further litigation could dictate how quickly, and how many, of the files are released. Driving the news: Shortly after Congress overrode Trump's veto, three Epstein ",
+   "topic": "politics",
+   "kind": "original_reporting",
+   "score": 16.75,
+   "newsworthiness": 4,
+   "relevance": 5,
+   "outlet_count": 13,
+   "also_reported_by": [
+    {
+     "outlet": "dw.com",
+     "url": "https://www.dw.com/en/what-will-happen-to-epstein-files-after-congress-overrides-trump-veto/a-80264884?maca=en-rss-en-all-1573-rdf"
+    },
+    {
+     "outlet": "france24.com",
+     "url": "https://www.france24.com/en/video/20261218-us-congress-overrides-trump-s-epstein-veto-in-humiliating-rebuke"
+    },
+    {
+     "outlet": "cbsnews.com",
+     "url": "https://www.cbsnews.com/news/epstein-files-law-trump-veto-lawsuits/"
+    },
+    {
+     "outlet": "abcnews.com",
+     "url": "https://abcnews.com/Politics/epstein-victims-sue-new-law-rep-garcia-demands/story?id=139040339"
+    },
+    {
+     "outlet": "nytimes.com",
+     "url": "https://www.nytimes.com/2026/12/17/us/epstein-files-release.html"
+    },
+    {
+     "outlet": "illawarramercury.com.au",
+     "url": "https://www.illawarramercury.com.au/story/9411564/giuffre-family-praise-us-congress-over-epstein-bill/"
+    },
+    {
+     "outlet": "examiner.com.au",
+     "url": "https://www.examiner.com.au/story/9411564/giuffre-family-praise-us-congress-over-epstein-bill/"
+    },
+    {
+     "outlet": "bordermail.com.au",
+     "url": "https://www.bordermail.com.au/story/9411564/giuffre-family-praise-us-congress-over-epstein-bill/"
+    },
+    {
+     "outlet": "singletonargus.com.au",
+     "url": "https://www.singletonargus.com.au/story/9411564/giuffre-family-praise-us-congress-over-epstein-bill/"
+    },
+    {
+     "outlet": "newcastleherald.com.au",
+     "url": "https://www.newcastleherald.com.au/story/9411564/giuffre-family-praise-us-congress-over-epstein-bill/"
+    }
+   ]
+  },
+  {
+   "id": "5ad1cbd4686a5b48ad65f69b04ad7028aa9ab8e9",
+   "title": "Luigi Mangione sentenced to 35 years in UnitedHealthcare CEO killing",
+   "url": "https://www.cbsnews.com/news/luigi-mangione-sentencing-federal-trial-unitedhealthcare-brian-thompson-murder/",
+   "outlet": "cbsnews.com",
+   "published_at": "2026-12-19T11:00:00Z",
+   "image": "https://assets3.cbsnewsstatic.com/hub/i/r/2026/12/11/41ae4e7c-907f-49ee-8015-eb4833fdf99f/thumbnail/1200x630g2/d64b9a75e6a067a70a747b66ca1de7ce/gettyimages-2308579761.jpg",
+   "description": "Luigi Mangione was sentenced Friday to 35 years and five months in prison for the 2024 killing of UnitedHealthcare CEO Brian Thompson.",
+   "topic": "us",
+   "kind": "original_reporting",
+   "score": 16.58,
+   "newsworthiness": 4,
+   "relevance": 4,
+   "outlet_count": 18,
+   "also_reported_by": [
+    {
+     "outlet": "bbc.co.uk",
+     "url": "https://www.bbc.co.uk/news/articles/ck1l00re22gyo?at_medium=RSS&at_campaign=rss"
+    },
+    {
+     "outlet": "statnews.com",
+     "url": "https://www.statnews.com/2026/12/18/luigi-mangione-sentenced-killing-unitedhealthcare-ceo-brian-thompson/?utm_campaign=rss"
+    },
+    {
+     "outlet": "willmarradio.com",
+     "url": "https://www.willmarradio.com/news/mangione-to-be-sentenced-on-federal-charges-friday/article_f963bcf6-f059-4813-af35-83f4fe04f4ac.html"
+    },
+    {
+     "outlet": "japantimes.co.jp",
+     "url": "https://www.japantimes.co.jp/news/2026/12/19/world/crime-legal/luigi-mangione-sentenced-35-years/"
+    },
+    {
+     "outlet": "nbcnews.com",
+     "url": "https://www.nbcnews.com/nightly-news/video/luigi-mangione-sentenced-to-35-years-in-killing-of-unitedhealthcare-ceo-275558469863"
+    },
+    {
+     "outlet": "pbs.org",
+     "url": "https://www.pbs.org/newshour/show/news-wrap-luigi-mangione-sentenced-to-35-years-in-health-insurance-ceo-killing"
+    },
+    {
+     "outlet": "abcnews.com",
+     "url": "https://abcnews.com/US/luigi-mangione-sentenced-killing-unitedhealthcare-ceo/story?id=139006090"
+    },
+    {
+     "outlet": "axios.com",
+     "url": "https://www.axios.com/2026/12/18/luigi-mangione-sentenced-ceo-killing"
+    },
+    {
+     "outlet": "scmp.com",
+     "url": "https://www.scmp.com/news/world/united-states-canada/article/3378682/luigi-mangione-sentenced-more-35-years-killing-us-health-insurance-ceo"
+    },
+    {
+     "outlet": "france24.com",
+     "url": "https://www.france24.com/en/americas/20261218-luigi-mangione-sentenced-35-years-in-prison-over-healthcare-ceo-killing"
+    }
+   ]
+  },
+  {
+   "id": "be369eb2d4e4a18cee81a90792c98f0b0b54fc40",
+   "title": "Five countries first to receive cash from UN loss and damage climate fund",
+   "url": "https://www.bbc.co.uk/news/articles/c699eeg377vgo?at_medium=RSS&at_campaign=rss",
+   "outlet": "bbc.co.uk",
+   "published_at": "2026-12-19T11:15:00Z",
+   "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/8809/live/ea58a180-fa2f-11f1-83aa-1be806eb3ef7.jpg",
+   "description": "Armenia, Ivory Coast, Jamaica, Somalia and Vanuatu are selected from among 119 countries by a UN fund.",
+   "topic": "climate",
+   "kind": "original_reporting",
+   "score": 16.51,
+   "newsworthiness": 4,
+   "relevance": 5,
+   "outlet_count": 4,
+   "also_reported_by": [
+    {
+     "outlet": "nt.am",
+     "url": "https://nt.am/en/news/365327/"
+    },
+    {
+     "outlet": "insideclimatenews.org",
+     "url": "https://insideclimatenews.org/news/18122026/un-loss-damage-fund-approves-first-grants-for-developing-nations/"
+    },
+    {
+     "outlet": "kenya-today.com",
+     "url": "https://kenya-today.com/report-un-loss-and-damage-fund-disburses-nearly-84-million-to-first-five-recipient-nations-44786/"
+    }
+   ]
+  },
+  {
+   "id": "4c587e5f5bd659739a0fefea82f591410b253693",
+   "title": "State Department disputes China's account of Trump's Taiwan remarks at dinner with Xi",
+   "url": "https://www.pbs.org/newshour/politics/state-department-disputes-chinas-account-of-trumps-taiwan-remarks-at-dinner-with-xi",
+   "outlet": "pbs.org",
+   "published_at": "2026-12-19T10:30:00Z",
+   "image": "https://d3i6fh83elv35t.cloudfront.net/static/2026/12/2026-12-15T233422Z_841982317_RC2N8PA83IEE_RTRMADP_3_G20-SUMMIT-1024x683.jpg",
+   "description": "After a dinner on Tuesday between Chinese leader Xi Jinping and Trump on the sidelines of the Group of 20 summit, the Chinese Foreign Ministry said Trump told Xi that the United States “did not support the views and actions of Taiwan’s leader.\"",
+   "topic": "politics",
+   "kind": "original_reporting",
+   "score": 16.47,
+   "newsworthiness": 4,
+   "relevance": 5,
+   "outlet_count": 4,
+   "also_reported_by": [
+    {
+     "outlet": "indiapost.com",
+     "url": "https://indiapost.com/didnt-really-talk-about-taiwan-trump-downplays-beijings-readout-of-xi-dinner/"
+    },
+    {
+     "outlet": "morungexpress.com",
+     "url": "https://www.morungexpress.com/trump-plays-down-taiwan-talks-with-xi"
+    },
+    {
+     "outlet": "bignewsnetwork.com",
+     "url": "http://www.shanghaisun.com/news/279512760/didnt-really-talk-about-taiwan-trump-downplays-beijing-readout-of-xi-dinner"
+    }
+   ]
+  },
+  {
+   "id": "c3f69f5cfbaf25324d9a6fd4ec12e068c4cc48dc",
+   "title": "House Ethics refers Cory Mills to DOJ after sweeping misconduct probe",
+   "url": "https://www.axios.com/2026/12/18/cory-mills-house-ethics-doj-misconduct",
+   "outlet": "axios.com",
+   "published_at": "2026-12-19T10:30:00Z",
+   "image": "https://images.axios.com/rEnh9k-AX8L-gusZI0ukdAmCodo=/0x0:4733x2662/1366x768/2026/12/18/1797607672837.jpeg",
+   "description": "The House Ethics Committee on Friday referred outgoing Rep. Cory Mills (R-Fla.) to the Justice Department for a potential criminal investigation following a sweeping probe into his finances, foreign travel and treatment of women. Why it matters: Mills, who lost his primary in August, could face criminal consequences after he leaves Congress in January. Congressional investigators said they uncovered a \"wide range of misconduct\" spanning Mills' congressional career, political campaigns and person",
+   "topic": "politics",
+   "kind": "original_reporting",
+   "score": 16.47,
+   "newsworthiness": 4,
+   "relevance": 5,
+   "outlet_count": 4,
+   "also_reported_by": [
+    {
+     "outlet": "abcnews.com",
+     "url": "https://abcnews.com/Politics/house-ethics-refers-gop-rep-cory-mills-doj/story?id=139039242"
+    },
+    {
+     "outlet": "npr.org",
+     "url": "https://www.npr.org/2026/12/18/nx-s1-6085720/cory-mills-investigation-doj-ethics-cash"
+    },
+    {
+     "outlet": "arkansasonline.com",
+     "url": "https://www.arkansasonline.com/news/2026/dec/19/panel-refers-rep-mills-for-criminal-probe/"
+    }
+   ]
+  },
+  {
+   "id": "74e5a6f4251f3c7b2b3cc9da8cf7d9963bf9c1da",
+   "title": "Russia drones turn Ukraine city into killing zone for last few citizens",
+   "url": "https://www.scmp.com/news/world/russia-central-asia/article/3378709/russia-drones-turn-ukraine-city-killing-zone-last-few-citizens",
+   "outlet": "scmp.com",
+   "published_at": "2026-12-19T10:15:00Z",
+   "image": "https://cdn.i-scmp.com/sites/default/files/styles/1280x720/public/d8/images/canvas/2026/12/19/05e598c0-4817-4299-9d80-11f0fce4b95e_95f244bb.jpg?itok=Dg360eOt&v=1797674871",
+   "description": "Only around 13,000 people – mostly elderly, disabled and those without cash – remain from Kramatorsk’s pre-war population of 150,000.",
+   "topic": "world",
+   "kind": "original_reporting",
+   "score": 16.46,
+   "newsworthiness": 4,
+   "relevance": 5,
+   "outlet_count": 4,
+   "also_reported_by": [
+    {
+     "outlet": "dailypioneer.com",
+     "url": "https://dailypioneer.com/world/kramatorsk-ukraine-russian-drone-attacks-kill-zone"
+    },
+    {
+     "outlet": "krmg.com",
+     "url": "https://krmg.com/2026/12/18/russian-drones-have-turned-this-ukrainian-city-into-a-kill-zone-for-its-few-remaining-residents/"
+    },
+    {
+     "outlet": "kdhnews.com",
+     "url": "https://kdhnews.com/news/world/russian-drones-have-turned-this-ukrainian-city-into-a-kill-zone-for-its-few-remaining/article_7a46c180-f47e-5966-9a60-82d850155326.html"
+    }
+   ]
+  },
+  {
+   "id": "fdeef5eb939fcd0a495fdedd832315a1a41f4b94",
+   "title": "United States approves US$6 billion in arms sales to Israel",
+   "url": "https://www.scmp.com/news/world/united-states-canada/article/3378699/united-states-approves-us6-billion-arms-sales-israel",
+   "outlet": "scmp.com",
+   "published_at": "2026-12-19T11:15:00Z",
+   "image": "https://cdn.i-scmp.com/sites/default/files/styles/1280x720/public/d8/images/canvas/2026/12/19/d6235a4d-581c-468d-8ab5-e4d62274cc45_099f1523.jpg?itok=IF8TXqeH&v=1797661860",
+   "description": "A Democratic senator says the package bypassed Congress, days before Israeli PM Gadi Eisenkot’s Mar-a-Lago visit.",
+   "topic": "world",
+   "kind": "original_reporting",
+   "score": 16.41,
+   "newsworthiness": 4,
+   "relevance": 4,
+   "outlet_count": 14,
+   "also_reported_by": [
+    {
+     "outlet": "aljazeera.com",
+     "url": "https://www.aljazeera.com/news/2026/12/19/white-house-accused-of-bypassing-congress-in-6bn-arms-sale-to-israel"
+    },
+    {
+     "outlet": "nytimes.com",
+     "url": "https://www.nytimes.com/2026/12/18/us/politics/trump-israel-arms-sale.html"
+    },
+    {
+     "outlet": "euronews.com",
+     "url": "https://www.euronews.com/2026/12/19/trump-administration-advances-nearly-7-billion-in-arms-sales-to-israel"
+    },
+    {
+     "outlet": "hot96.com",
+     "url": "https://hot96.com/2026/12/18/trump-administration-moved-to-send-7-billion-in-arms-to-israel-ny-times-reports/"
+    },
+    {
+     "outlet": "whtc.com",
+     "url": "https://whtc.com/2026/12/18/trump-administration-moved-to-send-7-billion-in-arms-to-israel-ny-times-reports/"
+    },
+    {
+     "outlet": "channelnewsasia.com",
+     "url": "https://www.channelnewsasia.com/world/us-approves-arms-sales-israel-6726891"
+    },
+    {
+     "outlet": "mymixfm.com",
+     "url": "https://mymixfm.com/2026/12/18/trump-administration-moved-to-send-7-billion-in-arms-to-israel-ny-times-reports/"
+    },
+    {
+     "outlet": "breakingnews.ie",
+     "url": "https://www.breakingnews.ie/world/trump-administration-bypasses-congress-to-send-7-billion-in-arms-to-israel-1878373612.html"
+    },
+    {
+     "outlet": "wiky.com",
+     "url": "https://wiky.com/2026/12/18/trump-administration-moved-to-send-7-billion-in-arms-to-israel-ny-times-reports/"
+    },
+    {
+     "outlet": "blueprint.ng",
+     "url": "https://blueprint.ng/us-approves-6-billion-arms-sale-to-israel/"
+    }
+   ]
+  },
+  {
+   "id": "43f13ab8f6f0f612a56cde236f8ac10d981ed7cd",
+   "title": "NBC News exclusive: U.S. military plans to send troops to Guantanamo Bay in Cuba",
+   "url": "https://www.nbcnews.com/video/u-s-military-plans-to-send-troops-to-guantanamo-bay-in-cuba-275338309714",
+   "outlet": "nbcnews.com",
+   "published_at": "2026-12-19T04:51:43Z",
+   "image": "https://prodamdnewsencoding.akamaized.net/NBC_News_Digital/now_hallie_cku_us_military_gitmo_261215/1/abs/index.m3u8",
+   "description": "The Pentagon is planning to move potentially hundreds of troops to the military base at Guantanamo Bay to conduct training exercises, as President Trump ratchets up pressure on Cuban leaders to give up power and weighs potential action against the island nation, according to three U.S. officials. NBC News' Courtney Kube reports.",
+   "topic": "us",
+   "kind": "original_reporting",
+   "score": 16.4,
+   "newsworthiness": 4,
+   "relevance": 5,
+   "outlet_count": 5,
+   "also_reported_by": [
+    {
+     "outlet": "abcnews.com",
+     "url": "https://abcnews.com/International/us-plans-send-additional-troops-guantanamo-bay-exercises/story?id=138962713"
+    },
+    {
+     "outlet": "cbsnews.com",
+     "url": "https://www.cbsnews.com/video/growing-concerns-that-trump-could-be-planning-cuba/"
+    },
+    {
+     "outlet": "dw.com",
+     "url": "https://www.dw.com/en/could-us-president-trump-push-for-military-intervention-in-cuba/a-80242821?maca=en-rss-en-all-1573-rdf"
+    },
+    {
+     "outlet": "cubaheadlines.com",
+     "url": "https://www.cubaheadlines.com/articles/348287"
+    }
+   ]
+  },
+  {
+   "id": "d2d64d097eeb007047fd2078416ac76d13b3dbf0",
+   "title": "Q&A: What Andy Burnham’s UK ‘10-year plan’ means for climate, energy and nature",
+   "url": "https://www.carbonbrief.org/qa-what-andy-burnhams-uk-10-year-plan-means-for-climate-energy-and-nature",
+   "outlet": "carbonbrief.org",
+   "published_at": "2026-12-18T09:45:00Z",
+   "image": "https://www.carbonbrief.org/wp-content/uploads/2026/12/3GC1HM1.jpg",
+   "description": "UK prime minister Andy Burnham’s new 10-year plan says the country will “not turn away from tackling” the “national security”…",
+   "topic": "climate",
+   "kind": "original_reporting",
+   "score": 16.31,
+   "newsworthiness": 4,
+   "relevance": 4,
+   "outlet_count": 49,
+   "also_reported_by": [
+    {
+     "outlet": "readingchronicle.co.uk",
+     "url": "https://www.readingchronicle.co.uk/news/national/26825500.andy-burnhams-plan-britain-promises-revolution-council-housing/"
+    },
+    {
+     "outlet": "witneygazette.co.uk",
+     "url": "https://www.witneygazette.co.uk/news/national/26825500.andy-burnhams-plan-britain-promises-revolution-council-housing/"
+    },
+    {
+     "outlet": "wandsworthguardian.co.uk",
+     "url": "https://www.wandsworthguardian.co.uk/news/national/26825500.andy-burnhams-plan-britain-promises-revolution-council-housing/"
+    },
+    {
+     "outlet": "barryanddistrictnews.co.uk",
+     "url": "https://www.barryanddistrictnews.co.uk/news/national/26825500.andy-burnhams-plan-britain-promises-revolution-council-housing/"
+    },
+    {
+     "outlet": "elystandard.co.uk",
+     "url": "https://www.elystandard.co.uk/news/national/26825500.andy-burnhams-plan-britain-promises-revolution-council-housing/"
+    },
+    {
+     "outlet": "braintreeandwithamtimes.co.uk",
+     "url": "https://www.braintreeandwithamtimes.co.uk/news/national/26825500.andy-burnhams-plan-britain-promises-revolution-council-housing/"
+    },
+    {
+     "outlet": "gazetteherald.co.uk",
+     "url": "https://www.gazetteherald.co.uk/news/national/26825500.andy-burnhams-plan-britain-promises-revolution-council-housing/"
+    },
+    {
+     "outlet": "greenocktelegraph.co.uk",
+     "url": "https://www.greenocktelegraph.co.uk/news/national/26825500.andy-burnhams-plan-britain-promises-revolution-council-housing/"
+    },
+    {
+     "outlet": "huntspost.co.uk",
+     "url": "https://www.huntspost.co.uk/news/national/26825500.andy-burnhams-plan-britain-promises-revolution-council-housing/"
+    },
+    {
+     "outlet": "falmouthpacket.co.uk",
+     "url": "https://www.falmouthpacket.co.uk/news/national/26825500.andy-burnhams-plan-britain-promises-revolution-council-housing/"
+    }
+   ]
+  },
+  {
+   "id": "268cbc2d121a189c14378f27de9525c6a38a7343",
+   "title": "UK PM Burnham says half-size senate to replace House of Lords",
+   "url": "https://www.dw.com/en/uk-pm-burnham-says-half-size-senate-to-replace-house-of-lords/a-80261159?maca=en-rss-en-all-1573-rdf",
+   "outlet": "dw.com",
+   "published_at": "2026-12-19T10:00:00Z",
+   "image": "https://static.dw.com/image/80261399_6.jpg",
+   "description": "After a rare public statement from the office of King Charles III, Burnham said he would work closely with Buckingham Palace and other political parties to see through the changes.",
+   "topic": "politics",
+   "kind": "original_reporting",
+   "score": 16.3,
+   "newsworthiness": 4,
+   "relevance": 4,
+   "outlet_count": 13,
+   "also_reported_by": [
+    {
+     "outlet": "rte.ie",
+     "url": "https://www.rte.ie/news/uk/2026/1219/1603460-burnham-king-lords/"
+    },
+    {
+     "outlet": "jowhar.com",
+     "url": "https://jowhar.com/uk-prime-minister-clashes-with-king-charles-over-scrapping-the-house-of-lords/"
+    },
+    {
+     "outlet": "france24.com",
+     "url": "https://www.france24.com/en/europe/20261217-uk-pm-burnham-presents-plan-to-scrap-700-year-old-house-of-lords"
+    },
+    {
+     "outlet": "abc.net.au",
+     "url": "https://www.abc.net.au/news/2026-12-19/pm-andy-burnham-axes-uk-house-of-lords/107520072"
+    },
+    {
+     "outlet": "nytimes.com",
+     "url": "https://www.nytimes.com/2026/12/17/world/europe/burnham-uk-abolish-house-of-lords.html"
+    },
+    {
+     "outlet": "aljazeera.com",
+     "url": "https://www.aljazeera.com/news/2026/12/18/uk-plans-to-abolish-700-year-old-house-of-lords-what-happens-next"
+    },
+    {
+     "outlet": "timesofmalta.com",
+     "url": "https://timesofmalta.com/article/uk-pm-details-plan-reduce-house-lords-at-least-half.1138768"
+    },
+    {
+     "outlet": "npr.org",
+     "url": "https://www.npr.org/2026/12/18/nx-s1-6083932/british-prime-minister-proposes-abolishing-house-of-lords"
+    },
+    {
+     "outlet": "wvik.org",
+     "url": "https://www.wvik.org/2026-12-18/british-prime-minister-proposes-abolishing-the-unelected-house-of-lords"
+    },
+    {
+     "outlet": "chennaionline.com",
+     "url": "https://www.chennaionline.com/news/uk-pm-plans-to-replace-house-of-lords-with-elected-senate/"
+    }
+   ]
+  },
+  {
+   "id": "ec97a3dab91051a57cc40eeb14e23f633dfc7b83",
+   "title": "House Rejects Defense Bill and Reaches Deal on FISA Extension",
+   "url": "https://www.nytimes.com/2026/12/16/us/politics/house-defense-bill-senate-iran.html",
+   "outlet": "nytimes.com",
+   "published_at": "2026-12-18T23:17:34Z",
+   "image": "https://static01.nyt.com/images/2026/12/16/multimedia/16dc-defensebill-ztck/16dc-defensebill-ztck-mediumSquareAt3X.jpg",
+   "description": "It was the latest setback for the annual defense policy bill, even as House leaders reached a last-minute compromise on an extension for a surveillance law.",
+   "topic": "politics",
+   "kind": "original_reporting",
+   "score": 16.3,
+   "newsworthiness": 4,
+   "relevance": 5,
+   "outlet_count": 6,
+   "also_reported_by": [
+    {
+     "outlet": "scmp.com",
+     "url": "https://www.scmp.com/news/us/politics/article/3378684/us-defence-bill-stalls-over-iran-war-putting-china-chip-curbs-jeopardy"
+    },
+    {
+     "outlet": "abcnews.com",
+     "url": "https://abcnews.com/Politics/house-fails-pass-key-annual-defense-policy-bill/story?id=138995385"
+    },
+    {
+     "outlet": "nbcnews.com",
+     "url": "https://www.nbcnews.com/politics/congress/house-rejects-defense-policy-bill-raising-concern-may-fail-first-time-rcna615102"
+    },
+    {
+     "outlet": "bignewsnetwork.com",
+     "url": "http://www.theusnews.com/news/279508985/us-house-rejects-defence-policy-bill-raising-concern-it-may-fail-for-the-first-time"
+    },
+    {
+     "outlet": "thehill.com",
+     "url": "https://thehill.com/homenews/house/6286626-house-extends-fisa-section-702/"
+    }
+   ]
+  },
+  {
+   "id": "3f6d47e6f2b9c4a9f39ea246f2bda0a186343826",
+   "title": "Anthropic soars 12% to close above $2 trillion market cap for the first time",
+   "url": "https://www.cnbc.com/2026/12/18/anthropic-stock-ipo-market-cap.html",
+   "outlet": "cnbc.com",
+   "published_at": "2026-12-19T11:00:00Z",
+   "image": "https://image.cnbcfm.com/api/v1/image/108555352-1797630502350-108555352-17951019042026-11-19t145814z_563319887_rc21roaktnjs_rtrmadp_0_anthropic-ipo-debut.jpeg?v=1797630527&w=1920&h=1080",
+   "description": "Anthropic carried out a record IPO in November, but trading got off to a rocky start following its Nasdaq debut.",
+   "topic": "business",
+   "kind": "original_reporting",
+   "score": 16.29,
+   "newsworthiness": 4,
+   "relevance": 5,
+   "outlet_count": 3,
+   "also_reported_by": [
+    {
+     "outlet": "aa.com.tr",
+     "url": "https://aa.com.tr/en/world/anthropic-s-market-value-tops-2-trillion-closing-in-on-spacex/4164417"
+    },
+    {
+     "outlet": "news.az",
+     "url": "https://news.az/news/anthropic-shares-reach-new-high-as-valuation-tops-2-trillion"
+    }
+   ]
+  },
+  {
+   "id": "b8a6f9b6841ec0c910b35126409e6fa5381ba3e0",
+   "title": "House Democratic Leader Jeffries unveils agenda for first 100 hours of the new Congress",
+   "url": "https://www.pbs.org/newshour/politics/house-democratic-leader-jeffries-unveils-agenda-for-first-100-hours-of-the-new-congress",
+   "outlet": "pbs.org",
+   "published_at": "2026-12-19T10:30:00Z",
+   "image": "https://d3i6fh83elv35t.cloudfront.net/static/2026/12/2026-12-17T173436Z_1983400193_RC2T9PAG1PGD_RTRMADP_3_USA-TRUMP-EPSTEIN-1024x683.jpg",
+   "description": "It's an ambitious undertaking for the Democrats, who swept to power after the blowout midterm elections and won a 260-seat House majority, one of the biggest for either party in more than 30 years.",
+   "topic": "politics",
+   "kind": "original_reporting",
+   "score": 16.27,
+   "newsworthiness": 4,
+   "relevance": 5,
+   "outlet_count": 3,
+   "also_reported_by": [
+    {
+     "outlet": "nytimes.com",
+     "url": "https://www.nytimes.com/2026/12/18/us/politics/democrats-congress-agenda.html"
+    },
+    {
+     "outlet": "arkansasonline.com",
+     "url": "https://www.arkansasonline.com/news/2026/dec/19/jeffries-unveils-first-agenda-for-congress/"
+    }
+   ]
+  },
+  {
+   "id": "4e93bc332d9bfc99bdcd07565b3b2d40ff49daef",
+   "title": "California Supreme Court Weighs Newsom Death Row Commutations",
+   "url": "https://www.nytimes.com/2026/12/14/us/newsom-death-row-california-supreme-court.html",
+   "outlet": "nytimes.com",
+   "published_at": "2026-12-18T11:00:00Z",
+   "image": "https://static01.nyt.com/images/2026/12/14/multimedia/14nat-ca-communications-lfmj/14nat-ca-communications-lfmj-mediumSquareAt3X.jpg",
+   "description": "Gov. Gavin Newsom wants to prevent California from killing 548 prisoners. He needs the high court’s approval to spare the lives of more than half of them.",
+   "topic": "us",
+   "kind": "original_reporting",
+   "score": 16.08,
+   "newsworthiness": 4,
+   "relevance": 5,
+   "outlet_count": 9,
+   "also_reported_by": [
+    {
+     "outlet": "coast1009.com",
+     "url": "https://coast1009.com/uncategorized/supreme-court-to-weigh-calif-governors-move-to-change-hundreds-of-death-sentences/"
+    },
+    {
+     "outlet": "aa.com.tr",
+     "url": "https://aa.com.tr/en/americas/california-governor-to-commute-166-death-sentences-seeks-clemency-for-382-more-inmates/4163639"
+    },
+    {
+     "outlet": "orovillemr.com",
+     "url": "https://www.orovillemr.com/2026/12/17/california-death-penalty-commutation/"
+    },
+    {
+     "outlet": "iheart.com",
+     "url": "https://ktsmradio.iheart.com/content/2026-12-15-ca-supreme-court-may-block-death-row-commutations/"
+    },
+    {
+     "outlet": "ksmu.org",
+     "url": "https://www.ksmu.org/2026-12-15/californias-supreme-court-set-to-reject-gov-newsoms-death-penalty-commutations"
+    },
+    {
+     "outlet": "wknofm.org",
+     "url": "https://www.wknofm.org/politics-npr-news/2026-12-15/californias-supreme-court-set-to-reject-gov-newsoms-death-penalty-commutations"
+    },
+    {
+     "outlet": "klcc.org",
+     "url": "https://www.klcc.org/npr-politics/2026-12-15/californias-supreme-court-set-to-reject-gov-newsoms-death-penalty-commutations"
+    },
+    {
+     "outlet": "abcnews.com",
+     "url": "https://abcnews.com/US/wireStory/californias-supreme-court-weigh-governors-move-change-hundreds-138913807"
+    }
+   ]
+  },
+  {
+   "id": "e93e2483c81708fe371e86786d5a2d7d14390089",
+   "title": "Judge orders Trump administration to reinstate grants in blue state",
+   "url": "https://www.nbcnews.com/politics/trump-administration/judge-orders-trump-administration-reinstate-grants-blue-states-rcna615437",
+   "outlet": "nbcnews.com",
+   "published_at": "2026-12-19T05:26:16Z",
+   "image": "https://media-cldnry.s-nbcnews.com/image/upload/t_fit_1500w/rockcms/2026-12/261218-department-of-energy-washington-ww-1558-cbc35e.jpg",
+   "description": "The ruling came after a Department of Energy official noted the grants were canceled “based solely” on a state’s political identity.",
+   "topic": "politics",
+   "kind": "original_reporting",
+   "score": 16.06,
+   "newsworthiness": 4,
+   "relevance": 5,
+   "outlet_count": 3,
+   "also_reported_by": [
+    {
+     "outlet": "nytimes.com",
+     "url": "https://www.nytimes.com/2026/12/19/us/politics/trump-court-energy-grants.html"
+    },
+    {
+     "outlet": "thehill.com",
+     "url": "https://thehill.com/newsletters/energy-environment/6292309-judge-orders-doe-to-restore-green-funds-to-blue-states/"
+    }
+   ]
+  },
+  {
+   "id": "8444b6121ce43531282d0436779afa32264b80f0",
+   "title": "Anthropic unveils hundreds of potential biological AI discoveries",
+   "url": "https://www.bbc.co.uk/news/articles/cq8e00j065nro?at_medium=RSS&at_campaign=rss",
+   "outlet": "bbc.co.uk",
+   "published_at": "2026-12-18T17:00:22Z",
+   "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/f8ba/live/ad0a6670-fac4-11f1-857b-116d6e26972c.jpg",
+   "description": "The tech giant is offering scientists up to $100m in grants to investigate its findings.",
+   "topic": "tech",
+   "kind": "original_reporting",
+   "score": 16.04,
+   "newsworthiness": 4,
+   "relevance": 5,
+   "outlet_count": 6,
+   "also_reported_by": [
+    {
+     "outlet": "statnews.com",
+     "url": "https://www.statnews.com/2026/12/18/biotech-news-claude-conjectures-some-very-weird-biology/?utm_campaign=rss"
+    },
+    {
+     "outlet": "arstechnica.com",
+     "url": "https://arstechnica.com/science/2026/12/anthropic-wants-to-solve-biology-it-needs-scientists-help/"
+    },
+    {
+     "outlet": "scientificamerican.com",
+     "url": "https://www.scientificamerican.com/article/claude-mined-genetic-data-for-possible-discoveries-anthropic-is-asking-scientists-to-help-test-them/"
+    },
+    {
+     "outlet": "nature.com",
+     "url": "https://www.nature.com/articles/d41586-026-04156-y"
+    },
+    {
+     "outlet": "bbc.com",
+     "url": "https://www.bbc.com/news/articles/cq8e00j065nro"
+    }
+   ]
+  },
+  {
+   "id": "610933e946c0ee93313cb9375ec1473cec7c5650",
+   "title": "US judge bars use of Guantanamo to hold immigrants awaiting deportation",
+   "url": "https://www.aljazeera.com/news/2026/12/19/us-judge-bars-use-of-guantanamo-to-hold-immigrants-awaiting-deportation?traffic_source=rss",
+   "outlet": "aljazeera.com",
+   "published_at": "2026-12-19T04:54:24Z",
+   "image": "https://www.aljazeera.com/wp-content/uploads/2026/12/ap_6b25fba924134-1797651369.jpg?resize=1920%2C1440",
+   "description": "Federal law does not permit Homeland Security to use overseas sites as immigration detention centres, judge rules.",
+   "topic": "us",
+   "kind": "original_reporting",
+   "score": 16.03,
+   "newsworthiness": 4,
+   "relevance": 5,
+   "outlet_count": 3,
+   "also_reported_by": [
+    {
+     "outlet": "cbsnews.com",
+     "url": "https://www.cbsnews.com/video/judge-says-trump-effort-to-hold-ice-detainees-at-guantanamo-bay-is-illegal/"
+    },
+    {
+     "outlet": "nytimes.com",
+     "url": "https://www.nytimes.com/2026/12/18/us/guantanamo-immigration-jail.html"
+    }
+   ]
+  },
+  {
+   "id": "faf1490a2e2adf695f28b579a330852230533bf1",
+   "title": "Israeli strike kills 2 in Gaza as army ramps up forces in West Bank, and other Mideast news",
+   "url": "https://www.news4jax.com/news/world/2026/12/19/israeli-strike-kills-2-in-gaza-as-army-ramps-up-forces-in-west-bank-and-other-mideast-news/",
+   "outlet": "news4jax.com",
+   "published_at": "2026-12-19T11:00:00Z",
+   "image": "https://bc.gmg.io/image/upload/c_thumb,q_auto,w_700,f_jpg/media/gmg/35EYDKKA65CLPDTK6SOQ7M3UNY.jpg?api_key=news4jax_3f10b25586458189",
+   "description": "An Israeli strike in Gaza has killed a woman and a teenager, and Israel’s army has ramped up forces in the occupied West Bank to thwart attacks.",
+   "topic": "world",
+   "kind": "original_reporting",
+   "score": 15.95,
+   "newsworthiness": 4,
+   "relevance": 5,
+   "outlet_count": 15,
+   "also_reported_by": [
+    {
+     "outlet": "aljazeera.com",
+     "url": "https://www.aljazeera.com/news/2026/12/19/israeli-air-attack-on-central-gaza-kills-mother-and-her-teenage-daughter"
+    },
+    {
+     "outlet": "aa.com.tr",
+     "url": "https://aa.com.tr/en/middle-east/israeli-attacks-kill-palestinian-mother-daughter-injure-4-others-in-gaza/4164386"
+    },
+    {
+     "outlet": "wn.com",
+     "url": "https://article.wn.com/view/2026/12/19/Israeli_airstrike_kills_Palestinian_couple_daughter_in_centr/"
+    },
+    {
+     "outlet": "weny.com",
+     "url": "https://www.weny.com/wires/israeli-strike-kills-2-in-gaza-as-army-ramps-up-forces-in-west-bank-and/article_7781049e-c30c-5bff-b2dc-28b13142b68f.html"
+    },
+    {
+     "outlet": "idahopress.com",
+     "url": "http://www.idahopress.com/ap_news/us/israeli-strike-kills-2-in-gaza-as-army-ramps-up-forces-in-west-bank-and/article_47357bfd-9662-5752-ba1e-24cf2507e442.html"
+    },
+    {
+     "outlet": "khqa.com",
+     "url": "https://www.khqa.com/news/nation-world/israeli-strike-kills-2-in-gaza-as-army-ramps-up-forces-in-west-bank-and/article_946a51d3-c08c-55d1-9e87-5c6f4b90c786.html"
+    },
+    {
+     "outlet": "ksat.com",
+     "url": "https://www.ksat.com/news/world/2026/12/19/israeli-strike-kills-2-in-gaza-as-army-ramps-up-forces-in-west-bank-and-other-mideast-news/"
+    },
+    {
+     "outlet": "dailygazette.com",
+     "url": "https://www.dailygazette.com/ap/business/israeli-strike-kills-2-in-gaza-as-army-ramps-up-forces-in-west-bank-and/article_2d9d6ca3-8554-516f-be7c-1af1e5d8a71d.html"
+    },
+    {
+     "outlet": "winnipegfreepress.com",
+     "url": "https://www.winnipegfreepress.com/arts-and-life/life/faith/2026/12/19/israeli-strike-kills-2-in-gaza-as-army-ramps-up-forces-in-west-bank-and-other-mideast-news"
+    },
+    {
+     "outlet": "clickorlando.com",
+     "url": "https://www.clickorlando.com/news/world/2026/12/19/israeli-strike-kills-2-in-gaza-as-army-ramps-up-forces-in-west-bank-and-other-mideast-news/"
+    }
+   ]
+  },
+  {
+   "id": "bac6206da0e4ea2b1e9c0a98401fc2356a84fc04",
+   "title": "Pennsylvania measles cases rise to 1,978 as outbreak surges",
+   "url": "https://www.timeslive.co.za/news/world/2026-12-19-pennsylvania-measles-cases-rise-to-1978-as-outbreak-surges/",
+   "outlet": "timeslive.co.za",
+   "published_at": "2026-12-19T09:45:00Z",
+   "image": "https://www.timeslive.co.za/resizer/v2/FSL33D3WGVCXRJV44D45SXCLKY.JPG?smart=true&auth=de00e3418136fe3a329a75efab93ff12428c8bf8fc2db9cfe5dee14aac5e6ad4",
+   "description": "US lost its measles elimination status in November as cases surged to a 35-year high, driven by declining vaccinations",
+   "topic": "health",
+   "kind": "original_reporting",
+   "score": 15.94,
+   "newsworthiness": 5,
+   "relevance": 5,
+   "outlet_count": 1,
+   "also_reported_by": []
+  },
+  {
+   "id": "378c5fc4fee3707b602ac1bcfc9bc5ce41073592",
+   "title": "NYC passes Delivery Protection Act that would limit Amazon’s third-party deliveries",
+   "url": "https://www.theverge.com/policy/1058863/new-york-city-delivery-protection-act-passed-amazon",
+   "outlet": "theverge.com",
+   "published_at": "2026-12-18T11:15:00Z",
+   "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/gettyimages-1726228474.jpg?quality=90&strip=all&crop=0%2C15.095986038394%2C100%2C69.808027923211&w=1200",
+   "description": "Amazon claims the bill will force it to add up to $5 per order for customers in New York City.﻿",
+   "topic": "business",
+   "kind": "original_reporting",
+   "score": 15.91,
+   "newsworthiness": 4,
+   "relevance": 5,
+   "outlet_count": 7,
+   "also_reported_by": [
+    {
+     "outlet": "wktv.com",
+     "url": "https://www.wktv.com/news/state/new-york-city-moves-to-regulate-amazon-deliveries-as-company-threatens-new-fees/article_3f32b71d-0cfc-51f9-a52a-423d9e72193e.html"
+    },
+    {
+     "outlet": "4029tv.com",
+     "url": "https://www.4029tv.com/article/nyc-amazon-delivery-rules-bill/74740809"
+    },
+    {
+     "outlet": "abcnews.com",
+     "url": "https://abcnews.com/Business/wireStory/new-york-city-moves-regulate-amazon-deliveries-company-139017852"
+    },
+    {
+     "outlet": "santafenewmexican.com",
+     "url": "https://www.santafenewmexican.com/news/national_and_world_news/new-york-city-moves-to-regulate-amazon-deliveries-as-company-threatens-new-fees/article_5ba46a4c-c15d-5cbc-a2c0-2aa0072f56ae.html"
+    },
+    {
+     "outlet": "thenextweb.com",
+     "url": "https://thenextweb.com/news/nyc-delivery-protection-act-amazon"
+    },
+    {
+     "outlet": "arkansasonline.com",
+     "url": "https://www.arkansasonline.com/news/2026/dec/18/nyc-rules-will-cost-clients-amazon-says/"
+    }
+   ]
+  },
+  {
+   "id": "300d334a44e5b697e865d1171ee61c923fc0af56",
+   "title": "State Department takes systems offline over potential data breach: Report",
+   "url": "https://thehill.com/policy/technology/6289554-state-department-systems-offline-potential-breach/",
+   "outlet": "thehill.com",
+   "published_at": "2026-12-18T20:48:59Z",
+   "image": "https://thehill.com/wp-content/uploads/sites/2/2026/10/AP26258417507065-e1797551962926.jpg?w=900",
+   "description": "The State Department took some of its systems offline to investigate a potential security breach — the latest in a wave of cyberattacks targeting federal agencies. An internal memo reviewed by Reut…",
+   "topic": "tech",
+   "kind": "original_reporting",
+   "score": 15.9,
+   "newsworthiness": 4,
+   "relevance": 5,
+   "outlet_count": 4,
+   "also_reported_by": [
+    {
+     "outlet": "arstechnica.com",
+     "url": "https://arstechnica.com/gadgets/2026/12/state-department-takes-systems-offline-amid-cybersecurity-investigation/"
+    },
+    {
+     "outlet": "abcnews.com",
+     "url": "https://abcnews.com/Politics/multiple-systems-offline-state-department-amid-cybersecurity-concerns/story?id=139020113"
+    },
+    {
+     "outlet": "koreatimes.co.kr",
+     "url": "https://www.koreatimes.co.kr/world/20261218/us-state-department-takes-some-systems-offline-following-potential-security-incident-internal-memo-shows"
+    }
+   ]
+  },
+  {
+   "id": "450e880c3d27f411a09544c6acc512a7c3acd92f",
+   "title": "More people leave US than arrive for first time in 72 years amid immigration crackdown",
+   "url": "https://www.scmp.com/news/world/united-states-canada/article/3378555/more-people-leave-us-arrive-first-time-72-years-amid-immigration-crackdown",
+   "outlet": "scmp.com",
+   "published_at": "2026-12-18T10:30:00Z",
+   "image": "https://cdn.i-scmp.com/sites/default/files/styles/1280x720/public/d8/images/canvas/2026/12/18/a11b9c0b-6a89-4ae5-882a-f005ee57514f_e4d97d98.jpg?itok=7vK656GY&v=1797563313",
+   "description": "If growth in the labour force slows, it could be hard for the US to maintain its economic growth levels, analysts say.",
+   "topic": "us",
+   "kind": "original_reporting",
+   "score": 15.79,
+   "newsworthiness": 4,
+   "relevance": 5,
+   "outlet_count": 6,
+   "also_reported_by": [
+    {
+     "outlet": "irishcentral.com",
+     "url": "https://www.irishcentral.com/news/us-population-trump"
+    },
+    {
+     "outlet": "nytimes.com",
+     "url": "https://www.nytimes.com/2026/12/17/us/politics/immigration-decline-united-states.html"
+    },
+    {
+     "outlet": "coast1009.com",
+     "url": "https://coast1009.com/uncategorized/the-us-population-grew-at-the-slowest-rate-ever-recorded-amid-trumps-immigration-crackdown/"
+    },
+    {
+     "outlet": "econotimes.com",
+     "url": "https://econotimes.com/U-S-Population-Growth-Slows-as-Net-Migration-Turns-Negative-1787863"
+    },
+    {
+     "outlet": "dw.com",
+     "url": "https://www.dw.com/en/us-sees-more-departures-than-arrivals-amid-immigration-crackdown/a-80260027?maca=en-rss-en-all-1573-rdf"
+    }
+   ]
+  },
+  {
+   "id": "6d6b2ea70822fac46dd8fc8103437766fe5bdb4f",
+   "title": "Former employees say OpenAI and Anthropic prioritized winning over safety",
+   "url": "https://www.tspr.org/npr-news/2026-12-19/former-employees-say-openai-and-anthropic-prioritized-winning-over-safety",
+   "outlet": "tspr.org",
+   "published_at": "2026-12-19T11:15:00Z",
+   "image": "https://npr-production-npr.s3.us-east-1.amazonaws.com/brightspot/b9/b5/168df2524b74a57b8193e84a8b3c/3-images-2.png",
+   "description": "In lawsuit filings, former employees detailed how company leadership relaxed their safety commitments and revealed new information about OpenAI's hack on Hugging Face.",
+   "topic": "tech",
+   "kind": "original_reporting",
+   "score": 15.74,
+   "newsworthiness": 4,
+   "relevance": 5,
+   "outlet_count": 11,
+   "also_reported_by": [
+    {
+     "outlet": "npr.org",
+     "url": "https://www.npr.org/2026/12/19/nx-s1-6081685/openai-anthropic-prioritized-winning-over-safety"
+    },
+    {
+     "outlet": "aspenpublicradio.org",
+     "url": "https://www.aspenpublicradio.org/2026-12-19/former-employees-say-openai-and-anthropic-prioritized-winning-over-safety"
+    },
+    {
+     "outlet": "wmra.org",
+     "url": "https://www.wmra.org/2026-12-19/former-employees-say-openai-and-anthropic-prioritized-winning-over-safety"
+    },
+    {
+     "outlet": "wfae.org",
+     "url": "https://www.wfae.org/united-states-world/2026-12-19/former-employees-say-openai-and-anthropic-prioritized-winning-over-safety"
+    },
+    {
+     "outlet": "wfsu.org",
+     "url": "https://news.wfsu.org/npr-news/2026-12-19/former-employees-say-openai-and-anthropic-prioritized-winning-over-safety"
+    },
+    {
+     "outlet": "wkyufm.org",
+     "url": "https://www.wkyufm.org/news/2026-12-19/former-employees-say-openai-and-anthropic-prioritized-winning-over-safety"
+    },
+    {
+     "outlet": "wsiu.org",
+     "url": "https://www.wsiu.org/science-technology/2026-12-19/former-employees-say-openai-and-anthropic-prioritized-winning-over-safety"
+    },
+    {
+     "outlet": "knau.org",
+     "url": "https://www.knau.org/npr-news/2026-12-19/former-employees-say-openai-and-anthropic-prioritized-winning-over-safety"
+    },
+    {
+     "outlet": "kunm.org",
+     "url": "https://www.kunm.org/npr-news/2026-12-19/former-employees-say-openai-and-anthropic-prioritized-winning-over-safety"
+    },
+    {
+     "outlet": "ktep.org",
+     "url": "https://www.ktep.org/2026-12-19/former-employees-say-openai-and-anthropic-prioritized-winning-over-safety"
+    }
+   ]
+  },
+  {
+   "id": "e5d41b35f9f73faf29af9eb8a29091c1619bd560",
+   "title": "India news: Watchdog proposes social media curbs for children",
+   "url": "https://www.dw.com/en/india-news-watchdog-proposes-social-media-curbs-for-children/live-80265506?maca=en-rss-en-all-1573-rdf",
+   "outlet": "dw.com",
+   "published_at": "2026-12-19T11:00:00Z",
+   "image": "https://static.dw.com/image/79301168_6.jpg",
+   "description": "The proposed guidelines could force social media platforms to redesign how children access their products in India. DW has more.",
+   "topic": "tech",
+   "kind": "wire_copy",
+   "score": 15.66,
+   "newsworthiness": 4,
+   "relevance": 4,
+   "outlet_count": 5,
+   "also_reported_by": [
+    {
+     "outlet": "thehindubusinessline.com",
+     "url": "https://www.thehindubusinessline.com/info-tech/india-watchdog-proposes-social-media-curbs-not-ban-for-children/article71834381.ece"
+    },
+    {
+     "outlet": "freemalaysiatoday.com",
+     "url": "https://www.freemalaysiatoday.com/category/business/2026/12/19/india-s-watchdog-proposes-social-media-curbs-not-ban-for-children"
+    },
+    {
+     "outlet": "news.az",
+     "url": "https://news.az/news/india-s-new-proposal-could-reshape-how-children-use-social-media"
+    },
+    {
+     "outlet": "ksevradio.com",
+     "url": "https://ksevradio.com/india-watchdog-proposes-social-media-curbs-not-ban-for-children/"
+    }
+   ]
+  },
+  {
+   "id": "c36a0bb26b7a84324398cecba53b918f8348e242",
+   "title": "Trump labels Taiwan-made chips as ‘made in China’",
+   "url": "https://www.japantimes.co.jp/business/2026/12/19/tech/trump-labels-taiwan-chips-china/",
+   "outlet": "japantimes.co.jp",
+   "published_at": "2026-12-19T02:37:00Z",
+   "image": "https://www.japantimes.co.jp/japantimes/uploads/images/2026/12/19/580045.jpg",
+   "description": "While U.S. policy acknowledges Beijing’s position that Taiwan is a part of China, it does not endorse this stance.",
+   "topic": "business",
+   "kind": "original_reporting",
+   "score": 15.65,
+   "newsworthiness": 4,
+   "relevance": 5,
+   "outlet_count": 2,
+   "also_reported_by": [
+    {
+     "outlet": "dw.com",
+     "url": "https://www.dw.com/en/trump-calls-taiwan-made-chips-made-in-china/a-80265398?maca=en-rss-en-all-1573-rdf"
+    }
+   ]
+  },
+  {
+   "id": "baa663bd8884b16839f8e3b49d6c74c53de028b2",
+   "title": "UN to appoint caretaker leader after failing to pick new secretary-general",
+   "url": "https://www.aljazeera.com/news/2026/12/19/un-to-appoint-caretaker-leader-after-failing-to-pick-new-secretary-general?traffic_source=rss",
+   "outlet": "aljazeera.com",
+   "published_at": "2026-12-19T11:15:00Z",
+   "image": "https://www.aljazeera.com/wp-content/uploads/2026/12/afp_6b25e70cb082-1797646092.jpg?resize=1920%2C1440",
+   "description": "Diplomats say Catherine Pollard has been put forward as interim UN chief as Antonio Guterres's term ends on December 31.",
+   "topic": "world",
+   "kind": "original_reporting",
+   "score": 15.51,
+   "newsworthiness": 4,
+   "relevance": 4,
+   "outlet_count": 4,
+   "also_reported_by": [
+    {
+     "outlet": "iheart.com",
+     "url": "https://wtkg.iheart.com/content/2026-12-19-un-security-council-deadlocked-on-new-secretary-general/"
+    },
+    {
+     "outlet": "kathmandupost.com",
+     "url": "https://kathmandupost.com/world/2026/12/19/un-to-pick-caretaker-chief-after-no-deal-on-secretary-general-diplomat-says"
+    },
+    {
+     "outlet": "udaipurkiran.com",
+     "url": "https://udaipurkiran.com/un-security-council-to-appoint-caretaker-leader-amid-deadlock-over-secretary-general/"
+    }
+   ]
+  },
+  {
+   "id": "30acaaf7b4d7f8c6143ece76428af33aa7b0dc52",
+   "title": "Board of Peace and Cairo sign deal to train new Gaza police force in Egypt",
+   "url": "https://www.bbc.co.uk/news/articles/ckg5rrpvl33go?at_medium=RSS&at_campaign=rss",
+   "outlet": "bbc.co.uk",
+   "published_at": "2026-12-18T09:30:00Z",
+   "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/7fb7/live/38baabd0-b7fe-11f1-bc1f-3f186ca4140c.jpg",
+   "description": "The new civilian force would help govern Gaza under a plan for the transfer of rule from Hamas.",
+   "topic": "world",
+   "kind": "original_reporting",
+   "score": 15.5,
+   "newsworthiness": 4,
+   "relevance": 5,
+   "outlet_count": 4,
+   "also_reported_by": [
+    {
+     "outlet": "nytimes.com",
+     "url": "https://www.nytimes.com/2026/12/17/world/middleeast/gaza-police-board-of-peace-israel.html"
+    },
+    {
+     "outlet": "aawsat.com",
+     "url": "https://english.aawsat.com/arab-world/5354055-trump-led-board-peace-says-egypt-help-train-gaza-police"
+    },
+    {
+     "outlet": "pajhwok.com",
+     "url": "https://pajhwok.com/2026/12/18/egypt-trumps-board-of-peace-agree-to-train-new-gaza-police-force/"
+    }
+   ]
+  },
+  {
+   "id": "5548f1f84c8d1fd894ad99bff2cfe9ab5df463f9",
+   "title": "House Ethics panel refers Ogles to DOJ for 'misreporting' campaign finances",
+   "url": "https://thehill.com/homenews/house/6289877-ogles-ethics-doj-referral/",
+   "outlet": "thehill.com",
+   "published_at": "2026-12-18T04:27:32Z",
+   "image": "https://thehill.com/wp-content/uploads/sites/2/2024/12/oglesandy_121924gn01_w.jpg?w=900",
+   "description": "The House Ethics Committee on Thursday said it has evidence of alleged campaign finance violations in connection with Rep. Andy Ogles (R-Tenn.) and will refer this evidence to the Department of Jus…",
+   "topic": "politics",
+   "kind": "original_reporting",
+   "score": 15.5,
+   "newsworthiness": 4,
+   "relevance": 5,
+   "outlet_count": 4,
+   "also_reported_by": [
+    {
+     "outlet": "abcnews.com",
+     "url": "https://abcnews.com/Politics/house-ethics-committee-sends-criminal-referral-substantial-evidence/story?id=139022221"
+    },
+    {
+     "outlet": "nytimes.com",
+     "url": "https://www.nytimes.com/2026/12/17/us/politics/andy-ogles-house-ethics-committee.html"
+    },
+    {
+     "outlet": "pbs.org",
+     "url": "https://www.pbs.org/newshour/politics/rep-andy-ogles-referred-for-possible-prosecution-by-house-ethics-panel"
+    }
+   ]
+  },
+  {
+   "id": "055b7bf3dca6eae65ee3258cdc28c517632b2c21",
+   "title": "Extra counter-terror resources could not have prevented Bondi attack, antisemitism inquiry says",
+   "url": "https://www.bbc.co.uk/news/articles/cqdj11emnmpno?at_medium=RSS&at_campaign=rss",
+   "outlet": "bbc.co.uk",
+   "published_at": "2026-12-18T11:00:00Z",
+   "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/10a2/live/6a98efa0-fa88-11f1-8d8a-73ac6882da44.jpg",
+   "description": "The royal commission was set up after two gunmen killed 15 people at a Jewish festival last December.",
+   "topic": "world",
+   "kind": "original_reporting",
+   "score": 15.4,
+   "newsworthiness": 4,
+   "relevance": 4,
+   "outlet_count": 14,
+   "also_reported_by": [
+    {
+     "outlet": "nytimes.com",
+     "url": "https://www.nytimes.com/2026/12/18/world/australia/bondi-beach-shooting-public-inquiry.html"
+    },
+    {
+     "outlet": "japantimes.co.jp",
+     "url": "https://www.japantimes.co.jp/news/2026/12/18/world/crime-legal/bondi-attacks-inquiry/"
+    },
+    {
+     "outlet": "pbs.org",
+     "url": "https://www.pbs.org/newshour/world/australian-antisemitism-inquiry-finds-no-intelligence-failures-before-bondi-beach-shooting"
+    },
+    {
+     "outlet": "euronews.com",
+     "url": "https://www.euronews.com/2026/12/18/australian-inquiry-on-antisemitism-finds-no-intelligence-failures-before-bondi-hanukkah-sh"
+    },
+    {
+     "outlet": "dailyexcelsior.com",
+     "url": "https://www.dailyexcelsior.com/australian-inquiry-on-antisemitism-finds-no-intelligence-failures-before-bondi-hanukkah-shooting/"
+    },
+    {
+     "outlet": "i24news.tv",
+     "url": "https://www.i24news.tv/en/news/international/asia-pacific/artc-bondi-hanukkah-massacre-inquiry-finds-no-intelligence-failure-faults-gun-licensing-process-live-blog"
+    },
+    {
+     "outlet": "france24.com",
+     "url": "https://www.france24.com/en/australia/20261218-australia-inquiry-finds-no-intelligence-failure-before-bondi-attack"
+    },
+    {
+     "outlet": "dw.com",
+     "url": "https://www.dw.com/en/bondi-attack-may-not-have-been-preventable-australia-inquiry-says/a-80260413?maca=en-rss-en-all-1573-rdf"
+    },
+    {
+     "outlet": "odt.co.nz",
+     "url": "https://www.odt.co.nz/news/world/bondi-inquiry-says-attack-may-not-have-been-preventable-hhvczycl"
+    },
+    {
+     "outlet": "breakingnews.ie",
+     "url": "https://www.breakingnews.ie/world/australias-bondi-inquiry-says-attack-may-not-have-been-preventable-1097268315.html"
+    }
+   ]
+  },
+  {
+   "id": "75eef53bd9edfaf6614c3121598018ffac3c3e71",
+   "title": "Members of Cuba’s government seek US help to leave country, official says",
+   "url": "https://www.france24.com/en/americas/20261217-members-of-cuba-government-seek-us-help-to-leave-country-official-says",
+   "outlet": "france24.com",
+   "published_at": "2026-12-18T09:45:00Z",
+   "image": "https://s.france24.com/media/display/6188b3e6-22f7-11f1-97bb-005056a90284/w:1024/p:16x9/AP26016841269623.jpg",
+   "description": "Members of Cuba's government have approached Washington for help securing safe passage out of the country, a US official said Thursday, as US President Donald Trump's administration reportedly weighs…",
+   "topic": "world",
+   "kind": "original_reporting",
+   "score": 15.29,
+   "newsworthiness": 4,
+   "relevance": 5,
+   "outlet_count": 3,
+   "also_reported_by": [
+    {
+     "outlet": "wn.com",
+     "url": "https://article.wn.com/view/2026/12/18/US_official_Some_Cuba_leaders_have_asked_US_for_help_to_leav/"
+    },
+    {
+     "outlet": "cinaradio.com",
+     "url": "https://www.cinaradio.com/2026/12/18/cuba-government-members-seek-americas-help-to-leave-country-us-official/"
+    }
+   ]
+  },
+  {
+   "id": "672d49f3f3fd6d8731be2964f0e2fe46b8948044",
+   "title": "Chinese scientists create edible noodle-like battery to power implants",
+   "url": "https://www.scmp.com/news/china/science/article/3378582/chinese-scientists-create-edible-noodle-battery-power-implants",
+   "outlet": "scmp.com",
+   "published_at": "2026-12-18T17:00:17Z",
+   "image": "https://cdn.i-scmp.com/sites/default/files/styles/1280x720/public/d8/images/canvas/2026/12/18/810b4fdd-5500-4723-8bfb-fe54d397e617_74a66d45.jpg?itok=dS5nYCVC&v=1797574014",
+   "description": "Innovation could offer safe repeatable power supply inside the body and enable digestive-tract electronics to work without requiring surgery.",
+   "topic": "science",
+   "kind": "original_reporting",
+   "score": 15.25,
+   "newsworthiness": 4,
+   "relevance": 5,
+   "outlet_count": 2,
+   "also_reported_by": [
+    {
+     "outlet": "arstechnica.com",
+     "url": "https://arstechnica.com/science/2026/12/edible-battery-noodles-used-to-power-implants/"
+    }
+   ]
+  },
+  {
+   "id": "3f89244cae1c570b88f9a015f15c90b481a9b3a8",
+   "title": "Two killed as PM vows no quick end to Gaza operation",
+   "url": "https://www.examiner.com.au/story/9412164/two-killed-as-pm-vows-no-quick-end-to-gaza-operation/",
+   "outlet": "examiner.com.au",
+   "published_at": "2026-12-19T11:15:00Z",
+   "image": "https://www.examiner.com.au/images/transform/v1/crop/frm/silverstone-feed-data/4c0c2a5e-b43f-44e8-8e8c-c54b45b4cfce.jpg/r0_90_800_510_w1200_h630_fmax.jpg",
+   "description": "Prime Minister Gadi Eisenkot says he expects the Israeli military operation in the Gaza Strip to continue for...",
+   "topic": "world",
+   "kind": "original_reporting",
+   "score": 15.17,
+   "newsworthiness": 4,
+   "relevance": 5,
+   "outlet_count": 5,
+   "also_reported_by": [
+    {
+     "outlet": "siasat.com",
+     "url": "https://www.siasat.com/israeli-troops-to-remain-in-gaza-for-very-long-time-eisenkot-3604233/"
+    },
+    {
+     "outlet": "illawarramercury.com.au",
+     "url": "https://www.illawarramercury.com.au/story/9412164/two-killed-as-pm-vows-no-quick-end-to-gaza-operation/"
+    },
+    {
+     "outlet": "newcastleherald.com.au",
+     "url": "https://www.newcastleherald.com.au/story/9412164/two-killed-as-pm-vows-no-quick-end-to-gaza-operation/"
+    },
+    {
+     "outlet": "singletonargus.com.au",
+     "url": "https://www.singletonargus.com.au/story/9412164/two-killed-as-pm-vows-no-quick-end-to-gaza-operation/"
+    }
+   ]
+  },
+  {
+   "id": "98a835cccc2fa784cf7e6c354533f826cdbfd87e",
+   "title": "Chinese researcher uses OpenAI to crack encryption maths before being banned",
+   "url": "https://www.scmp.com/tech/tech-trends/article/3378637/chinese-researcher-uses-openai-crack-encryption-maths-being-banned",
+   "outlet": "scmp.com",
+   "published_at": "2026-12-19T02:00:13Z",
+   "image": "https://cdn.i-scmp.com/sites/default/files/styles/1280x720/public/d8/images/canvas/2026/12/18/8b9afcff-04d4-4630-a8d8-bfda0e50d30a_91fcd721.jpg?itok=_ESDh__5&v=1797588479",
+   "description": "The finding fuels a global debate over whether curbs on AI-assisted cryptography research in US hinder cyber defence.",
+   "topic": "tech",
+   "kind": "original_reporting",
+   "score": 15.12,
+   "newsworthiness": 4,
+   "relevance": 5,
+   "outlet_count": 1,
+   "also_reported_by": []
+  },
+  {
+   "id": "a3c43aadd220728c88982d4a0745deee2a003037",
+   "title": "Indonesia’s new vice-president chases trust in Papua after deadly riots",
+   "url": "https://www.scmp.com/week-asia/politics/article/3378631/indonesias-new-vice-president-chases-trust-papua-after-deadly-riots",
+   "outlet": "scmp.com",
+   "published_at": "2026-12-19T02:00:09Z",
+   "image": "https://cdn.i-scmp.com/sites/default/files/styles/1280x720/public/d8/images/canvas/2026/12/18/9c79fed7-108f-44a0-b352-d7d180f9365e_7e36350c.jpg?itok=mUcKvSVE&v=1797586813",
+   "description": "Unrest killed 62 and drove 11,000 from their homes. Can pledges of cash and coffee dispel decades of deep distrust?",
+   "topic": "world",
+   "kind": "original_reporting",
+   "score": 15.12,
+   "newsworthiness": 4,
+   "relevance": 5,
+   "outlet_count": 1,
+   "also_reported_by": []
+  },
+  {
+   "id": "7369f27db0de7543b391510e4f85afd80a70a5c4",
+   "title": "The super El Niño is spurring an ‘unprecedented’ surge of CO 2 in Earth’s atmosphere",
+   "url": "https://www.nature.com/articles/d41586-026-04094-9",
+   "outlet": "nature.com",
+   "published_at": "2026-12-18T23:59:59Z",
+   "image": null,
+   "description": "Nature, Published online: 18 December 2026; doi:10.1038/d41586-026-04094-9 Hot and dry conditions are weakening ecosystems’ ability to take up the greenhouse gas — a pattern that could worsen as temperatures rise.",
+   "topic": "climate",
+   "kind": "original_reporting",
+   "score": 15.04,
+   "newsworthiness": 4,
+   "relevance": 5,
+   "outlet_count": 1,
+   "also_reported_by": []
+  },
+  {
+   "id": "2478fbb85ddbaef31d2e62d2ff413c99e0b8ec80",
+   "title": "DEA judge rejects recommendation to reclassify marijuana to Schedule 3",
+   "url": "https://thehill.com/policy/healthcare/6292150-dea-judge-rejects-marijuana-rescheduling/",
+   "outlet": "thehill.com",
+   "published_at": "2026-12-18T23:42:51Z",
+   "image": "https://thehill.com/wp-content/uploads/sites/2/2026/10/6ae50fc08e71a9.79205391.jpeg?w=900",
+   "description": "A judge for the Drug Enforcement Administration (DEA) issued an opinion Friday rejecting a 2023 recommendation that marijuana should be reclassified from Schedule 1 to Schedule 3, finding that mari…",
+   "topic": "health",
+   "kind": "original_reporting",
+   "score": 15.02,
+   "newsworthiness": 4,
+   "relevance": 5,
+   "outlet_count": 1,
+   "also_reported_by": []
+  },
+  {
+   "id": "57b3dc6b925655ee008c214783b4423770cb37ae",
+   "title": "Science ’s 2026 Breakthrough of the Year: AI transforms math",
+   "url": "https://www.science.org/content/article/breakthrough-2026",
+   "outlet": "science.org",
+   "published_at": "2026-12-18T09:45:00Z",
+   "image": null,
+   "description": "Large language models dispatched some of the field’s grandest problems, leaving mathematicians amazed—and concerned",
+   "topic": "science",
+   "kind": "original_reporting",
+   "score": 15.0,
+   "newsworthiness": 4,
+   "relevance": 5,
+   "outlet_count": 2,
+   "also_reported_by": [
+    {
+     "outlet": "bignewsnetwork.com",
+     "url": "http://www.beijingbulletin.com/news/279510782/ai-math-revolution-named-science-2026-breakthrough-of-the-year-with-chinese-advances-among-runners-up"
+    }
+   ]
+  },
+  {
+   "id": "211c12f0782ff313ffa8419db755f385bc614b9c",
+   "title": "A mystery people lived in Arabia 100,000 years ago — new clues hint at an African origin",
+   "url": "https://www.nature.com/articles/d41586-026-04162-0",
+   "outlet": "nature.com",
+   "published_at": "2026-12-18T23:59:59Z",
+   "image": null,
+   "description": "Nature, Published online: 18 December 2026; doi:10.1038/d41586-026-04162-0 Stone tools indicate that a population lived in Arabia for a time — researchers are debating if they migrated from Africa.",
+   "topic": "science",
+   "kind": "original_reporting",
+   "score": 14.04,
+   "newsworthiness": 4,
+   "relevance": 4,
+   "outlet_count": 1,
+   "also_reported_by": []
+  },
+  {
+   "id": "c652595bd32b78050cc5bb13299656c33ce1410f",
+   "title": "Scientists discover entire family of weird particles called tetraquarks",
+   "url": "https://www.science.org/content/article/scientists-discover-entire-family-weird-particles-called-tetraquarks",
+   "outlet": "science.org",
+   "published_at": "2026-12-18T03:40:00Z",
+   "image": null,
+   "description": "Yet exact nature of odd particles remains murky, some theorists say",
+   "topic": "science",
+   "kind": "original_reporting",
+   "score": 13.5,
+   "newsworthiness": 4,
+   "relevance": 4,
+   "outlet_count": 1,
+   "also_reported_by": []
+  },
+  {
+   "id": "9b9d694500fc474b096c2875db338fde5e701c95",
+   "title": "New York’s Guggenheim Museum lays off 36 employees",
+   "url": "https://www.theartnewspaper.com/2026/12/18/guggenheim-museum-layoffs-new-york-city-36-employees",
+   "outlet": "theartnewspaper.com",
+   "published_at": "2026-12-18T21:41:43Z",
+   "image": "https://cdn.sanity.io/images/cxgd3urn/production/cf644930a74a76dbfc7c2ddf9b561f2e5c919398-2000x1500.jpg?w=140",
+   "description": "The cuts, affecting 14% of the museum’s staff in New York, come one week after the opening of the $1bn Guggenheim Abu Dhabi",
+   "topic": "arts",
+   "kind": "original_reporting",
+   "score": 13.44,
+   "newsworthiness": 3,
+   "relevance": 5,
+   "outlet_count": 2,
+   "also_reported_by": [
+    {
+     "outlet": "artnews.com",
+     "url": "https://www.artnews.com/art-news/news/guggenheim-museum-layoffs-abu-dhabi-opening-1234811211/"
+    }
+   ]
+  },
+  {
+   "id": "9786892165facc221d4594eb450f37a0d16c59e3",
+   "title": "Belgian Authorities Seize Thousands of Artworks in Suspected International Forgery Ring",
+   "url": "https://www.artnews.com/art-news/news/picasso-fake-artworks-belgium-forgery-investigation-1234811273/",
+   "outlet": "artnews.com",
+   "published_at": "2026-12-18T21:36:29Z",
+   "image": "https://www.artnews.com/wp-content/uploads/2026/08/GettyImages-163768774.jpg?w=1013",
+   "description": "Belgian authorities seized up to 6,500 artworks in a suspected international forgery ring that may have targeted Picasso, Dalí, and Monet exhibitions.",
+   "topic": "arts",
+   "kind": "original_reporting",
+   "score": 12.94,
+   "newsworthiness": 3,
+   "relevance": 5,
+   "outlet_count": 1,
+   "also_reported_by": []
+  },
+  {
+   "id": "bf0e1150a05c0081581881be22e9962d251a7961",
+   "title": "German association recalls works from museums as it sells collection",
+   "url": "https://www.theartnewspaper.com/2026/12/18/german-association-recalls-works-from-museums-as-it-sells-collection",
+   "outlet": "theartnewspaper.com",
+   "published_at": "2026-12-18T14:02:20Z",
+   "image": "https://cdn.sanity.io/images/cxgd3urn/production/368b333115234770b6ea9085a596cd0cda858185-3543x3012.jpg?w=140",
+   "description": "Association of Arts and Culture of the German Economy sold hundreds of works—some of which were on public display—to support the next generation of artists",
+   "topic": "arts",
+   "kind": "original_reporting",
+   "score": 12.62,
+   "newsworthiness": 3,
+   "relevance": 5,
+   "outlet_count": 1,
+   "also_reported_by": []
+  }
+ ]
+}
