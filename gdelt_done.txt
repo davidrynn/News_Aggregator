@@ -1,0 +1,4 @@
+https://data.gdeltproject.org/gdeltv2/20261226093000.gkg.csv.zip
+https://data.gdeltproject.org/gdeltv2/20261226094500.gkg.csv.zip
+https://data.gdeltproject.org/gdeltv2/20261226100000.gkg.csv.zip
+https://data.gdeltproject.org/gdeltv2/20261226101500.gkg.csv.zip
