@@ -1,0 +1,2721 @@
+{
+ "generated_at": "2027-01-02T11:07:02Z",
+ "version": 1,
+ "stories": [
+  {
+   "id": "4d061967677975353d86775d5d0ceb572ac5b8fd",
+   "title": "US launches 'precision strike against Cuba,' Trump says",
+   "url": "https://abcnews.com/International/us-launches-precision-strike-cuba-trump/story?id=139204908",
+   "outlet": "abcnews.com",
+   "published_at": "2027-01-02T11:15:00Z",
+   "image": "https://s.abcnews.com/images/International/GettyImages-2310971956_1798450231012_hpMain_4x3t_384.jpg",
+   "description": "President Donald Trump said in a post to social media early on Monday morning that the U.S. launched \"a precision strike against Cuba.\"",
+   "topic": "world",
+   "kind": "original_reporting",
+   "score": 21.89,
+   "newsworthiness": 5,
+   "relevance": 5,
+   "outlet_count": 435,
+   "also_reported_by": [
+    {
+     "outlet": "abc17news.com",
+     "url": "https://abc17news.com/news/national-world/cnn-world/2027/01/01/inside-the-cuban-military-drone-facility-hit-by-us-airstrikes/"
+    },
+    {
+     "outlet": "dw.com",
+     "url": "https://www.dw.com/en/cuba-marks-revolution-anniversary-amid-questions-over-us-strikes/a-80332345?maca=en-rss-en-all-1573-rdf"
+    },
+    {
+     "outlet": "nytimes.com",
+     "url": "https://www.nytimes.com/video/world/americas/100000011375389/what-i-saw-at-the-cuban-site-bombed-by-the-us.html"
+    },
+    {
+     "outlet": "bbc.co.uk",
+     "url": "https://www.bbc.co.uk/news/articles/c5y448l1mv9ko?at_medium=RSS&at_campaign=rss"
+    },
+    {
+     "outlet": "newindianexpress.com",
+     "url": "https://www.newindianexpress.com/world/2027/Jan/02/collapsed-roofs-and-crushed-appliances-dot-scene-at-cuban-shipyard-bombed-by-the-us"
+    },
+    {
+     "outlet": "scmp.com",
+     "url": "https://www.scmp.com/news/china/diplomacy/article/3380078/china-keep-energy-aid-cuba-aftermath-us-air-strikes"
+    },
+    {
+     "outlet": "independent.co.uk",
+     "url": "https://www.independent.co.uk/news/world/americas/us-politics/cuba-military-drones-china-congress-briefing-trump-b3111124.html"
+    },
+    {
+     "outlet": "euronews.com",
+     "url": "https://www.euronews.com/2027/01/02/cuba-calls-drones-targeted-in-us-strikes-purely-defensive"
+    },
+    {
+     "outlet": "nigerianeye.com",
+     "url": "https://www.nigerianeye.com/2027/01/us-intelligence-says-cuba-was.html"
+    },
+    {
+     "outlet": "aljazeera.com",
+     "url": "https://www.aljazeera.com/video/newsfeed/2027/1/1/01-01-reported-galiano-in-havana?traffic_source=rss"
+    }
+   ]
+  },
+  {
+   "id": "a91015bad0be62d2c1d3572a3f22afb8a4099f35",
+   "title": "U.S. and Israel reignite Iran conflict with wave of attacks",
+   "url": "https://www.japantimes.co.jp/news/2027/01/02/world/iran-us-israel-attacks/",
+   "outlet": "japantimes.co.jp",
+   "published_at": "2027-01-02T11:15:00Z",
+   "image": "https://www.japantimes.co.jp/japantimes/uploads/images/2027/01/02/582048.jpg",
+   "description": "Iran announced a “ban” on oil tankers docking at terminals in the Persian Gulf or Sea of Oman, effective from 5 p.m. Tehran time Saturday.",
+   "topic": "world",
+   "kind": "original_reporting",
+   "score": 20.31,
+   "newsworthiness": 5,
+   "relevance": 5,
+   "outlet_count": 49,
+   "also_reported_by": [
+    {
+     "outlet": "oneindia.com",
+     "url": "https://www.oneindia.com/international/iran-reports-13-killed-in-us-israeli-strikes-claims-drone-attack-on-uae-air-base-blocks-gulf-oil-t-8306417.html"
+    },
+    {
+     "outlet": "bgnes.com",
+     "url": "http://www.bgnes.com/conflicts/us-and-israel-reignite-war-with-iran-khamenei-s-fate-unknown"
+    },
+    {
+     "outlet": "batonrougepost.com",
+     "url": "http://www.batonrougepost.com/news/279538750/iran-armed-forces-blocks-tankers-from-docking-in-persian-gulf-and-gulf-of-oman-tehran-vows-father-of-missiles"
+    },
+    {
+     "outlet": "horseedmedia.net",
+     "url": "https://horseedmedia.net/en/iran-bars-tankers-gulf-terminals/430122/"
+    },
+    {
+     "outlet": "moneycontrol.com",
+     "url": "https://www.moneycontrol.com/news/business/us-suspends-security-support-for-strait-of-hormuz-shipping-after-iran-strikes-oil-flows-at-risk-14115335.html"
+    },
+    {
+     "outlet": "econotimes.com",
+     "url": "https://econotimes.com/Iranian-Attacks-Reach-Gulf-States-After-New-U-S-and-Israeli-Strikes-1791474"
+    },
+    {
+     "outlet": "sana.sy",
+     "url": "https://sana.sy/en/middle-east/2373187/"
+    },
+    {
+     "outlet": "pbs.org",
+     "url": "https://www.pbs.org/newshour/world/live-updates-u-s-israel-launch-new-strikes-against-iran"
+    },
+    {
+     "outlet": "nytimes.com",
+     "url": "https://www.nytimes.com/live/2027/01/02/world/iran-war-trump-strikes"
+    },
+    {
+     "outlet": "ecr.co.za",
+     "url": "https://www.ecr.co.za/news/news/us-israel-strikes-iran-as-tehran-launches-retaliatory-/"
+    }
+   ]
+  },
+  {
+   "id": "e1b37ccb4c891f2af8ad7c5083678c598012d31f",
+   "title": "US military drops 'Mother of All Bombs' for first time against Iran",
+   "url": "https://thehill.com/policy/defense/6312471-us-mother-all-bombs-iran-irgc/",
+   "outlet": "thehill.com",
+   "published_at": "2027-01-02T11:15:00Z",
+   "image": "https://thehill.com/wp-content/uploads/sites/2/2027/01/AP03031107424-e1798859100908.jpg?w=900",
+   "description": "The U.S. military dropped the so-called “Mother of All Bombs” — the U.S.’s largest non-nuclear bomb — on an Iranian island used by the Islamic Revolutionary Guard Corps (IRGC), the U.S. Centr…",
+   "topic": "world",
+   "kind": "original_reporting",
+   "score": 20.07,
+   "newsworthiness": 5,
+   "relevance": 5,
+   "outlet_count": 35,
+   "also_reported_by": [
+    {
+     "outlet": "cedarnews.net",
+     "url": "https://cedarnews.net/francais/1393660/frappes-iran-quest-ce-que-gbu-43-cette-mere/"
+    },
+    {
+     "outlet": "openthemagazine.com",
+     "url": "https://openthemagazine.com/world/israel-calls-security-cabinet-meeting-after-fresh-iran-strikes-us-confirms-mother-of-all-bombs-used"
+    },
+    {
+     "outlet": "ibtimes.co.in",
+     "url": "https://www.ibtimes.co.in/us-unleashes-massive-gbu-43-mother-all-bombs-iran-israel-strikes-supreme-leaders-bunker-top-909692"
+    },
+    {
+     "outlet": "middleeasteye.net",
+     "url": "https://www.middleeasteye.net/news/us-releases-footage-mother-all-bombs-dropped-irans-farsi-island"
+    },
+    {
+     "outlet": "dailypakistan.com.pk",
+     "url": "https://en.dailypakistan.com.pk/02-Jan-2027/what-is-americas-mother-of-all-bombs-9-8-tonne-gbu-43-b-that-jolted-irans-farsi-island"
+    },
+    {
+     "outlet": "aol.co.uk",
+     "url": "https://www.aol.co.uk/articles/us-drops-mother-bombs-iranian-030539000.html"
+    },
+    {
+     "outlet": "independent.co.uk",
+     "url": "https://www.independent.co.uk/news/world/middle-east/iran-us-war-live-trump-israel-strikes-dubai-qatar-news-b3111245.html"
+    },
+    {
+     "outlet": "sana.sy",
+     "url": "https://sana.sy/en/middle-east/2373153/"
+    },
+    {
+     "outlet": "khqa.com",
+     "url": "https://www.khqa.com/news/nation-world/the-latest-iran-war-reignited-with-new-strikes-from-us-and-israel/article_685dc4e0-47cf-5714-bb08-700a0fcecba1.html"
+    },
+    {
+     "outlet": "dailygazette.com",
+     "url": "https://www.dailygazette.com/hv360/ap/national/the-latest-iran-war-reignited-with-new-strikes-from-us-and-israel/article_f9095adb-0357-51f4-b4d9-62d9775ececc.html"
+    }
+   ]
+  },
+  {
+   "id": "618d4a8a524c2d53cb820765cae812bb10accd6f",
+   "title": "At least 60 people feared buried under avalanche in Indian Kashmir valley",
+   "url": "https://www.abc.net.au/news/2026-12-31/dozens-buried-in-indian-kashmir-avalanche/107548572",
+   "outlet": "abc.net.au",
+   "published_at": "2027-01-02T11:15:00Z",
+   "image": "https://live-production.wcms.abc-cdn.net.au/37f9270025881c00cd79118ef7e97d72?impolicy=wcms_crop_resize&cropH=2813&cropW=5000&xPos=0&yPos=260&width=862&height=485",
+   "description": "Officials say a rescue operation is underway and they there are coordinating with teams on the ground to facilitate relief operations.",
+   "topic": "world",
+   "kind": "wire_copy",
+   "score": 19.95,
+   "newsworthiness": 5,
+   "relevance": 4,
+   "outlet_count": 119,
+   "also_reported_by": [
+    {
+     "outlet": "bbc.co.uk",
+     "url": "https://www.bbc.co.uk/news/articles/cmx22q790zl6o?at_medium=RSS&at_campaign=rss"
+    },
+    {
+     "outlet": "nytimes.com",
+     "url": "https://www.nytimes.com/2027/01/01/world/asia/kashmir-avalanche-india-rescue.html"
+    },
+    {
+     "outlet": "scmp.com",
+     "url": "https://www.scmp.com/news/asia/south-asia/article/3380100/avalanches-kill-72-indian-administered-kashmir-troops-battle-storm"
+    },
+    {
+     "outlet": "braintreeandwithamtimes.co.uk",
+     "url": "https://www.braintreeandwithamtimes.co.uk/news/national/26860269.kashmir-avalanches-death-toll-rises-72-several-still-missing/"
+    },
+    {
+     "outlet": "northwichguardian.co.uk",
+     "url": "https://www.northwichguardian.co.uk/news/national/26860269.kashmir-avalanches-death-toll-rises-72-several-still-missing/"
+    },
+    {
+     "outlet": "theboltonnews.co.uk",
+     "url": "https://www.theboltonnews.co.uk/news/national/26860269.kashmir-avalanches-death-toll-rises-72-several-still-missing/"
+    },
+    {
+     "outlet": "westerntelegraph.co.uk",
+     "url": "https://www.westerntelegraph.co.uk/news/national/26860269.kashmir-avalanches-death-toll-rises-72-several-still-missing/"
+    },
+    {
+     "outlet": "clickondetroit.com",
+     "url": "https://www.clickondetroit.com/news/world/2027/01/02/kashmir-avalanches-death-toll-rises-to-72-several-still-missing/"
+    },
+    {
+     "outlet": "gazetteandherald.co.uk",
+     "url": "https://www.gazetteandherald.co.uk/news/national/26860269.kashmir-avalanches-death-toll-rises-72-several-still-missing/"
+    },
+    {
+     "outlet": "hamhigh.co.uk",
+     "url": "https://www.hamhigh.co.uk/news/national/26860269.kashmir-avalanches-death-toll-rises-72-several-still-missing/"
+    }
+   ]
+  },
+  {
+   "id": "fbddfdeb4c1ba3c6cc73c3a21f50f525f1b9afcc",
+   "title": "Iran's Supreme Leader targeted in fresh attacks, US President says",
+   "url": "https://www.abc.net.au/news/2027-01-02/us-israel-attack-on-iran-targets-supreme-leader/107551406",
+   "outlet": "abc.net.au",
+   "published_at": "2027-01-02T11:15:00Z",
+   "image": "https://live-production.wcms.abc-cdn.net.au/6784c109bad20d850e7056ec9d21bf22?impolicy=wcms_crop_resize&cropH=2221&cropW=3948&xPos=0&yPos=0&width=862&height=485",
+   "description": "US President Donald Trump says the Supreme Leader of Iran and the head of the Islamic Revolutionary Guards Corps were the targets of early morning strikes, saying he would know within \"24 or 48 hours\" if they had been killed.",
+   "topic": "world",
+   "kind": "original_reporting",
+   "score": 19.91,
+   "newsworthiness": 5,
+   "relevance": 5,
+   "outlet_count": 28,
+   "also_reported_by": [
+    {
+     "outlet": "outlookindia.com",
+     "url": "https://www.outlookindia.com/international/us-israel-strikes-iran-2027-operation-epic-fury-donald-trump-attacked-assassination-plot"
+    },
+    {
+     "outlet": "samaa.tv",
+     "url": "https://www.samaa.tv/2087363255-trump-says-khamenei-irgc-chief-may-have-been-killed-in-strikes"
+    },
+    {
+     "outlet": "georgiatoday.ge",
+     "url": "https://georgiatoday.ge/trump-irans-supreme-leader-mojtaba-khamenei-may-have-been-killed-in-strikes/"
+    },
+    {
+     "outlet": "dailypakistan.com.pk",
+     "url": "https://en.dailypakistan.com.pk/02-Jan-2027/mojtaba-khamenei-dead-or-alive-israel-claims-hitting-supreme-leaders-hideout-in-massive-iran-attacks"
+    },
+    {
+     "outlet": "i24news.tv",
+     "url": "https://www.i24news.tv/en/news/middle-east/iran-eastern-states/artc-from-mojtaba-khamenei-to-ghalibaf-who-are-the-iranian-leaders-israel-has-tried-to-assassinate"
+    },
+    {
+     "outlet": "bankingnews.gr",
+     "url": "https://www.bankingnews.gr/diethni/articles/920472/us-and-israel-strike-27-cities-in-iran-thriller-over-whether-mojtaba-khamenei-is-dead-or-alive"
+    },
+    {
+     "outlet": "azernews.az",
+     "url": "https://www.azernews.az/region/270296.html"
+    },
+    {
+     "outlet": "nytimes.com",
+     "url": "https://www.nytimes.com/2027/01/01/world/middleeast/airstrikes-target-iran-top-leaders.html"
+    },
+    {
+     "outlet": "wn.com",
+     "url": "https://article.wn.com/view/2027/01/02/Airstrikes_on_Iran_Target_Area_Where_Mojtaba_Khamenei_Was_Be/"
+    },
+    {
+     "outlet": "japantimes.co.jp",
+     "url": "https://www.japantimes.co.jp/news/2027/01/02/world/us-israel-attacks-iran-supreme-leader/"
+    }
+   ]
+  },
+  {
+   "id": "a49d7868800352b313d833d5fd8c897df0acc9e2",
+   "title": "Gulf leaders urged Trump not to strike Iran. Now their region faces retaliation.",
+   "url": "https://www.axios.com/2027/01/02/trump-iran-strikes-gulf-allies-retaliation",
+   "outlet": "axios.com",
+   "published_at": "2027-01-02T11:15:00Z",
+   "image": "https://images.axios.com/OgtvqcS1Xh8GHozZTA5bud3jMLI=/0x856:8192x5464/1366x768/2027/01/01/1798838330464.jpeg",
+   "description": "America's Gulf allies scrambled to defend themselves and salvage diplomatic efforts Friday after President Trump and Israel launched a renewed offensive against Iran despite last-minute appeals from foreign leaders. Why it matters: Trump is escalating a war that has destabilized the Middle East, disrupted global energy markets and exacerbated a global affordability crisis at a moment of mounting diplomatic tensions abroad and diminishing political power at home. The strikes came two days before ",
+   "topic": "world",
+   "kind": "original_reporting",
+   "score": 19.91,
+   "newsworthiness": 5,
+   "relevance": 5,
+   "outlet_count": 28,
+   "also_reported_by": [
+    {
+     "outlet": "al-monitor.com",
+     "url": "https://www.al-monitor.com/originals/2027/01/irans-effort-weaponize-fentanyl-started-after-february-us-israeli-attacks-sources"
+    },
+    {
+     "outlet": "newdelhitimes.com",
+     "url": "https://www.newdelhitimes.com/us-and-israel-launch-operation-true-alliance-against-iran/"
+    },
+    {
+     "outlet": "ironmountaindailynews.com",
+     "url": "https://www.ironmountaindailynews.com/news/local-news/2027/01/us-and-israel-launch-joint-campaign-against-iran/"
+    },
+    {
+     "outlet": "haaretz.com",
+     "url": "https://www.haaretz.com/middle-east-news/2027-01-02/ty-article/.premium/gulf-states-on-alert-amid-renewed-iranian-strikes-call-for-deescalation/000001a2-d572-d304-a5e7-fdf7cd490000"
+    },
+    {
+     "outlet": "hindustantimes.com",
+     "url": "https://www.hindustantimes.com/world-news/world-leaders-urge-restraint-diplomacy-as-us-israel-strikes-on-iran-reignite-west-asia-conflict-101798880606021.html"
+    },
+    {
+     "outlet": "aljazeera.com",
+     "url": "https://www.aljazeera.com/news/2027/1/2/alerts-issued-as-iran-attacks-gulf-nations-in-response-to-us-israel-strikes"
+    },
+    {
+     "outlet": "samaa.tv",
+     "url": "https://www.samaa.tv/2087363243-at-least-49-killed-as-us-israel-launch-major-attacks-on-iran"
+    },
+    {
+     "outlet": "rte.ie",
+     "url": "https://www.rte.ie/news/middle-east/2027/0102/1604508-latest-developments/"
+    },
+    {
+     "outlet": "couriernews.com",
+     "url": "https://www.couriernews.com/news/national/israel-us-iran/image_ae85d7a1-71bb-54af-a810-56f96aaf2037.html"
+    },
+    {
+     "outlet": "opinionnigeria.com",
+     "url": "https://www.opinionnigeria.com/us-israel-launch-coordinated-strikes-on-iran-as-retaliation-raises-fears-of-regional-war/"
+    }
+   ]
+  },
+  {
+   "id": "6e4ce04879e7a70e9e2f2437003ec8eeed0e0748",
+   "title": "US bans Chinese cars until at least 2042",
+   "url": "https://www.abc.net.au/news/2026-12-31/trump-signs-law-banning-chinese-cars-until-2042/107548260",
+   "outlet": "abc.net.au",
+   "published_at": "2027-01-02T10:30:00Z",
+   "image": "https://live-production.wcms.abc-cdn.net.au/64435edc3f808fb550285af6894a3be3?impolicy=wcms_crop_resize&cropH=2813&cropW=5000&xPos=0&yPos=517&width=862&height=485",
+   "description": "The US president, Donald Trump, has signed legislation banning the import and sale of Chinese cars for 15 years.",
+   "topic": "politics",
+   "kind": "original_reporting",
+   "score": 19.9,
+   "newsworthiness": 5,
+   "relevance": 5,
+   "outlet_count": 29,
+   "also_reported_by": [
+    {
+     "outlet": "en.people.cn",
+     "url": "http://en.people.cn/n3/2027/0101/c90000-20535740.html"
+    },
+    {
+     "outlet": "cbsnews.com",
+     "url": "https://www.cbsnews.com/news/connected-vehicle-security-act-china-car-ban/"
+    },
+    {
+     "outlet": "bbc.co.uk",
+     "url": "https://www.bbc.co.uk/news/articles/c6kgxrvmg0m7o?at_medium=RSS&at_campaign=rss"
+    },
+    {
+     "outlet": "bignewsnetwork.com",
+     "url": "http://www.heraldglobe.com/news/279536843/china-commerce-ministry-warns-of-retaliation-after-us-signs-15-year-ban-on-chinese-cars"
+    },
+    {
+     "outlet": "france24.com",
+     "url": "https://www.france24.com/en/asia-pacific/20270101-beijing-vows-countermeasures-after-trump-announces-15-year-ban-on-chinese-car-sales"
+    },
+    {
+     "outlet": "hurriyetdailynews.com",
+     "url": "https://www.hurriyetdailynews.com/beijing-vows-countermeasures-after-us-bans-chinese-car-sales-231276"
+    },
+    {
+     "outlet": "businessday.co.za",
+     "url": "https://www.businessday.co.za/motoring/2027-01-01-china-vows-retaliation-over-us-law-banning-chinese-cars/"
+    },
+    {
+     "outlet": "rnz.co.nz",
+     "url": "https://www.rnz.co.nz/news/world/3398843/china-vows-countermeasures-over-us-law-banning-chinese-cars"
+    },
+    {
+     "outlet": "nbcnews.com",
+     "url": "https://www.nbcnews.com/world/asia/china-vows-countermeasures-us-law-banning-chinese-cars-rcna617333"
+    },
+    {
+     "outlet": "scmp.com",
+     "url": "https://www.scmp.com/news/us/economy-trade-business/article/3380000/trump-signs-two-key-bills-targeting-china-beijing-condemns-move"
+    }
+   ]
+  },
+  {
+   "id": "5ca7e747a8fc8e7e199f29282e84fdf69d1db6ca",
+   "title": "Watch: Ukrainians hope for respite as two-day ceasefire begins",
+   "url": "https://www.bbc.co.uk/news/videos/c6233085kvjpo?at_medium=RSS&at_campaign=rss",
+   "outlet": "bbc.co.uk",
+   "published_at": "2027-01-02T11:15:00Z",
+   "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/c41f/live/62ff1740-047b-11f2-857b-116d6e26972c.jpg",
+   "description": "Russia and Ukraine traded deadly strikes before a two-day ceasefire came into effect over the new year.",
+   "topic": "world",
+   "kind": "wire_copy",
+   "score": 19.15,
+   "newsworthiness": 5,
+   "relevance": 4,
+   "outlet_count": 39,
+   "also_reported_by": [
+    {
+     "outlet": "thevermilion.com",
+     "url": "https://www.thevermilion.com/missiles-and-cities-in-darkness-before-the-new-years-truce-between-russia-and-ukraine-trump-takes-credit-for-the-exchange-of-1400-prisoners/article_24562/"
+    },
+    {
+     "outlet": "scmp.com",
+     "url": "https://www.scmp.com/news/world/europe/article/3380111/ukraine-russia-new-year-truce-ends-amid-fears-renewed-missile-strikes"
+    },
+    {
+     "outlet": "sputnikglobe.com",
+     "url": "https://sputnikglobe.com/20270102/russia-records-6770-ukrainian-ceasefire-violations-during-new-years-truce--mod-1125341403.html"
+    },
+    {
+     "outlet": "decaturdaily.com",
+     "url": "https://www.decaturdaily.com/news/other_news/international/ukraine-says-russian-attacks-killed-6-as-both-sides-trade-accusations-of-ceasefire-violations/article_7abee7ad-7ab8-4e89-99d5-02f93f9b69be.html"
+    },
+    {
+     "outlet": "euronews.com",
+     "url": "https://www.euronews.com/2027/01/02/ukraine-says-russian-attacks-killed-16-during-new-year-ceasefire"
+    },
+    {
+     "outlet": "thejournal.ie",
+     "url": "https://www.thejournal.ie:443/new-year-truce-ukraine-russia-ends-strikes-kyiv-7272626-Jan2027/"
+    },
+    {
+     "outlet": "france24.com",
+     "url": "https://www.france24.com/en/europe/20261231-russia-and-ukraine-swap-hundreds-more-prisoners-on-first-day-of-new-year-ceasefire"
+    },
+    {
+     "outlet": "aljazeera.com",
+     "url": "https://www.aljazeera.com/news/2027/1/1/ukraine-reports-six-civilians-killed-during-new-year-truce-with-russia?traffic_source=rss"
+    },
+    {
+     "outlet": "lbc.co.uk",
+     "url": "https://www.lbc.co.uk/article/ukraine-accuses-russia-violating-new-year-ceasefire-5HjdqBN_2/"
+    },
+    {
+     "outlet": "lancasteronline.com",
+     "url": "https://lancasteronline.com/news/world/ukraine-says-russian-attacks-kill-6-as-both-sides-trade-accusations-of-ceasefire-violations/article_edef00b9-73e3-5877-b045-9de5742cb4d8.html"
+    }
+   ]
+  },
+  {
+   "id": "3f09dafefcef82933f7d6955dfcb3556245e7a0b",
+   "title": "Trump bans U.S. money transfers to Somalia with executive order",
+   "url": "https://www.cbsnews.com/news/trump-executive-order-bans-us-money-transfers-to-somalia/",
+   "outlet": "cbsnews.com",
+   "published_at": "2027-01-01T10:15:00Z",
+   "image": "https://assets2.cbsnewsstatic.com/hub/i/r/2026/12/31/ee540bde-fd0d-4404-b5e2-f4caea68e1a2/thumbnail/1200x630/82c57abf5276bfb1cec427a8e384781b/gettyimages-2312014003.jpg",
+   "description": "President Trump on Wednesday issued an executive order banning money transfers from the United States to Somalia, a move he signaled​ earlier this week.",
+   "topic": "politics",
+   "kind": "original_reporting",
+   "score": 19.08,
+   "newsworthiness": 5,
+   "relevance": 5,
+   "outlet_count": 36,
+   "also_reported_by": [
+    {
+     "outlet": "hapakenya.com",
+     "url": "https://hapakenya.com/2027/01/01/us-remittance-ban-hits-somalia-immediately-stoking-fears-of-economic-humanitarian-shock/"
+    },
+    {
+     "outlet": "bbc.co.uk",
+     "url": "https://www.bbc.co.uk/news/articles/cqm223kp3py8o?at_medium=RSS&at_campaign=rss"
+    },
+    {
+     "outlet": "nbcnews.com",
+     "url": "https://www.nbcnews.com/politics/white-house/trump-signs-order-banning-money-transfers-somalia-us-rcna617189"
+    },
+    {
+     "outlet": "nytimes.com",
+     "url": "https://www.nytimes.com/2026/12/30/world/africa/somalia-trump-remittances-cash.html"
+    },
+    {
+     "outlet": "aljazeera.com",
+     "url": "https://www.aljazeera.com/news/2026/12/31/trump-signs-order-banning-money-transfers-to-somalia-from-or-through-us?traffic_source=rss"
+    },
+    {
+     "outlet": "middle-east-online.com",
+     "url": "https://middle-east-online.com/en/us-ban-puts-billions-remittances-somalia-risk"
+    },
+    {
+     "outlet": "newdelhitimes.com",
+     "url": "https://www.newdelhitimes.com/trump-bans-money-transfers-somalia-remittances-executive-order/"
+    },
+    {
+     "outlet": "thenews.com.pk",
+     "url": "https://www.thenews.com.pk/latest/1429746-trump-bans-money-transfers-to-somalia-citing-national-security-concerns"
+    },
+    {
+     "outlet": "france24.com",
+     "url": "https://www.france24.com/en/tv-shows/eye-on-africa/20261229-trump-plans-to-ban-money-transfers-from-the-us-to-somalia"
+    },
+    {
+     "outlet": "africanews.com",
+     "url": "https://www.africanews.com/2026/12/29/somalis-fear-impact-of-trumps-plan-to-ban-us-money-transfers/"
+    }
+   ]
+  },
+  {
+   "id": "d4574e52e320ab0d1c41ba18814ff6997e75c4b0",
+   "title": "Children among the dead as US-Israeli strikes hit Iranian homes",
+   "url": "https://www.aljazeera.com/video/newsfeed/2027/1/2/children-among-the-dead-as-us-israeli-strikes-hit-iranian-homes?traffic_source=rss",
+   "outlet": "aljazeera.com",
+   "published_at": "2027-01-02T10:29:27Z",
+   "image": "https://www.aljazeera.com/wp-content/uploads/2027/01/image-1798876637.jpg?resize=1920%2C1078&quality=80",
+   "description": "At least three children have been killed in US-Israeli strikes on Iran, including a 1-year-old boy in Bandar Abbas.",
+   "topic": "world",
+   "kind": "original_reporting",
+   "score": 18.77,
+   "newsworthiness": 5,
+   "relevance": 5,
+   "outlet_count": 6,
+   "also_reported_by": [
+    {
+     "outlet": "nationalaccordnewspaper.com",
+     "url": "https://nationalaccordnewspaper.com/iran-crisis-deepens-as-us-israel-strikes-kill-13-hit-nuclear-facility/"
+    },
+    {
+     "outlet": "en.apa.az",
+     "url": "https://en.apa.az/asia/us-and-israeli-strikes-on-iran-kill-49-injure-109-545813"
+    },
+    {
+     "outlet": "nytimes.com",
+     "url": "https://www.nytimes.com/2027/01/02/world/middleeast/iran-war-us-strikes-israel-targets.html"
+    },
+    {
+     "outlet": "nbcnews.com",
+     "url": "https://www.nbcnews.com/now/video/eisenkot-says-strikes-alongside-u-s-are-focused-on-iran-s-nuclear-and-military-capabilities-276186693776"
+    },
+    {
+     "outlet": "bbc.co.uk",
+     "url": "https://www.bbc.co.uk/news/videos/cw622nvrj0r2o?at_medium=RSS&at_campaign=rss"
+    }
+   ]
+  },
+  {
+   "id": "3df59835a1db4f818af9ec91ec601d75ae6583ff",
+   "title": "NBC News correspondent reports from air raid bunker in Tel Aviv amid Iran retaliatory strikes",
+   "url": "https://www.nbcnews.com/video/nbc-news-correspondent-reports-from-air-raid-bunker-in-tel-aviv-amid-iran-retaliatory-strikes-276183109846",
+   "outlet": "nbcnews.com",
+   "published_at": "2027-01-02T11:15:00Z",
+   "image": "https://prodamdnewsencoding.akamaized.net/NBC_News_Digital/now_hallie_mbr_israel_strikes_270101/1/abs/index.m3u8",
+   "description": "NBC News correspondent Matt Bradley reports from an air raid bunker in Tel Aviv after Iran launched retaliatory strikes and discusses the renewed wartime alliance between the U.S. and Israel under new Prime Minister Gadi Eisenkot.",
+   "topic": "world",
+   "kind": "original_reporting",
+   "score": 18.67,
+   "newsworthiness": 5,
+   "relevance": 5,
+   "outlet_count": 5,
+   "also_reported_by": [
+    {
+     "outlet": "iraqsun.com",
+     "url": "http://www.iraqsun.com/news/279538811/israeli-pm-gadi-eisenkot-to-hold-security-assessment-following-retaliation-by-iran"
+    },
+    {
+     "outlet": "wn.com",
+     "url": "https://article.wn.com/view/2027/01/02/101_hospitalized_on_way_to_shelters_amid_Iranian_strikes_Isr/"
+    },
+    {
+     "outlet": "nytimes.com",
+     "url": "https://www.nytimes.com/live/2027/01/01/world/iran-war-trump-strikes/tel-aviv-jerusalem-and-other-israeli-cities-are-under-fire-from-iranian-missiles"
+    },
+    {
+     "outlet": "opinionnigeria.com",
+     "url": "https://www.opinionnigeria.com/israeli-military-reports-fresh-iranian-missile-attacks-as-explosions-rock-israel/"
+    },
+    {
+     "outlet": "bignewsnetwork.com",
+     "url": "http://www.iraqsun.com/news/279538793/iran-hits-tower-in-tel-aviv-with-missile-strikes-at-us-navy-fifth-fleet-in-bahrain-in-retaliation"
+    }
+   ]
+  },
+  {
+   "id": "10356052d2004bb7a981fb5d3c8cba49820e25e8",
+   "title": "Hormuz shipping halts again as attacks on Iran reignite risk",
+   "url": "https://www.japantimes.co.jp/business/2027/01/02/economy/hormuz-shipping-halts-iran-us-attacks/",
+   "outlet": "japantimes.co.jp",
+   "published_at": "2027-01-02T11:00:00Z",
+   "image": "https://www.japantimes.co.jp/japantimes/uploads/images/2027/01/02/582056.jpg",
+   "description": "The U.S. military has suspended security support for vessels seeking to cross the strait, a key factor in maintaining oil flows in recent months.",
+   "topic": "business",
+   "kind": "original_reporting",
+   "score": 18.66,
+   "newsworthiness": 5,
+   "relevance": 5,
+   "outlet_count": 5,
+   "also_reported_by": [
+    {
+     "outlet": "cinaradio.com",
+     "url": "https://www.cinaradio.com/2027/01/02/us-suspends-military-support-to-ships-in-hormuz-after-striking-iran/"
+    },
+    {
+     "outlet": "azernews.az",
+     "url": "https://www.azernews.az/region/270297.html"
+    },
+    {
+     "outlet": "whbl.com",
+     "url": "https://whbl.com/2027/01/02/us-military-suspends-hormuz-transit-support-for-shipping-companies-bloomberg-news-reports/"
+    },
+    {
+     "outlet": "thestar.com.my",
+     "url": "https://www.thestar.com.my/news/world/2027/01/02/us-military-suspends-hormuz-transit-support-for-shipping-companies-bloomberg-news-reports"
+    }
+   ]
+  },
+  {
+   "id": "88e2b5fefdbda12a43f94bfa0fba920da232c43a",
+   "title": "Escalation ‘upended outlook’: oil surges, bitcoin tumbles after fresh US strikes on Iran",
+   "url": "https://www.scmp.com/economy/china-economy/article/3380113/escalation-upended-outlook-oil-surges-bitcoin-tumbles-after-fresh-us-strikes-iran",
+   "outlet": "scmp.com",
+   "published_at": "2027-01-02T10:30:00Z",
+   "image": "https://cdn.i-scmp.com/sites/default/files/styles/1280x720/public/d8/images/canvas/2027/01/02/94a77690-bcd9-4fc3-b016-835458793dbf_6fa48a6c.jpg?itok=B7gJte2l&v=1798872796",
+   "description": "Renewed Middle East hostilities rattle energy and risk assets, raising fears of fresh supply disruptions in the Gulf.",
+   "topic": "business",
+   "kind": "original_reporting",
+   "score": 18.64,
+   "newsworthiness": 5,
+   "relevance": 5,
+   "outlet_count": 5,
+   "also_reported_by": [
+    {
+     "outlet": "azernews.az",
+     "url": "https://www.azernews.az/business/270293.html"
+    },
+    {
+     "outlet": "galvnews.com",
+     "url": "https://www.galvnews.com/news_reuters/business/renewed-attacks-on-iran-put-fresh-upward-pressure-on-oil-prices/article_3c827e57-ad09-5754-b110-abd6f6f0840c.html"
+    },
+    {
+     "outlet": "oneindia.com",
+     "url": "https://www.oneindia.com/international/oil-prices-set-to-soar-after-trump-resumes-iran-strikes-hormuz-crisis-deepens-8306489.html"
+    },
+    {
+     "outlet": "bignewsnetwork.com",
+     "url": "http://www.greekherald.com/news/279538715/experts-say-oil-prices-set-to-rise-after-renewed-iran-strikes-as-global-buffers-wear-thin"
+    }
+   ]
+  },
+  {
+   "id": "c9afdddb20f1714c92c822429cd9c7e28c57dce2",
+   "title": "Trump revives a Red Scare law that sought to outlaw an American political party",
+   "url": "https://www.axios.com/2026/12/31/trump-cuba-communist-control-act-red-scare",
+   "outlet": "axios.com",
+   "published_at": "2027-01-01T18:45:46Z",
+   "image": "https://images.axios.com/DnHALMxg2C-nuTL9YNBh7RCV4EI=/0x0:1920x1080/1366x768/2026/12/28/1798478993603.jpeg",
+   "description": "President Trump on Thursday directed the Justice Department to revive enforcement of a largely dormant Red Scare -era law against people and organizations with alleged ties to Cuba's communist government. Why it matters: Trump is using the response to his attacks on Cuba to escalate his campaign against domestic political opponents, resurrecting a McCarthy-era law that sought to outlaw the Communist Party. Driving the news: Trump's memorandum orders Attorney General Todd Blanche to identify pote",
+   "topic": "politics",
+   "kind": "original_reporting",
+   "score": 18.55,
+   "newsworthiness": 5,
+   "relevance": 5,
+   "outlet_count": 11,
+   "also_reported_by": [
+    {
+     "outlet": "organiser.org",
+     "url": "https://organiser.org/2027/01/01/435733/international/us-president-trump-invokes-1954-communist-control-act-against-groups-linked-to-cuban-communist-regime/"
+    },
+    {
+     "outlet": "bignewsnetwork.com",
+     "url": "http://www.middleeaststar.com/news/279537137/trump-signs-memorandum-targeting-cuban-govt-linked-entities-under-communist-control-act"
+    },
+    {
+     "outlet": "aawsat.com",
+     "url": "https://english.aawsat.com/world/5359143-trump-dusts-%E2%80%98red-scare%E2%80%99-law-target-cuba-sympathizers"
+    },
+    {
+     "outlet": "pbs.org",
+     "url": "https://www.pbs.org/newshour/politics/trump-invokes-1950s-anti-communist-law-after-u-s-strikes-on-cuba-draw-criticism"
+    },
+    {
+     "outlet": "aljazeera.com",
+     "url": "https://www.aljazeera.com/news/2027/1/1/why-is-trump-invoking-a-cold-war-era-anti-communist-law-after-cuba-attack?traffic_source=rss"
+    },
+    {
+     "outlet": "dw.com",
+     "url": "https://www.dw.com/en/trump-revives-anti-communist-cold-war-law/a-80329581"
+    },
+    {
+     "outlet": "scmp.com",
+     "url": "https://www.scmp.com/news/world/united-states-canada/article/3380011/trump-urges-us-probes-under-cold-war-era-anti-communist-law"
+    },
+    {
+     "outlet": "thehill.com",
+     "url": "https://thehill.com/homenews/administration/6311182-trump-invokes-communist-control-act-cuba/"
+    },
+    {
+     "outlet": "lbc.co.uk",
+     "url": "https://www.lbc.co.uk/article/trump-investigation-cuba-cold-war-5HjdqBT_2/"
+    },
+    {
+     "outlet": "sana.sy",
+     "url": "https://sana.sy/en/politics/2373005/"
+    }
+   ]
+  },
+  {
+   "id": "570a053cf0cf7cfb11bf639d8e9343b147373384",
+   "title": "How Tehran’s Secret Plans, and a Critical Mistake, Reshaped the Iran War",
+   "url": "https://www.nytimes.com/2026/12/31/world/middleeast/how-tehrans-secret-plans-and-a-critical-mistake-reshaped-the-iran-war.html",
+   "outlet": "nytimes.com",
+   "published_at": "2027-01-02T09:30:00Z",
+   "image": "https://static01.nyt.com/images/2026/12/31/multimedia/31int-iran-militaryplanning-01-pmbl/31int-iran-militaryplanning-01-pmbl-mediumSquareAt3X.jpg",
+   "description": "An early salvo of the Israeli and American attack killed Ayatollah Ali Khamenei and top military officials. The regime turned to Plan 110.",
+   "topic": "world",
+   "kind": "original_reporting",
+   "score": 18.43,
+   "newsworthiness": 5,
+   "relevance": 5,
+   "outlet_count": 4,
+   "also_reported_by": [
+    {
+     "outlet": "smh.com.au",
+     "url": "https://www.smh.com.au/world/middle-east/how-the-us-came-for-khamenei-in-the-dead-of-night-20270102-p61prt.html"
+    },
+    {
+     "outlet": "theage.com.au",
+     "url": "https://www.theage.com.au/world/middle-east/how-the-us-came-for-khamenei-in-the-dead-of-night-20270102-p61prt.html"
+    },
+    {
+     "outlet": "brisbanetimes.com.au",
+     "url": "https://www.brisbanetimes.com.au/world/middle-east/how-the-us-came-for-khamenei-in-the-dead-of-night-20270102-p61prt.html"
+    }
+   ]
+  },
+  {
+   "id": "a018bc8157acd109b03754833a64c3ed7eb8ee45",
+   "title": "Massive El Niño-fuelled storm hits California, floods San Francisco airport tarmac",
+   "url": "https://www.france24.com/en/video/20261230-massive-el-ni%C3%B1o-fuelled-storm-hits-california-floods-san-francisco-airport-tarmac",
+   "outlet": "france24.com",
+   "published_at": "2027-01-02T01:39:33Z",
+   "image": "https://s.france24.com/media/display/c9b2752e-0465-11f2-a172-b345180e84f4/w:1024/p:16x9/mini2-9.jpg",
+   "description": "A massive winter storm that began moving through California late Tuesday threatens to disrupt New Year's plans with several days of soaking rains, powerful winds and high surf along the coast.",
+   "topic": "climate",
+   "kind": "original_reporting",
+   "score": 18.26,
+   "newsworthiness": 4,
+   "relevance": 5,
+   "outlet_count": 79,
+   "also_reported_by": [
+    {
+     "outlet": "cbsnews.com",
+     "url": "https://www.cbsnews.com/video/storms-continue-to-hammer-california-on-new-years-day-amid-life-threatening-rainfall/"
+    },
+    {
+     "outlet": "dw.com",
+     "url": "https://www.dw.com/en/severe-storm-washes-out-new-year-celebrations-across-california/a-80333176?maca=en-rss-en-all-1573-rdf"
+    },
+    {
+     "outlet": "npr.org",
+     "url": "https://www.npr.org/2027/01/01/nx-s1-6098696/new-years-storm-batters-california"
+    },
+    {
+     "outlet": "jacksonvilleprogress.com",
+     "url": "https://www.jacksonvilleprogress.com/national/new-year-starts-in-california-with-more-drenching-rains-and-blizzard-conditions-in-the-mountains/article_ee72b39f-6a09-5e49-ade9-8ad1a5de93de.html"
+    },
+    {
+     "outlet": "tahlequahdailypress.com",
+     "url": "https://www.tahlequahdailypress.com/natlnewsap/new-year-starts-in-california-with-more-drenching-rains-and-blizzard-conditions-in-the-mountains/article_c69494ca-9835-5e6e-88a1-c58ee7a8fb1d.html"
+    },
+    {
+     "outlet": "bostonglobe.com",
+     "url": "https://www.bostonglobe.com/2027/01/01/nation/new-year-california-rain-blizzard-mountains/"
+    },
+    {
+     "outlet": "aawsat.com",
+     "url": "https://english.aawsat.com/varieties/5359145-new-year-starts-california-more-drenching-rains-and-blizzard-conditions-mountains"
+    },
+    {
+     "outlet": "wsls.com",
+     "url": "https://www.wsls.com/news/2027/01/01/new-year-starts-in-california-with-more-drenching-rains-and-blizzard-conditions-in-the-mountains/"
+    },
+    {
+     "outlet": "standard-journal.com",
+     "url": "https://www.standard-journal.com/ap/national/new-year-starts-in-california-with-more-drenching-rains-and-blizzard-conditions-in-the-mountains/article_9435c9ae-78e8-5e88-9d74-716b17af1bde.html"
+    },
+    {
+     "outlet": "nvdaily.com",
+     "url": "https://www.nvdaily.com/associated_press_national/new-year-starts-in-california-with-more-drenching-rains-and-blizzard-conditions-in-the-mountains/article_1a85263e-31c9-5dbb-8254-694215de12ee.html"
+    }
+   ]
+  },
+  {
+   "id": "b8840858436f41acaa0ae7e97f53d3a81f901715",
+   "title": "‘Beginning of the end for smoking’: UK’s new cigarette ban takes effect",
+   "url": "https://www.scmp.com/news/world/europe/article/3380019/beginning-end-smoking-uks-new-cigarette-ban-takes-effect",
+   "outlet": "scmp.com",
+   "published_at": "2027-01-02T11:15:00Z",
+   "image": "https://cdn.i-scmp.com/sites/default/files/styles/1280x720/public/d8/images/canvas/2027/01/01/20c9111c-0469-4732-a7fb-672b9747dee0_5e108c41.jpg?itok=k5GUjy4m&v=1798776219",
+   "description": "Anyone born on or after January 1, 2009 will never be legally allowed to buy cigarettes or tobacco.",
+   "topic": "health",
+   "kind": "original_reporting",
+   "score": 18.24,
+   "newsworthiness": 5,
+   "relevance": 4,
+   "outlet_count": 11,
+   "also_reported_by": [
+    {
+     "outlet": "abc.net.au",
+     "url": "https://www.abc.net.au/news/2027-01-02/uk-generational-tobacco-cigarette-smoking-ban-explained/107551084"
+    },
+    {
+     "outlet": "pbs.org",
+     "url": "https://www.pbs.org/newshour/world/britain-enacts-groundbreaking-law-to-create-a-smoke-free-generation"
+    },
+    {
+     "outlet": "iheart.com",
+     "url": "https://wtkg.iheart.com/content/2027-01-02-uk-law-aims-to-create-smoke-free-generation/"
+    },
+    {
+     "outlet": "nbcnews.com",
+     "url": "https://www.nbcnews.com/world/united-kingdom/uk-smoking-ban-new-law-prohibits-cigarette-sales-rcna617336"
+    },
+    {
+     "outlet": "freemalaysiatoday.com",
+     "url": "https://www.freemalaysiatoday.com/category/world/2027/01/01/britain-first-in-europe-to-enforce-generational-tobacco-sales-ban"
+    },
+    {
+     "outlet": "breakingnews.ie",
+     "url": "https://www.breakingnews.ie/world/uk-bans-sale-of-cigarettes-and-other-tobacco-products-to-anyone-born-after-2008-1562672634.html"
+    },
+    {
+     "outlet": "irishtimes.com",
+     "url": "https://www.irishtimes.com/world/uk/2027/01/01/uk-bans-sale-of-cigarettes-and-other-tobacco-products-to-anyone-born-after-2008/"
+    },
+    {
+     "outlet": "aljazeera.com",
+     "url": "https://www.aljazeera.com/news/2027/1/1/groundbreaking-law-to-create-smoke-free-generation-in-the-uk-comes-into-force?traffic_source=rss"
+    },
+    {
+     "outlet": "bbc.co.uk",
+     "url": "https://www.bbc.co.uk/news/articles/cvy0ee88rwpxo?at_medium=RSS&at_campaign=rss"
+    },
+    {
+     "outlet": "nytimes.com",
+     "url": "https://www.nytimes.com/2027/01/01/world/europe/uk-smoking-ban-tobacco.html"
+    }
+   ]
+  },
+  {
+   "id": "a54326139de09387cb3fddb3022a47c5e4d1575d",
+   "title": "Countries hosting US troops report incoming fire as Iran retaliates",
+   "url": "https://www.stripes.com/theaters/middle_east/2027-01-02/iran-retaliation-strikes-us-forces-23925253.html",
+   "outlet": "stripes.com",
+   "published_at": "2027-01-02T11:15:00Z",
+   "image": "https://www.stripes.com/incoming/ga214j-img_8971.jpg/alternates/LANDSCAPE_480/IMG_8971.jpg",
+   "description": "Iran said Saturday it was launching retaliatory attacks on targets in at least six countries hosting U.S. military personnel after a new wave of U.S.-Israeli strikes across Iran.",
+   "topic": "world",
+   "kind": "original_reporting",
+   "score": 17.96,
+   "newsworthiness": 5,
+   "relevance": 5,
+   "outlet_count": 15,
+   "also_reported_by": [
+    {
+     "outlet": "newsweek.com",
+     "url": "https://www.newsweek.com/map-countries-targeted-iran-us-israeli-strikes-12912950"
+    },
+    {
+     "outlet": "freemalaysiatoday.com",
+     "url": "https://www.freemalaysiatoday.com/category/world/2027/01/02/iran-s-president-says-response-to-us-israeli-attacks-will-be-crushing"
+    },
+    {
+     "outlet": "oneindia.com",
+     "url": "https://www.oneindia.com/international/us-israel-attack-on-iran-from-nuclear-sites-to-military-bases-check-full-list-of-targets-8306509.html"
+    },
+    {
+     "outlet": "middle-east-online.com",
+     "url": "https://middle-east-online.com/en/iran-launches-retaliatory-strikes-across-several-countries-region"
+    },
+    {
+     "outlet": "kenya-today.com",
+     "url": "https://kenya-today.com/report-iran-vows-allout-military-response-after-usisrael-strikes-on-multiple-sites-50245/"
+    },
+    {
+     "outlet": "businesstoday.in",
+     "url": "https://www.businesstoday.in/world/story/see-you-soon-irans-father-of-missiles-threat-to-us-israel-after-fordow-strikes-raises-fears-over-hormuz-oil-flows-576821-2027-01-02"
+    },
+    {
+     "outlet": "freepressjournal.in",
+     "url": "https://www.freepressjournal.in/world/iran-claims-fresh-us-israeli-attack-on-school-in-minab-amid-escalating-middle-east-tensions"
+    },
+    {
+     "outlet": "indiablooms.com",
+     "url": "https://www.indiablooms.com/news/deeply-concerned-modi-calls-for-restraint-after-us-israel-launch-fresh-attacks-on-iran/details"
+    },
+    {
+     "outlet": "samaa.tv",
+     "url": "https://www.samaa.tv/2087363253-pezeshkian-vows-crushing-response-to-us-israeli-attacks"
+    },
+    {
+     "outlet": "pmnewsnigeria.com",
+     "url": "https://pmnewsnigeria.com/2027/01/02/iran-president-vows-crushing-response-to-us-israeli-attacks-urges-citizens-to-remain-calm/"
+    }
+   ]
+  },
+  {
+   "id": "dfa45d650102c744229a0e98a1b40d54861ec2a9",
+   "title": "California top court rejects Newsom bid to commute hundreds of death sentences",
+   "url": "https://www.scmp.com/news/world/united-states-canada/article/3380021/california-top-court-rejects-newsom-bid-commute-hundreds-death-sentences",
+   "outlet": "scmp.com",
+   "published_at": "2027-01-02T01:21:49Z",
+   "image": "https://cdn.i-scmp.com/sites/default/files/styles/1280x720/public/d8/images/canvas/2027/01/01/a5917c12-cbea-49e3-bc50-e78c911c7873_fc97a86d.jpg?itok=Mr5PPJiz&v=1798777590",
+   "description": "Decision affects about 70 per cent of the 547 inmates awaiting execution, days before governor leaves office.",
+   "topic": "us",
+   "kind": "original_reporting",
+   "score": 17.86,
+   "newsworthiness": 4,
+   "relevance": 5,
+   "outlet_count": 46,
+   "also_reported_by": [
+    {
+     "outlet": "nytimes.com",
+     "url": "https://www.nytimes.com/2026/12/31/us/california-supreme-court-newsom-commutations.html"
+    },
+    {
+     "outlet": "aljazeera.com",
+     "url": "https://www.aljazeera.com/news/2027/1/1/california-supreme-court-blocks-newsoms-bid-to-commute-all-death-sentences?traffic_source=rss"
+    },
+    {
+     "outlet": "thedigitalcourier.com",
+     "url": "https://www.thedigitalcourier.com/news/national/court-rules-against-newsom-on-commuting-death-sentences/article_32596f35-96c6-5631-b0ce-1c04ba96f305.html"
+    },
+    {
+     "outlet": "hazard-herald.com",
+     "url": "https://www.hazard-herald.com/news/national/court-rules-against-newsom-on-commuting-death-sentences/article_19b0709e-5737-5ba5-aecb-a96ef40ec80f.html"
+    },
+    {
+     "outlet": "kten.com",
+     "url": "https://www.kten.com/news/court-rules-against-newsom-on-commuting-death-sentences/article_d96f16bf-99fd-56b2-8343-015470c9a185.html"
+    },
+    {
+     "outlet": "hometownregister.com",
+     "url": "https://www.hometownregister.com/news/national/court-rules-against-newsom-on-commuting-death-sentences/article_d5cd0f9a-c880-5851-aa76-cf16191dc39b.html"
+    },
+    {
+     "outlet": "npr.org",
+     "url": "https://www.npr.org/2027/01/01/nx-s1-6098528/california-high-court-rejects-governors-request-commute-hundreds-death-row-sentences"
+    },
+    {
+     "outlet": "cbsnews.com",
+     "url": "https://www.cbsnews.com/news/california-supreme-court-newsom-death-row-commutations/"
+    },
+    {
+     "outlet": "nbcnews.com",
+     "url": "https://www.nbcnews.com/news/us-news/newsoms-bid-commute-death-sentences-fails-california-supreme-court-rcna617317"
+    },
+    {
+     "outlet": "wrkf.org",
+     "url": "https://www.wrkf.org/npr-news/2026-12-31/california-high-court-rejects-governors-request-to-commute-hundreds-of-death-row-sentences"
+    }
+   ]
+  },
+  {
+   "id": "ab21b2a423545d752d56230668079c7b300f0ca2",
+   "title": "Travel chaos after Trump launches strikes on Iran - 'missile, aerial and drone attack'",
+   "url": "https://www.aol.co.uk/articles/travel-chaos-trump-launches-strikes-103100000.html",
+   "outlet": "aol.co.uk",
+   "published_at": "2027-01-02T11:15:00Z",
+   "image": "https://hermes.media.transform.aol.com/dd5b97d031fdd5d3480a9d4d8c053c8d902124f1/w_1200,c_scale,f_auto,q_auto/https://hermes.media.static.aol.com/media/2027/01/02/bc455caa-29ab-3ffb-92f7-bc226c7285ac/fae3be35-428c-4ea8-907a-e1a2ba6e64f3.jpg",
+   "description": "Airspace closures after strikes on Iran have left flights in disarray.",
+   "topic": "world",
+   "kind": "original_reporting",
+   "score": 17.86,
+   "newsworthiness": 5,
+   "relevance": 5,
+   "outlet_count": 13,
+   "also_reported_by": [
+    {
+     "outlet": "jpost.com",
+     "url": "https://www.jpost.com/middle-east/iran-news/article-920102"
+    },
+    {
+     "outlet": "azernews.az",
+     "url": "https://www.azernews.az/region/270295.html"
+    },
+    {
+     "outlet": "dailymail.com",
+     "url": "https://www.dailymail.com/news/article-16406763/flight-cancellations-australia-iran-strikes.html"
+    },
+    {
+     "outlet": "thelocal.at",
+     "url": "https://www.thelocal.at/20270102/european-airlines-suspend-flights-to-middle-east-amid-iran-attacks"
+    },
+    {
+     "outlet": "nottinghampost.com",
+     "url": "https://www.nottinghampost.com/news/uk-world-news/brits-issued-urgent-travel-warning-11299719"
+    },
+    {
+     "outlet": "derbytelegraph.co.uk",
+     "url": "https://www.derbytelegraph.co.uk/news/uk-world-news/brits-issued-urgent-travel-warning-11299719"
+    },
+    {
+     "outlet": "thelocal.es",
+     "url": "https://www.thelocal.es/20270102/european-airlines-suspend-flights-to-middle-east-amid-iran-attacks"
+    },
+    {
+     "outlet": "dailypakistan.com.pk",
+     "url": "https://en.dailypakistan.com.pk/02-Jan-2027/middle-east-flights-update-emirates-saudia-cancellations-iran-attacks"
+    },
+    {
+     "outlet": "thelocal.it",
+     "url": "https://www.thelocal.it/20270102/european-airlines-suspend-flights-to-middle-east-amid-iran-attacks"
+    },
+    {
+     "outlet": "thelocal.dk",
+     "url": "https://www.thelocal.dk/20270102/european-airlines-suspend-flights-to-middle-east-amid-iran-attacks"
+    }
+   ]
+  },
+  {
+   "id": "e882bb58693b39fe4b531533c9e8177ce54f157f",
+   "title": "Dubai, Bahrain and Iraq rocked by Explosions as Iran retaliates against US-Israeli Offensive",
+   "url": "https://en.dailypakistan.com.pk/02-Jan-2027/dubai-bahrain-and-iraq-rocked-by-explosions-as-iran-retaliates-against-us-israeli-offensive",
+   "outlet": "dailypakistan.com.pk",
+   "published_at": "2027-01-02T11:15:00Z",
+   "image": "https://en.dailypakistan.com.pk/wp-content/uploads/2027/01/dubai-bahrain-and-iraq-rocked-by-explosions-as-iran-retaliates-against-us-israeli-offensive-news-357062.webp",
+   "description": "DUBAI - Missile interception activity continues across UAE as Dubai reports civilian casualties from falling debris. Bahrain activates warning sirens,",
+   "topic": "world",
+   "kind": "original_reporting",
+   "score": 17.74,
+   "newsworthiness": 5,
+   "relevance": 5,
+   "outlet_count": 11,
+   "also_reported_by": [
+    {
+     "outlet": "indiablooms.com",
+     "url": "https://www.indiablooms.com/world/indian-national-killed-in-dubai-as-irans-retaliation-sends-air-defence-debris-crashing-into-building/details"
+    },
+    {
+     "outlet": "ibtimes.co.in",
+     "url": "https://www.ibtimes.co.in/iran-attack-fallout-one-indian-national-killed-two-injured-by-missile-interception-debris-dubai-909700"
+    },
+    {
+     "outlet": "heraldgoa.in",
+     "url": "https://www.heraldgoa.in/goa/indian-national-killed-in-dubai-after-debris-from-intercepted-aerial-attack-hits-building/500874/"
+    },
+    {
+     "outlet": "timesofoman.com",
+     "url": "https://timesofoman.com/article/181096-indian-national-killed-two-others-injured-after-debris-falls-on-building-in-dubai"
+    },
+    {
+     "outlet": "oneindia.com",
+     "url": "https://www.oneindia.com/international/indian-national-killed-in-dubai-amid-irans-retaliation-against-us-israeli-strikes-iran-blocks-oil-8306403.html"
+    },
+    {
+     "outlet": "whbl.com",
+     "url": "https://whbl.com/2027/01/02/one-killed-12-injured-by-debris-from-air-defence-interception-in-dubai-media-office-says/"
+    },
+    {
+     "outlet": "cinaradio.com",
+     "url": "https://www.cinaradio.com/2027/01/02/us-embassies-in-iraq-saudi-arabia-on-fire-after-iranian-drone-attacks/"
+    },
+    {
+     "outlet": "tag911.ae",
+     "url": "https://www.tag911.ae/news/local-news/uae-strongly-condemns-unprovoked-iranian-attacks-against-country/"
+    },
+    {
+     "outlet": "pmnewsnigeria.com",
+     "url": "https://pmnewsnigeria.com/2027/01/02/oic-condemns-irans-attacks-on-saudi-arabia-uae-four-other-countries/"
+    },
+    {
+     "outlet": "en.apa.az",
+     "url": "https://en.apa.az/asia/us-embassies-in-riyadh-and-baghdad-targeted-by-drone-attacks-545798"
+    }
+   ]
+  },
+  {
+   "id": "72ae2c0aeae2a5dbd6690eee57106669989bb986",
+   "title": "Family killed as Israeli strikes on Gaza continue",
+   "url": "https://www.dw.com/en/family-killed-as-israeli-strikes-on-gaza-continue/a-80331052?maca=en-rss-en-all-1573-rdf",
+   "outlet": "dw.com",
+   "published_at": "2027-01-01T12:49:00Z",
+   "image": "https://static.dw.com/image/80331332_6.jpg",
+   "description": "Israeli strikes killed at least 14 people in Gaza, including seven from one family and a 4-year-old, health officials have said. A protest for Gaza took place in Istanbul with tens of thousands in attendance.",
+   "topic": "world",
+   "kind": "original_reporting",
+   "score": 17.73,
+   "newsworthiness": 5,
+   "relevance": 4,
+   "outlet_count": 20,
+   "also_reported_by": [
+    {
+     "outlet": "middleeasteye.net",
+     "url": "https://www.middleeasteye.net/news/israel-kills-10-gaza-including-children-world-welcomes-new-year"
+    },
+    {
+     "outlet": "dailygazette.com",
+     "url": "https://www.dailygazette.com/the_recorder/ap/national/israeli-strikes-kill-14-palestinians-and-other-mideast-news/article_7089a0d4-b0dc-5dae-b8c1-45b878c8abac.html"
+    },
+    {
+     "outlet": "wsls.com",
+     "url": "https://www.wsls.com/news/world/2027/01/01/israeli-strikes-kill-14-palestinians-and-other-mideast-news/"
+    },
+    {
+     "outlet": "clickorlando.com",
+     "url": "https://www.clickorlando.com/news/world/2027/01/01/israeli-strikes-kill-14-palestinians-and-other-mideast-news/"
+    },
+    {
+     "outlet": "aljazeera.com",
+     "url": "https://www.aljazeera.com/news/2027/1/1/israeli-attacks-in-gaza-kill-13-including-two-children"
+    },
+    {
+     "outlet": "hngnews.com",
+     "url": "http://www.hngnews.com/nation_world/israeli-strikes-kill-14-palestinians-and-other-mideast-news/article_c6ed22d3-173a-50ec-b13b-59a767952b22.html"
+    },
+    {
+     "outlet": "idahostatejournal.com",
+     "url": "http://www.idahostatejournal.com/news/national/israeli-strikes-kill-14-palestinians-and-other-mideast-news/article_6a518f1b-195a-5fac-b704-3de9b618aaa2.html"
+    },
+    {
+     "outlet": "winnipegfreepress.com",
+     "url": "https://www.winnipegfreepress.com/arts-and-life/life/faith/2027/01/01/israeli-strikes-kill-14-palestinians-and-other-mideast-news"
+    },
+    {
+     "outlet": "thegazette.com",
+     "url": "http://www.thegazette.com/news/national/israeli-strikes-kill-14-palestinians-and-other-mideast-news/article_56403dd6-0c6e-559e-874d-e3671e6d4d44.html"
+    },
+    {
+     "outlet": "sana.sy",
+     "url": "https://sana.sy/en/middle-east/2373000/"
+    }
+   ]
+  },
+  {
+   "id": "a1f3185c24e82e039c5386cf83b71578f4a0cce6",
+   "title": "Iranian media report deaths of Ali Bagheri Kani and Saeed Jalili in US-Israeli strikes",
+   "url": "https://www.ibtimes.co.in/ex-foreign-minister-ali-bagheri-kani-killed-us-israeli-strikes-iranian-media-909699",
+   "outlet": "ibtimes.co.in",
+   "published_at": "2027-01-02T10:45:00Z",
+   "image": "https://data1.ibtimes.co.in/en/full/843761/ex-foreign-minister-ali-bagheri-kani-killed-us-israeli-strikes-iranian-media.jpg",
+   "description": "Iranian media reported that senior officials Ali Bagheri Kani and Saeed Jalili were killed in US-Israeli strikes. Both held key positions in Iran's security establishment, with Jalili also leading nuclear negotiations and contesting presidential elections.",
+   "topic": "world",
+   "kind": "wire_copy",
+   "score": 17.57,
+   "newsworthiness": 5,
+   "relevance": 5,
+   "outlet_count": 9,
+   "also_reported_by": [
+    {
+     "outlet": "lhrtimes.com",
+     "url": "https://www.lhrtimes.com/2027/01/02/us-israel-strikes-iran-january-2-2027-saeed-jalili-killed-mojtaba-khamenei-fate-unknown-pakistan/"
+    },
+    {
+     "outlet": "riotimesonline.com",
+     "url": "https://www.riotimesonline.com/iran-confirms-saeed-jalili-killed-us-israeli-strikes/"
+    },
+    {
+     "outlet": "ewn.co.za",
+     "url": "https://www.ewn.co.za/2027/01/02/irans-former-nuclear-negotiator-jalili-killed-with-family-in-us-israeli-strike"
+    },
+    {
+     "outlet": "openthemagazine.com",
+     "url": "https://openthemagazine.com/world/explained-iranian-media-report-two-former-nuclear-negotiators-killed-in-us-israeli-strikes-who-has-the-final-say-in-tehran"
+    },
+    {
+     "outlet": "bignewsnetwork.com",
+     "url": "http://www.iraqsun.com/news/279538522/3rd-ld-iran-former-chief-nuclear-negotiator-killed-in-renewed-us-israel-strikes-regional-tensions-soar"
+    },
+    {
+     "outlet": "dailymirror.lk",
+     "url": "https://www.dailymirror.lk/breaking-news/Irans-ex-foreign-minister-Ali-Bagheri-Kani-killed-in-new-US-Israeli-strikes/108-358597"
+    },
+    {
+     "outlet": "aljazeera.com",
+     "url": "https://www.aljazeera.com/news/2027/1/2/who-was-saeed-jalili-top-iranian-official-confirmed-dead-in-strikes"
+    },
+    {
+     "outlet": "nigerianeye.com",
+     "url": "https://www.nigerianeye.com/2027/01/iran-confirms-death-of-former-nuclear.html"
+    }
+   ]
+  },
+  {
+   "id": "aded1e7d579f3b5aef3aab63b1ae64737ef105a9",
+   "title": "US embassy in Riyadh hit by drones: Western diplomatic sources",
+   "url": "https://www.businesstimes.com.sg/international/us-embassy-riyadh-hit-drones-western-diplomatic-sources",
+   "outlet": "businesstimes.com.sg",
+   "published_at": "2027-01-02T11:15:00Z",
+   "image": "https://cassette.sphdigital.com.sg/image/businesstimes/ea61c597010e7d0bda0fa9f81281d271eaeba852bd7dee59b80c41cc4d989f95?t=og&f=webp",
+   "description": "[RIYADH] Drones struck the US embassy in the Saudi Arabian capital Riyadh three times on Saturday (Jan 2), Western diplomats told AFP, with one reporting a fire at the facility. Read more at The Business Times.",
+   "topic": "world",
+   "kind": "wire_copy",
+   "score": 17.41,
+   "newsworthiness": 5,
+   "relevance": 5,
+   "outlet_count": 7,
+   "also_reported_by": [
+    {
+     "outlet": "samaa.tv",
+     "url": "https://www.samaa.tv/2087363257-us-embassy-in-riyadh-baghdad-hit-by-drone-attacks-fire-reported"
+    },
+    {
+     "outlet": "gdnonline.com",
+     "url": "https://www.gdnonline.com:443/Details/1417492/US-Embassy-in-Riyadh-is-hit,-no-casualties,-WSJ-reports"
+    },
+    {
+     "outlet": "jpost.com",
+     "url": "https://www.jpost.com/middle-east/article-920103"
+    },
+    {
+     "outlet": "siasat.com",
+     "url": "https://www.siasat.com/us-embassy-in-riyadh-hit-fire-reported-as-saudi-arabia-issues-alert-3612170/"
+    },
+    {
+     "outlet": "deccanchronicle.com",
+     "url": "https://www.deccanchronicle.com/world/drones-strike-us-embassy-in-riyadh-three-times-fire-reported-2019386"
+    },
+    {
+     "outlet": "newsroomamerica.com",
+     "url": "https://newsroomamerica.com/a/KVhTJ4pnQhuiVG9vC3WaqcFJIiE/us-embassy-in-riyadh-hit-by-drones-as-iran-launches-counterattacks-after-new-us.html"
+    }
+   ]
+  },
+  {
+   "id": "e6628fd06bc9ac70ea855f281a67f866c3131e20",
+   "title": "Iran ‘Ready for War,’ Foreign Minister Says, as Trump Considers Renewed Strikes",
+   "url": "https://www.nytimes.com/2026/12/31/world/middleeast/iran-war-reaction-trump-us-strikes.html",
+   "outlet": "nytimes.com",
+   "published_at": "2027-01-02T10:15:00Z",
+   "image": "https://static01.nyt.com/images/2026/12/31/multimedia/31int-Iran-Reaction-gthz/31int-Iran-Reaction-gthz-mediumSquareAt3X.jpg",
+   "description": "The comments by the Iranian minister, Abbas Araghchi, came after reports that President Trump was thinking about new military action.",
+   "topic": "world",
+   "kind": "wire_copy",
+   "score": 17.37,
+   "newsworthiness": 4,
+   "relevance": 5,
+   "outlet_count": 14,
+   "also_reported_by": [
+    {
+     "outlet": "freemalaysiatoday.com",
+     "url": "https://www.freemalaysiatoday.com/category/world/2027/01/02/iran-will-defend-itself-against-us-attacks-with-full-force-says-araghchi"
+    },
+    {
+     "outlet": "scmp.com",
+     "url": "https://www.scmp.com/week-asia/politics/article/3379989/no-war-no-peace-iran-braces-status-quo-even-renewed-fighting-looms"
+    },
+    {
+     "outlet": "axios.com",
+     "url": "https://www.axios.com/2026/12/31/trump-iran-war-major-combat-decision"
+    },
+    {
+     "outlet": "bbc.co.uk",
+     "url": "https://www.bbc.co.uk/news/articles/ckeqqr4qwpv7o?at_medium=RSS&at_campaign=rss"
+    },
+    {
+     "outlet": "thehill.com",
+     "url": "https://thehill.com/homenews/administration/6311298-trump-iran-misbehaving-nothing-imminent/"
+    },
+    {
+     "outlet": "japantimes.co.jp",
+     "url": "https://www.japantimes.co.jp/news/2027/01/01/world/politics/trump-iran-strikes-talks/"
+    },
+    {
+     "outlet": "abcnews.com",
+     "url": "https://abcnews.com/International/live-updates/iran-live-updates-bulk-carrier-hit-projectile-strait/?id=139085063"
+    },
+    {
+     "outlet": "chinamil.com.cn",
+     "url": "http://eng.chinamil.com.cn/2025xb/W/N/16509160.html"
+    },
+    {
+     "outlet": "lbc.co.uk",
+     "url": "https://www.lbc.co.uk/article/iran-trump-war-attack-5HjdqBP_2/"
+    },
+    {
+     "outlet": "manilatimes.net",
+     "url": "https://www.manilatimes.net/2027/01/01/world/trump-says-no-attacks-imminent-but-iran-is-misbehaving/2499796"
+    }
+   ]
+  },
+  {
+   "id": "c64f39ae136eaf9dd2503c3710e9bf0c5305a587",
+   "title": "US raises tariffs on Canadian vehicles, auto parts",
+   "url": "https://www.dw.com/en/us-raises-tariffs-on-canadian-vehicles-auto-parts/a-80329986?maca=en-rss-en-all-1573-rdf",
+   "outlet": "dw.com",
+   "published_at": "2027-01-02T10:00:00Z",
+   "image": "https://static.dw.com/image/72109683_6.jpg",
+   "description": "Canada's Prime Minister Mark Carney slammed US President Donald Trump's move, saying the tariff hike violates a trade agreement.",
+   "topic": "business",
+   "kind": "original_reporting",
+   "score": 17.36,
+   "newsworthiness": 4,
+   "relevance": 5,
+   "outlet_count": 14,
+   "also_reported_by": [
+    {
+     "outlet": "kenya-today.com",
+     "url": "https://kenya-today.com/report-trump-hikes-tariffs-on-canadian-cars-and-parts-to-35-as-trade-dispute-deepens-50214/"
+    },
+    {
+     "outlet": "sydneysun.com",
+     "url": "http://www.sydneysun.com/news/279536580/canadian-pm-warns-of-action-against-us-auto-tariffs"
+    },
+    {
+     "outlet": "cbsnews.com",
+     "url": "https://www.cbsnews.com/news/trump-canada-auto-steel-tariffs-jan-1/"
+    },
+    {
+     "outlet": "cnbc.com",
+     "url": "https://www.cnbc.com/2026/12/31/trump-canada-auto-tariffs.html"
+    },
+    {
+     "outlet": "scmp.com",
+     "url": "https://www.scmp.com/news/world/united-states-canada/article/3380005/trump-raises-canada-auto-tariffs-35-escalating-trade-tensions"
+    },
+    {
+     "outlet": "nbcnews.com",
+     "url": "https://www.nbcnews.com/video/trump-announces-35-tariff-on-canadian-cars-and-auto-parts-276155461768"
+    },
+    {
+     "outlet": "motor1.com",
+     "url": "https://www.motor1.com/news/820592/trump-canada-auto-tariff/"
+    },
+    {
+     "outlet": "hurriyetdailynews.com",
+     "url": "https://www.hurriyetdailynews.com/trump-boosts-tariff-on-autos-from-canada-to-35-pct-from-25-pct-in-latest-protectionist-move-231278"
+    },
+    {
+     "outlet": "bbc.co.uk",
+     "url": "https://www.bbc.co.uk/news/articles/cxr556j571y1o?at_medium=RSS&at_campaign=rss"
+    },
+    {
+     "outlet": "japantimes.co.jp",
+     "url": "https://www.japantimes.co.jp/business/2027/01/01/economy/us-raises-tariff-canadian-cars/"
+    }
+   ]
+  },
+  {
+   "id": "27515bbcde2ab3a99beb67b0e9e061b237938a40",
+   "title": "Jordan says it is facing a missile attack.",
+   "url": "https://www.nytimes.com/live/2027/01/01/world/iran-war-trump-strikes/jordan-says-it-is-facing-a-missile-attack",
+   "outlet": "nytimes.com",
+   "published_at": "2027-01-02T01:49:29Z",
+   "image": null,
+   "description": "",
+   "topic": "world",
+   "kind": "original_reporting",
+   "score": 17.11,
+   "newsworthiness": 5,
+   "relevance": 5,
+   "outlet_count": 1,
+   "also_reported_by": []
+  },
+  {
+   "id": "2494ac1af940d85e4cf44b460e414106cef9b165",
+   "title": "IDF Says More Than 200 Israeli Aircraft Took Part In Opening Strikes On Iran",
+   "url": "https://www.i24news.tv/en/news/israel/defense/artc-idf-says-more-than-200-israeli-aircraft-took-part-in-opening-strikes-on-iran",
+   "outlet": "i24news.tv",
+   "published_at": "2027-01-02T11:15:00Z",
+   "image": "https://cdn.i24news.tv/uploads/23/00/77/29/70/89/09/a8/83/a7/65/28/2e/fc/fe/1b/23007729708909a883a765282efcfe1b.jpg",
+   "description": "The Israeli military said the aircraft dropped about 500 munitions on dozens of targets, including ballistic missile command centers, launch sites and air defenses",
+   "topic": "world",
+   "kind": "original_reporting",
+   "score": 17.01,
+   "newsworthiness": 5,
+   "relevance": 5,
+   "outlet_count": 4,
+   "also_reported_by": [
+    {
+     "outlet": "jpost.com",
+     "url": "https://www.jpost.com/israel-news/defense-news/article-920101"
+    },
+    {
+     "outlet": "orissapost.com",
+     "url": "https://www.orissapost.com/israel-confirms-strike-targeting-irans-supreme-leader-mojtaba-khamenei-in-mashhad/"
+    },
+    {
+     "outlet": "prokerala.com",
+     "url": "https://www.prokerala.com/news/articles/a1856477.html"
+    }
+   ]
+  },
+  {
+   "id": "01f0d4c07982ab27d9352dc22d0848a03e93ee54",
+   "title": "Storm batters California with flash floods, tornadoes and a blizzard",
+   "url": "https://www.cbsnews.com/news/california-weather-storm-west-coast-rose-bowl/",
+   "outlet": "cbsnews.com",
+   "published_at": "2027-01-02T10:51:47Z",
+   "image": "https://assets3.cbsnewsstatic.com/hub/i/r/2027/01/02/79dda53e-3c76-40fc-8663-48f376611fc6/thumbnail/1200x630/97f6aa541082847c48344c78e4f7f143/ap27002009279612.jpg",
+   "description": "Extreme weather including tornadoes slammed California on New Year's Day, leading officials to cancel the Rose Bowl Game.",
+   "topic": "climate",
+   "kind": "original_reporting",
+   "score": 16.99,
+   "newsworthiness": 4,
+   "relevance": 5,
+   "outlet_count": 8,
+   "also_reported_by": [
+    {
+     "outlet": "nbcnews.com",
+     "url": "https://www.nbcnews.com/nightly-news/video/home-swept-away-in-dangerous-california-storm-276183621523"
+    },
+    {
+     "outlet": "pbs.org",
+     "url": "https://www.pbs.org/newshour/show/storm-system-brings-flooding-tornadoes-to-southern-california"
+    },
+    {
+     "outlet": "bbc.co.uk",
+     "url": "https://www.bbc.co.uk/news/articles/cw622g1xkmn2o?at_medium=RSS&at_campaign=rss"
+    },
+    {
+     "outlet": "france24.com",
+     "url": "https://www.france24.com/en/americas/20261231-floods-mudslides-and-a-tornado-new-year-s-storms-cause-chaos-across-california"
+    },
+    {
+     "outlet": "breakingnews.ie",
+     "url": "https://www.breakingnews.ie/world/powerful-storm-hits-california-and-disrupts-new-years-eve-for-millions-1160570971.html"
+    },
+    {
+     "outlet": "irishtimes.com",
+     "url": "https://www.irishtimes.com/world/us/2027/01/01/powerful-storm-hits-california-and-disrupts-new-years-eve-for-millions/"
+    },
+    {
+     "outlet": "nwaonline.com",
+     "url": "https://www.nwaonline.com/news/2027/jan/02/powerful-winter-storm-hits-california/"
+    }
+   ]
+  },
+  {
+   "id": "33fe0889d7b9838b27bcc790f1731bbe6e71697b",
+   "title": "Read: White House declassifies intelligence documents on Iran",
+   "url": "https://thehill.com/homenews/administration/6312502-white-house-releases-iran-documents/",
+   "outlet": "thehill.com",
+   "published_at": "2027-01-02T11:15:00Z",
+   "image": "https://thehill.com/wp-content/uploads/sites/2/2027/01/AP27001078310663-e1798861618641.jpg?w=900",
+   "description": "A White House released four pages of previously classified Iran war intelligence documents Friday night after the Trump administration launched a new wave of attacks against the Islamic Republic. T…",
+   "topic": "world",
+   "kind": "original_reporting",
+   "score": 16.8,
+   "newsworthiness": 4,
+   "relevance": 5,
+   "outlet_count": 6,
+   "also_reported_by": [
+    {
+     "outlet": "jutarnji.hr",
+     "url": "https://www.jutarnji.hr/vijesti/svijet/bijela-kuca-iran-je-pripremao-atentat-na-trumpa-15779766"
+    },
+    {
+     "outlet": "cbsnews.com",
+     "url": "https://www.cbsnews.com/news/trump-new-iran-strikes-white-house-declassifies-report/"
+    },
+    {
+     "outlet": "nytimes.com",
+     "url": "https://www.nytimes.com/2027/01/01/us/politics/trump-iran-intelligence.html"
+    },
+    {
+     "outlet": "wn.com",
+     "url": "https://article.wn.com/view/2027/01/02/Trump_Declassifies_Sensitive_Intelligence_on_Iran_9/"
+    },
+    {
+     "outlet": "businesstoday.in",
+     "url": "https://www.businesstoday.in/world/story/trump-in-crosshairs-threats-to-us-officials-white-house-declassifies-explosive-iran-intelligence-reports-576816-2027-01-02"
+    }
+   ]
+  },
+  {
+   "id": "dfcd8f8bbe29364cf581e51f8ec23ba939f1daa7",
+   "title": "Trump slaps 15% tariff on copper imports",
+   "url": "https://www.scmp.com/news/world/united-states-canada/article/3379962/trump-slaps-15-tariff-copper-imports",
+   "outlet": "scmp.com",
+   "published_at": "2027-01-01T03:54:21Z",
+   "image": "https://cdn.i-scmp.com/sites/default/files/styles/1280x720/public/d8/images/canvas/2026/12/31/9fc4bc99-aebc-4817-85b7-c92c94e0830a_6fd7aee3.jpg?itok=abC0yq7Y&v=1798713110",
+   "description": "The new tariff takes effect from Friday and will double to 30 per cent in January 2028.",
+   "topic": "business",
+   "kind": "original_reporting",
+   "score": 16.73,
+   "newsworthiness": 4,
+   "relevance": 5,
+   "outlet_count": 22,
+   "also_reported_by": [
+    {
+     "outlet": "abcnews.com",
+     "url": "https://abcnews.com/Business/wireStory/trump-hits-copper-15-tariff-potentially-adding-inflationary-139284211"
+    },
+    {
+     "outlet": "cnbc.com",
+     "url": "https://www.cnbc.com/2026/12/31/copper-prices-trump-tariff.html"
+    },
+    {
+     "outlet": "midweekherald.co.uk",
+     "url": "https://www.midweekherald.co.uk/news/national/26857076.mining-shares-rally-trumps-copper-tariffs-send-prices-rising/"
+    },
+    {
+     "outlet": "worcesternews.co.uk",
+     "url": "https://www.worcesternews.co.uk/news/national/26857076.mining-shares-rally-trumps-copper-tariffs-send-prices-rising/"
+    },
+    {
+     "outlet": "rutland-times.co.uk",
+     "url": "https://www.rutland-times.co.uk/national/mining-shares-rally-as-trump-s-copper-tariffs-send-prices-rising-176078/"
+    },
+    {
+     "outlet": "eveningnews24.co.uk",
+     "url": "https://www.eveningnews24.co.uk/news/national/26857076.mining-shares-rally-trumps-copper-tariffs-send-prices-rising/"
+    },
+    {
+     "outlet": "eadt.co.uk",
+     "url": "https://www.eadt.co.uk/news/national/26857076.mining-shares-rally-trumps-copper-tariffs-send-prices-rising/"
+    },
+    {
+     "outlet": "northwichguardian.co.uk",
+     "url": "https://www.northwichguardian.co.uk/news/national/26857076.mining-shares-rally-trumps-copper-tariffs-send-prices-rising/"
+    },
+    {
+     "outlet": "hertsad.co.uk",
+     "url": "https://www.hertsad.co.uk/news/national/26857076.mining-shares-rally-trumps-copper-tariffs-send-prices-rising/"
+    },
+    {
+     "outlet": "ledburyreporter.co.uk",
+     "url": "https://www.ledburyreporter.co.uk/news/national/26857076.mining-shares-rally-trumps-copper-tariffs-send-prices-rising/"
+    }
+   ]
+  },
+  {
+   "id": "5fc49fd0df5e9918c2a4af015d66fb3445a34174",
+   "title": "Newsom Opts California Into Trump’s Federal School Choice Program",
+   "url": "https://www.nytimes.com/2026/12/31/us/newsom-california-trump-school-vouchers.html",
+   "outlet": "nytimes.com",
+   "published_at": "2027-01-01T21:33:12Z",
+   "image": "https://static01.nyt.com/images/2026/12/28/multimedia/28nat-newsom-vouchers-qwtk/28nat-newsom-vouchers-qwtk-mediumSquareAt3X.jpg",
+   "description": "Several other Democratic governors have signed up for the program, which has divided the party. The federal scholarships will allow families to use taxpayer dollars for private schools, among other options.",
+   "topic": "politics",
+   "kind": "original_reporting",
+   "score": 16.66,
+   "newsworthiness": 4,
+   "relevance": 5,
+   "outlet_count": 11,
+   "also_reported_by": [
+    {
+     "outlet": "pbs.org",
+     "url": "https://www.pbs.org/newshour/nation/newsom-opts-california-into-federal-school-choice-program-dividing-democrats"
+    },
+    {
+     "outlet": "4029tv.com",
+     "url": "https://www.4029tv.com/article/new-education-tax-credit-launches-jan-1-but-some-states-are-opting-out/74820650"
+    },
+    {
+     "outlet": "wvtm13.com",
+     "url": "https://www.wvtm13.com/article/new-education-tax-credit-launches-jan-1-but-some-states-are-opting-out/74820650"
+    },
+    {
+     "outlet": "wisn.com",
+     "url": "https://www.wisn.com/article/new-education-tax-credit-launches-jan-1-but-some-states-are-opting-out/74820650"
+    },
+    {
+     "outlet": "wdsu.com",
+     "url": "https://www.wdsu.com/article/new-education-tax-credit-launches-jan-1-but-some-states-are-opting-out/74820650"
+    },
+    {
+     "outlet": "wjcl.com",
+     "url": "https://www.wjcl.com/article/new-education-tax-credit-launches-jan-1-but-some-states-are-opting-out/74820650"
+    },
+    {
+     "outlet": "wyff4.com",
+     "url": "https://www.wyff4.com/article/new-education-tax-credit-launches-jan-1-but-some-states-are-opting-out/74820650"
+    },
+    {
+     "outlet": "wesh.com",
+     "url": "https://www.wesh.com/article/new-education-tax-credit-launches-jan-1-but-some-states-are-opting-out/74820650"
+    },
+    {
+     "outlet": "kmbc.com",
+     "url": "https://www.kmbc.com/article/new-education-tax-credit-launches-jan-1-but-some-states-are-opting-out/74820650"
+    },
+    {
+     "outlet": "gulfcoastnewsnow.com",
+     "url": "https://www.gulfcoastnewsnow.com/article/new-education-tax-credit-launches-jan-1-but-some-states-are-opting-out/74820650"
+    }
+   ]
+  },
+  {
+   "id": "e5540ec8b0e321c20bbd4acbcb1b75b50612b09c",
+   "title": "North Korean leader condemns U.S. over Cuba strike and vows to expand nuclear arsenal",
+   "url": "https://www.pbs.org/newshour/world/north-korean-leader-condemns-u-s-over-cuba-strike-and-vows-to-expand-nuclear-arsenal",
+   "outlet": "pbs.org",
+   "published_at": "2027-01-01T10:30:00Z",
+   "image": "https://d3i6fh83elv35t.cloudfront.net/static/2026/12/AP26356021739775-1024x680.jpg",
+   "description": "North Korean leader Kim Jong Un vowed to further expand his nuclear forces and “permanently cement” the country as a nuclear weapons state.",
+   "topic": "world",
+   "kind": "original_reporting",
+   "score": 16.58,
+   "newsworthiness": 4,
+   "relevance": 5,
+   "outlet_count": 18,
+   "also_reported_by": [
+    {
+     "outlet": "aljazeera.com",
+     "url": "https://www.aljazeera.com/news/2027/1/1/kim-jong-un-urges-cuba-to-safeguard-its-sovereignty-following-us-strikes?traffic_source=rss"
+    },
+    {
+     "outlet": "bignewsnetwork.com",
+     "url": "http://www.caribbeanherald.com/news/279536817/kim-jong-un-expresses-solidarity-with-cuba-urges-defence-of-sovereignty-amid-us-military-action"
+    },
+    {
+     "outlet": "scmp.com",
+     "url": "https://www.scmp.com/week-asia/politics/article/3379784/after-cuba-north-koreas-nuclear-renewal-raises-us-deterrence-doubts"
+    },
+    {
+     "outlet": "nytimes.com",
+     "url": "https://www.nytimes.com/2026/12/29/world/asia/north-korea-missiles-trump-cuba.html"
+    },
+    {
+     "outlet": "wyff4.com",
+     "url": "https://www.wyff4.com/article/kim-jong-un-condemns-us-strikes-cuba/74815870"
+    },
+    {
+     "outlet": "4029tv.com",
+     "url": "https://www.4029tv.com/article/kim-jong-un-condemns-us-strikes-cuba/74815870"
+    },
+    {
+     "outlet": "wisn.com",
+     "url": "https://www.wisn.com/article/kim-jong-un-condemns-us-strikes-cuba/74815870"
+    },
+    {
+     "outlet": "wmtw.com",
+     "url": "https://www.wmtw.com/article/kim-jong-un-condemns-us-strikes-cuba/74815870"
+    },
+    {
+     "outlet": "nbcdfw.com",
+     "url": "https://www.nbcdfw.com/news/national-international/north-korean-kim-jong-un-condemns-us-over-cuba/4122932/"
+    },
+    {
+     "outlet": "ewn.co.za",
+     "url": "https://www.ewn.co.za/north-korea-condemns-us-violation-of-cuba-sovereignty/"
+    }
+   ]
+  },
+  {
+   "id": "18c00a8b85ed6baaa0d39391254d828f5b470349",
+   "title": "Rep. Ro Khanna says Trump articles of impeachment will be filed on Jan. 3",
+   "url": "https://www.nbcnews.com/politics/congress/ro-khanna-trump-articles-impeachment-iran-cuba-rcna617428",
+   "outlet": "nbcnews.com",
+   "published_at": "2027-01-02T11:15:00Z",
+   "image": "https://media-cldnry.s-nbcnews.com/image/upload/t_fit_1500w/rockcms/2027-01/270101-donald-trump-ww-1857-aa89cf.jpg",
+   "description": "The Democratic congressman from California said he is working with Rep.-elect Angela Gonzales-Torres on the effort after Trump launched attacks on Cuba and Iran.",
+   "topic": "politics",
+   "kind": "original_reporting",
+   "score": 16.51,
+   "newsworthiness": 4,
+   "relevance": 5,
+   "outlet_count": 4,
+   "also_reported_by": [
+    {
+     "outlet": "thehill.com",
+     "url": "https://thehill.com/the-120/6312330-khanna-gonzales-torres-impeach-trump/"
+    },
+    {
+     "outlet": "nytimes.com",
+     "url": "https://www.nytimes.com/live/2027/01/01/world/iran-war-trump-strikes/khanna-calls-for-impeachment-articles-against-trump"
+    },
+    {
+     "outlet": "iheart.com",
+     "url": "https://wiba.iheart.com/content/2027-01-02-california-congressman-khanna-calls-for-trump-impeachment/"
+    }
+   ]
+  },
+  {
+   "id": "fa359b2db95fcba10384b0b774bad422987ad813",
+   "title": "Gaza deaths under Israel’s new government pass 100 after deadly strikes",
+   "url": "https://www.scmp.com/news/world/middle-east/article/3380114/gaza-deaths-under-israels-new-government-pass-100-after-deadly-strikes",
+   "outlet": "scmp.com",
+   "published_at": "2027-01-02T11:00:00Z",
+   "image": "https://cdn.i-scmp.com/sites/default/files/styles/1280x720/public/d8/images/canvas/2027/01/02/252cf7f4-c048-4c6f-8deb-635d27570e13_c09912b6.jpg?itok=JxIrFz7e&v=1798871593",
+   "description": "A four-year-old boy and the son of Deir al-Balah’s mayor were among the dead as Israel’s military said it was targeting militants.",
+   "topic": "world",
+   "kind": "original_reporting",
+   "score": 16.5,
+   "newsworthiness": 4,
+   "relevance": 5,
+   "outlet_count": 4,
+   "also_reported_by": [
+    {
+     "outlet": "decaturdaily.com",
+     "url": "https://www.decaturdaily.com/news/other_news/international/israeli-strikes-across-gaza-kill-at-least-18/article_16e50f45-ffaf-4a85-90cc-ef44434bc2a7.html"
+    },
+    {
+     "outlet": "nytimes.com",
+     "url": "https://www.nytimes.com/2027/01/01/world/middleeast/gaza-israel-strikes.html"
+    },
+    {
+     "outlet": "latintimes.com",
+     "url": "https://www.latintimes.com/gaza-deaths-iran-tanker-fires-hormuz-talks-603824"
+    }
+   ]
+  },
+  {
+   "id": "9099d66129db8f6a37dac9a31c119d10577e48de",
+   "title": "Deadly Airstrikes Sweep Iraq as U.S. Embassy Comes Under Attack",
+   "url": "https://oilprice.com/Latest-Energy-News/World-News/Deadly-Airstrikes-Sweep-Iraq-as-US-Embassy-Comes-Under-Attack.html",
+   "outlet": "oilprice.com",
+   "published_at": "2027-01-02T10:15:00Z",
+   "image": "https://d32r1sh890xpii.cloudfront.net/news/1200x675/2027-01-02_70wbdxzgt1.jpg",
+   "description": "A wave of airstrikes has hit Iraq as renewed fighting between the U.S., Israel, and Iran quickly spills over into the wider Middle East.",
+   "topic": "world",
+   "kind": "original_reporting",
+   "score": 16.46,
+   "newsworthiness": 5,
+   "relevance": 5,
+   "outlet_count": 2,
+   "also_reported_by": [
+    {
+     "outlet": "azernews.az",
+     "url": "https://www.azernews.az/region/270294.html"
+    }
+   ]
+  },
+  {
+   "id": "6e412db557531862b0e7b2e91868da5768c314b7",
+   "title": "China making strides in options for invading Taiwan, Pentagon report says",
+   "url": "https://www.japantimes.co.jp/news/2026/12/30/asia-pacific/pentagon-china-military-power-2026-taiwan/",
+   "outlet": "japantimes.co.jp",
+   "published_at": "2027-01-01T11:15:00Z",
+   "image": "https://www.japantimes.co.jp/japantimes/uploads/images/2026/12/30/581865.jpg",
+   "description": "The U.S. Defense Department also hinted that its earlier estimate of China possessing 1,000 nuclear warheads by 2030 was now in question.",
+   "topic": "world",
+   "kind": "original_reporting",
+   "score": 16.3,
+   "newsworthiness": 4,
+   "relevance": 5,
+   "outlet_count": 12,
+   "also_reported_by": [
+    {
+     "outlet": "thestar.com.my",
+     "url": "https://www.thestar.com.my/aseanplus/aseanplus-news/2027/01/01/chinas-military-build-up-raises-crisis-risk-with-us-and-allies-pentagon-warns"
+    },
+    {
+     "outlet": "cnbc.com",
+     "url": "https://www.cnbc.com/2026/12/31/china-taiwan-military-us-pentagon-report.html"
+    },
+    {
+     "outlet": "abcnews.com",
+     "url": "https://abcnews.com/International/wireStory/pentagon-china-advanced-military-capabilities-concerns-grow-taiwan-139255929"
+    },
+    {
+     "outlet": "blueprint.ng",
+     "url": "https://blueprint.ng/china-advances-military-capabilities-as-concerns-grow-over-taiwan/"
+    },
+    {
+     "outlet": "taipeitimes.com",
+     "url": "https://www.taipeitimes.com/News/front/archives/2026/12/30/2003870349"
+    },
+    {
+     "outlet": "bnn-news.com",
+     "url": "https://bnn-news.com/world/pentagon-china-is-strengthening-its-capabilities-to-invade-taiwan-k8wey3f"
+    },
+    {
+     "outlet": "winnipegfreepress.com",
+     "url": "https://www.winnipegfreepress.com/world/2026/12/30/pentagon-says-china-has-advanced-its-military-capabilities-as-concerns-grow-over-taiwan"
+    },
+    {
+     "outlet": "goskagit.com",
+     "url": "http://www.goskagit.com/news/world/pentagon-says-china-has-advanced-its-military-capabilities-as-concerns-grow-over-taiwan/article_aefeb6b6-9c95-5daa-8c4c-c34d98e36fed.html"
+    },
+    {
+     "outlet": "koreaherald.com",
+     "url": "https://www.koreaherald.com/article/10984625"
+    },
+    {
+     "outlet": "clickondetroit.com",
+     "url": "https://www.clickondetroit.com/news/world/2026/12/30/pentagon-says-china-has-advanced-its-military-capabilities-as-concerns-grow-over-taiwan/"
+    }
+   ]
+  },
+  {
+   "id": "17a65475ef9c5e2a99ab20e6d0653ba910c46581",
+   "title": "Burnham urged alternative to Iran strikes in Trump call, No 10 says",
+   "url": "https://www.bbc.co.uk/news/articles/cv4gg681zw37o?at_medium=RSS&at_campaign=rss",
+   "outlet": "bbc.co.uk",
+   "published_at": "2027-01-02T11:15:00Z",
+   "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/e1ce/live/b1c52810-0638-11f2-b462-6bbda1ac84cb.jpg",
+   "description": "BBC News has been told British bases were not used in the US strikes on Friday evening.",
+   "topic": "world",
+   "kind": "original_reporting",
+   "score": 16.3,
+   "newsworthiness": 3,
+   "relevance": 5,
+   "outlet_count": 48,
+   "also_reported_by": [
+    {
+     "outlet": "gazetteandherald.co.uk",
+     "url": "https://www.gazetteandherald.co.uk/news/national/26860073.trump-warns-strikes-iran-not-finished-amid-burnhams-appeal-restraint/"
+    },
+    {
+     "outlet": "middleeasteye.net",
+     "url": "https://www.middleeasteye.net/news/iran-war-burnham-urged-trump-not-strike-will-us-use-britain-bases"
+    },
+    {
+     "outlet": "northwalespioneer.co.uk",
+     "url": "https://www.northwalespioneer.co.uk/news/national/26860073.trump-warns-strikes-iran-not-finished-amid-burnhams-appeal-restraint/"
+    },
+    {
+     "outlet": "aol.co.uk",
+     "url": "https://www.aol.co.uk/articles/andy-burnham-urged-donald-trump-085512000.html"
+    },
+    {
+     "outlet": "elystandard.co.uk",
+     "url": "https://www.elystandard.co.uk/news/national/26860073.trump-warns-strikes-iran-not-finished-amid-burnhams-appeal-restraint/"
+    },
+    {
+     "outlet": "countytimes.co.uk",
+     "url": "https://www.countytimes.co.uk/news/national/26860073.trump-warns-strikes-iran-not-finished-amid-burnhams-appeal-restraint/"
+    },
+    {
+     "outlet": "chelmsfordcitynews.co.uk",
+     "url": "https://www.chelmsfordcitynews.co.uk/news/national/26860073.trump-warns-strikes-iran-not-finished-amid-burnhams-appeal-restraint/"
+    },
+    {
+     "outlet": "ledburyreporter.co.uk",
+     "url": "https://www.ledburyreporter.co.uk/news/national/26860073.trump-warns-strikes-iran-not-finished-amid-burnhams-appeal-restraint/"
+    },
+    {
+     "outlet": "eveshamjournal.co.uk",
+     "url": "https://www.eveshamjournal.co.uk/news/national/26860073.trump-warns-strikes-iran-not-finished-amid-burnhams-appeal-restraint/"
+    },
+    {
+     "outlet": "harwichandmanningtreestandard.co.uk",
+     "url": "https://www.harwichandmanningtreestandard.co.uk/news/national/26860073.trump-warns-strikes-iran-not-finished-amid-burnhams-appeal-restraint/"
+    }
+   ]
+  },
+  {
+   "id": "7ab4ae13d6a98afdc8e001cf83900c5ef6b1c815",
+   "title": "Intelligence cited by Trump involved lethal plotting against U.S. officials.",
+   "url": "https://www.nytimes.com/live/2027/01/01/world/iran-war-trump-strikes/intelligence-cited-by-trump-involved-lethal-plotting-against-us-officials",
+   "outlet": "nytimes.com",
+   "published_at": "2027-01-02T11:00:00Z",
+   "image": null,
+   "description": "",
+   "topic": "world",
+   "kind": "wire_copy",
+   "score": 16.29,
+   "newsworthiness": 4,
+   "relevance": 5,
+   "outlet_count": 3,
+   "also_reported_by": [
+    {
+     "outlet": "nypost.com",
+     "url": "https://nypost.com/2027/01/02/us-news/iran-was-accelerating-plots-to-kill-trump-first-family-and-senior-us-officials-before-airstrikes-mike-waltz-says/"
+    },
+    {
+     "outlet": "ammonnews.net",
+     "url": "http://en.ammonnews.net/article/98747"
+    }
+   ]
+  },
+  {
+   "id": "b31575be8eec84d21b7adbc7d1c7a8028f0accce",
+   "title": "Mike Waltz becomes White House press secretary as Trump weighs escalation in Cuba, Iran",
+   "url": "https://www.pbs.org/newshour/politics/mike-waltz-becomes-white-house-press-secretary-as-trump-weighs-escalation-in-cuba-iran",
+   "outlet": "pbs.org",
+   "published_at": "2027-01-02T11:00:00Z",
+   "image": "https://d3i6fh83elv35t.cloudfront.net/static/2027/01/2026-12-22T235149Z_922333448_HP1EMCM1UAA17_RTRMADP_3_USA-TRUMP-1-1024x720.jpg",
+   "description": "WEST PALM BEACH, Florida (AP) — Mike Waltz wasn't President Donald Trump's official spokesperson yet, but there he was at the microphone, cameras rolling, fiercely defending the administration. Facing global uproar over Trump's military strikes on Cuba, Waltz took the floor at a United Nations Security Council meeting to counterpunch critics and joust with Cuban officials. Later in television interviews, he echoed Trump's rationale in arguing that Cuba is a national security threat to the",
+   "topic": "politics",
+   "kind": "wire_copy",
+   "score": 16.29,
+   "newsworthiness": 4,
+   "relevance": 5,
+   "outlet_count": 3,
+   "also_reported_by": [
+    {
+     "outlet": "independent.co.uk",
+     "url": "https://www.independent.co.uk/news/world/americas/us-politics/mike-waltz-press-secretary-trump-cuba-strikes-b3111186.html"
+    },
+    {
+     "outlet": "decaturdaily.com",
+     "url": "https://www.decaturdaily.com/news/other_news/national/mike-waltz-becomes-white-house-press-secretary-as-trump-weighs-escalation-in-cuba-iran/article_39d971b7-c026-4a85-92d3-64aca7729c97.html"
+    }
+   ]
+  },
+  {
+   "id": "7422e6c93c2723fff6c269b3873893de0e46e8f9",
+   "title": "Iraq’s military command reports attacks on sites belonging to a militia linked to Iran.",
+   "url": "https://www.nytimes.com/live/2027/01/01/world/iran-war-trump-strikes/iraqs-military-command-reports-attacks-on-sites-belonging-to-a-militia-linked-to-iran",
+   "outlet": "nytimes.com",
+   "published_at": "2027-01-02T10:30:00Z",
+   "image": "https://static01.nyt.com/images/2027/01/01/multimedia/01iran-blog-live-ru-ptgv/01iran-blog-live-ru-ptgv-mediumSquareAt3X.jpg",
+   "description": "",
+   "topic": "world",
+   "kind": "wire_copy",
+   "score": 16.27,
+   "newsworthiness": 4,
+   "relevance": 5,
+   "outlet_count": 3,
+   "also_reported_by": [
+    {
+     "outlet": "al-monitor.com",
+     "url": "https://www.al-monitor.com/originals/2027/01/least-10-killed-strikes-iraqs-popular-mobilisation-forces"
+    },
+    {
+     "outlet": "en.apa.az",
+     "url": "https://en.apa.az/asia/ten-killed-in-strikes-on-popular-mobilization-forces-in-iraq-545775"
+    }
+   ]
+  },
+  {
+   "id": "8016aa1cd39bbf3f75d8e17a2da56f49c8d62126",
+   "title": "6 killed in Bangladesh clashes after Hasina’s failed bid to return",
+   "url": "https://www.scmp.com/news/asia/south-asia/article/3380105/6-killed-bangladesh-clashes-after-hasinas-failed-bid-return",
+   "outlet": "scmp.com",
+   "published_at": "2027-01-02T11:15:00Z",
+   "image": "https://cdn.i-scmp.com/sites/default/files/styles/1280x720/public/d8/images/canvas/2027/01/02/0773ca51-106f-4b65-b59c-188d9fcbce7e_b71e2a60.jpg?itok=qPOagrFY&v=1798863593",
+   "description": "Authorities banned gatherings in Gopalganj after security forces opened fire on protesters opposing a crackdown on the ex-leader’s supporters.",
+   "topic": "world",
+   "kind": "original_reporting",
+   "score": 16.24,
+   "newsworthiness": 4,
+   "relevance": 4,
+   "outlet_count": 11,
+   "also_reported_by": [
+    {
+     "outlet": "openthemagazine.com",
+     "url": "https://openthemagazine.com/world/sheikh-hasinas-supporters-clash-with-bangladesh-forces-6-killed-as-awami-league-calls-48-hour-strike"
+    },
+    {
+     "outlet": "clickondetroit.com",
+     "url": "https://www.clickondetroit.com/news/2027/01/02/6-killed-20-hurt-in-latest-violence-in-bangladesh-after-ex-premiers-failed-bid-to-end-exile/"
+    },
+    {
+     "outlet": "fox21online.com",
+     "url": "https://www.fox21online.com/news/us-world/6-killed-20-hurt-in-latest-violence-in-bangladesh-after-ex-premiers-failed-bid-to/article_c44a6aba-d3a4-52b4-a490-a7e9153243f2.html"
+    },
+    {
+     "outlet": "clickorlando.com",
+     "url": "https://www.clickorlando.com/news/2027/01/02/6-killed-20-hurt-in-latest-violence-in-bangladesh-after-ex-premiers-failed-bid-to-end-exile/"
+    },
+    {
+     "outlet": "thegazette.com",
+     "url": "http://www.thegazette.com/news/world/6-killed-20-hurt-in-latest-violence-in-bangladesh-after-ex-premiers-failed-bid-to/article_f3305bc8-535e-5710-a7dd-3c5db65bf30d.html"
+    },
+    {
+     "outlet": "news4jax.com",
+     "url": "https://www.news4jax.com/news/2027/01/02/6-killed-20-hurt-in-latest-violence-in-bangladesh-after-ex-premiers-failed-bid-to-end-exile/"
+    },
+    {
+     "outlet": "dailyadvance.com",
+     "url": "http://www.dailyadvance.com/news/world/6-killed-20-hurt-in-latest-violence-in-bangladesh-after-ex-premiers-failed-bid-to/article_1122e64a-dfba-5a09-9246-ca08a4a5c034.html"
+    },
+    {
+     "outlet": "webindia123.com",
+     "url": "https://news.webindia123.com/news/Articles/Asia/20270102/4539574.html"
+    },
+    {
+     "outlet": "ecr.co.za",
+     "url": "https://www.ecr.co.za/news/news/bangladesh-clashes-six-killed-/"
+    },
+    {
+     "outlet": "dailydispatch.co.za",
+     "url": "https://dailydispatch.co.za/news/world-news/2027-01-02-six-dead-in-bangladesh-clashes-in-ex-pm-hasina-s-home-district/"
+    }
+   ]
+  },
+  {
+   "id": "b7fb8b382c6c61644310b34fd7731cb270f3a6d6",
+   "title": "Tech CEOs to testify in Democrats’ first major AI hearing for new Congress",
+   "url": "https://www.nbcnews.com/business/corporations/musk-altman-zuckerberg-amodei-testify-house-ai-hearing-rcna616915",
+   "outlet": "nbcnews.com",
+   "published_at": "2027-01-01T10:15:00Z",
+   "image": "https://media-cldnry.s-nbcnews.com/image/upload/t_fit_1500w/rockcms/2025-02/250206-sam-altman-mn-1605-604b29.jpg",
+   "description": "SpaceX’s Elon Musk, OpenAI’s Sam Altman, Anthropic’s Dario Amodei, Meta’s Mark Zuckerberg and Alphabet’s Sundar Pichai will face House lawmakers Feb. 9.",
+   "topic": "tech",
+   "kind": "original_reporting",
+   "score": 16.23,
+   "newsworthiness": 4,
+   "relevance": 5,
+   "outlet_count": 11,
+   "also_reported_by": [
+    {
+     "outlet": "thestar.com.my",
+     "url": "https://www.thestar.com.my/aseanplus/aseanplus-news/2027/01/01/musk-zuckerberg-altman-and-others-to-face-us-congress-ai-hearing"
+    },
+    {
+     "outlet": "cnbc.com",
+     "url": "https://www.cnbc.com/2026/12/29/house-democrats-ai-hearing-musk-altman-zuckerberg.html"
+    },
+    {
+     "outlet": "pbs.org",
+     "url": "https://www.pbs.org/newshour/nation/top-ai-leaders-are-set-to-testify-before-congress-as-security-fears-grow"
+    },
+    {
+     "outlet": "perthnow.com.au",
+     "url": "https://www.perthnow.com.au/news/politics/ai-leaders-to-face-us-congress-as-safety-fears-grow-c-23352990"
+    },
+    {
+     "outlet": "news24.com",
+     "url": "https://www.news24.com/business/tech/musk-zuckerberg-altman-to-face-ai-hearing-in-us-congress-20261230/"
+    },
+    {
+     "outlet": "axios.com",
+     "url": "https://www.axios.com/2026/12/29/ai-anthropic-amodei-altman-musk-meta-hearing"
+    },
+    {
+     "outlet": "ibtimes.co.in",
+     "url": "https://www.ibtimes.co.in/sundar-pichai-elon-musk-sam-altman-face-us-house-panel-over-ai-rules-909617"
+    },
+    {
+     "outlet": "hurriyetdailynews.com",
+     "url": "https://www.hurriyetdailynews.com/leaders-of-top-ai-companies-to-testify-before-congress-in-february-231181"
+    },
+    {
+     "outlet": "digit.in",
+     "url": "https://www.digit.in/news/general/openai-google-meta-and-anthropic-ceos-to-testify-before-us-congress-amid-ai-safety-concerns-check-details.html"
+    },
+    {
+     "outlet": "tribtoday.com",
+     "url": "https://www.tribtoday.com/news/business/2026/12/leaders-of-top-ai-companies-are-set-to-testify-before-congress-in-february-as-security-fears-grow/"
+    }
+   ]
+  },
+  {
+   "id": "a607184fb9f606d4332384e867a271e1601b6b6e",
+   "title": "Taiwan rejects ‘erroneous remarks’ after Trump calls it part of China",
+   "url": "https://www.aljazeera.com/news/2026/12/28/taiwan-rejects-erroneous-remarks-after-trump-post-calls-it-part-of-china?traffic_source=rss",
+   "outlet": "aljazeera.com",
+   "published_at": "2027-01-01T10:45:00Z",
+   "image": "https://www.aljazeera.com/wp-content/uploads/2026/12/2003-10-17T120000Z_946442326_PBEAHUOMODZ_RTRMADP_3_TAIPEI-1798442560.jpg?resize=1920%2C1440",
+   "description": "Foreign Ministry insists Taiwan's identity is separate to China, emphasising 'made in Taiwan means made in Taiwan.'",
+   "topic": "world",
+   "kind": "original_reporting",
+   "score": 16.2,
+   "newsworthiness": 4,
+   "relevance": 4,
+   "outlet_count": 42,
+   "also_reported_by": [
+    {
+     "outlet": "wknofm.org",
+     "url": "https://www.wknofm.org/2027-01-01/taiwan-pushes-back-against-trumps-comments"
+    },
+    {
+     "outlet": "kazu.org",
+     "url": "https://www.kazu.org/npr-news/2027-01-01/taiwan-pushes-back-against-trumps-comments"
+    },
+    {
+     "outlet": "ksut.org",
+     "url": "https://www.ksut.org/2027-01-01/taiwan-pushes-back-against-trumps-comments"
+    },
+    {
+     "outlet": "pbs.org",
+     "url": "https://www.pbs.org/newshour/world/taiwan-pushes-back-against-trumps-suggestions-the-island-is-part-of-china"
+    },
+    {
+     "outlet": "tert.am",
+     "url": "https://tert.am/en/news/2026/12/30/Taiwan/4295860"
+    },
+    {
+     "outlet": "japantimes.co.jp",
+     "url": "https://www.japantimes.co.jp/news/2026/12/29/asia-pacific/politics/trump-china-taiwan-cuba/"
+    },
+    {
+     "outlet": "nytimes.com",
+     "url": "https://www.nytimes.com/2026/12/29/world/asia/trump-cuba-taiwan-china.html"
+    },
+    {
+     "outlet": "scmp.com",
+     "url": "https://www.scmp.com/news/us/article/3379604/did-chinas-mineral-dominance-play-role-trumps-cuba-strikes"
+    },
+    {
+     "outlet": "nbcnews.com",
+     "url": "https://www.nbcnews.com/world/asia/trump-calls-taiwan-part-china-ai-chips-export-controls-rcna616707"
+    },
+    {
+     "outlet": "reflector.com",
+     "url": "http://www.reflector.com/news/national/taiwan-pushes-back-against-trump-s-repeated-suggestions-the-island-is-part-of-china/article_e3170dcc-7c2d-532f-bcfc-e027f886d38e.html"
+    }
+   ]
+  },
+  {
+   "id": "a58d6757570caa9c748c116d4029893340558aba",
+   "title": "Cuba Has Been Increasing Drone Development, U.S. Spy Agencies Assert",
+   "url": "https://www.nytimes.com/2027/01/01/us/politics/cuba-drones.html",
+   "outlet": "nytimes.com",
+   "published_at": "2027-01-02T03:38:24Z",
+   "image": "https://static01.nyt.com/images/2027/01/01/multimedia/01dc-Cuba-drone-mgfw/01dc-Cuba-drone-mgfw-mediumSquareAt3X.jpg",
+   "description": "In a letter to Congress, U.S. intelligence agencies said Cuba’s efforts to build attack drones could threaten America. Democrats in Congress are skeptical.",
+   "topic": "world",
+   "kind": "original_reporting",
+   "score": 16.19,
+   "newsworthiness": 4,
+   "relevance": 5,
+   "outlet_count": 4,
+   "also_reported_by": [
+    {
+     "outlet": "pbs.org",
+     "url": "https://www.pbs.org/newshour/show/news-wrap-intelligence-agencies-stop-short-of-calling-cuba-threat-imminent"
+    },
+    {
+     "outlet": "npr.org",
+     "url": "https://www.npr.org/sections/the-picture-show/2027/01/01/nx-s1-6098709/cuba-drones-strikes-havana"
+    },
+    {
+     "outlet": "axios.com",
+     "url": "https://www.axios.com/2027/01/01/us-intelligence-chiefs-warn-cubas-drone-capabilities"
+    }
+   ]
+  },
+  {
+   "id": "617995621208d432add69dd8e9e5e258da11b5b2",
+   "title": "Four of Trump’s D.C. construction projects up for vote at unusual New Year’s Eve planning meeting",
+   "url": "https://www.nbcnews.com/politics/trump-administration/national-capital-planning-commission-east-potomac-park-golf-course-rcna617050",
+   "outlet": "nbcnews.com",
+   "published_at": "2027-01-01T11:15:00Z",
+   "image": "https://media-cldnry.s-nbcnews.com/image/upload/t_fit_1500w/rockcms/2026-12/261211-Eisenhower-Executive-Office-vsb-2150-3cfb21.jpg",
+   "description": "The National Capital Planning Commission meeting comes days before the new Congress begins and the political balance of the panel changes.",
+   "topic": "politics",
+   "kind": "original_reporting",
+   "score": 16.17,
+   "newsworthiness": 4,
+   "relevance": 5,
+   "outlet_count": 10,
+   "also_reported_by": [
+    {
+     "outlet": "businessghana.com",
+     "url": "http://www.businessghana.com/site/news/politics/362251/Trump"
+    },
+    {
+     "outlet": "kunm.org",
+     "url": "https://www.kunm.org/npr-news/2027-01-01/planning-commission-advances-trump-projects-in-a-marathon-new-years-eve-meeting"
+    },
+    {
+     "outlet": "npr.org",
+     "url": "https://www.npr.org/2027/01/01/nx-s1-6097410/federal-planning-panel-approves-trumps-d-c-golf-course-plans"
+    },
+    {
+     "outlet": "wutc.org",
+     "url": "https://www.wutc.org/2027-01-01/planning-commission-advances-trump-projects-in-a-marathon-new-years-eve-meeting"
+    },
+    {
+     "outlet": "wwno.org",
+     "url": "https://www.wwno.org/npr-news/2027-01-01/planning-commission-advances-trump-projects-in-a-marathon-new-years-eve-meeting"
+    },
+    {
+     "outlet": "publicradiotulsa.org",
+     "url": "https://www.publicradiotulsa.org/npr-national-news/2027-01-01/planning-commission-advances-trump-projects-in-a-marathon-new-years-eve-meeting"
+    },
+    {
+     "outlet": "wsls.com",
+     "url": "https://www.wsls.com/news/politics/2026/12/31/key-panel-set-to-approve-trumps-washington-projects-days-before-democrats-take-over-congress/"
+    },
+    {
+     "outlet": "news4jax.com",
+     "url": "https://www.news4jax.com/news/politics/2026/12/31/key-panel-set-to-approve-trumps-washington-projects-days-before-democrats-take-over-congress/"
+    },
+    {
+     "outlet": "cbsnews.com",
+     "url": "https://www.cbsnews.com/news/trump-ncpc-lincoln-memorial-dc-golf-course-hearing-new-years-eve/"
+    }
+   ]
+  },
+  {
+   "id": "f712e67b9f040c5bf23d67a97cd291fe4781cc1d",
+   "title": "Israeli attacks kill 20 Palestinians in Gaza, medics and witnesses say",
+   "url": "https://www.bbc.co.uk/news/articles/cmzxx0gyj8k0o?at_medium=RSS&at_campaign=rss",
+   "outlet": "bbc.co.uk",
+   "published_at": "2027-01-02T11:00:00Z",
+   "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/509c/live/02a7fec0-05cf-11f2-8bbd-7fc3ccdec2af.jpg",
+   "description": "There have been near daily attacks since Israeli Prime Minister Gadi Eisenkot took office vowing to end Hamas rule.",
+   "topic": "world",
+   "kind": "original_reporting",
+   "score": 16.0,
+   "newsworthiness": 4,
+   "relevance": 5,
+   "outlet_count": 2,
+   "also_reported_by": [
+    {
+     "outlet": "independent.co.uk",
+     "url": "https://www.independent.co.uk/news/world/middle-east/israeli-strikes-gaza-ceasefire-eisenkot-b3111166.html"
+    }
+   ]
+  },
+  {
+   "id": "b74e94ece765f22dc466957d29879ad294f903ed",
+   "title": "NSA and GCHQ unlock encryption used to protect emails, banking and medical records • $250m-a-year US program works covertly with tech companies to insert weaknesses into products • Security experts say programs 'undermine the fabric of the internet' – Engineering Evil",
+   "url": "https://engineeringevil.com/2013/09/05/nsa-and-gchq-unlock-encryption-used-to-protect-emails-banking-and-medical-records-%E2%80%A2-250m-a-year-us-program-works-covertly-with-tech-companies-to-insert-weaknesses-into-products-%E2%80%A2-sec/",
+   "outlet": "engineeringevil.com",
+   "published_at": "2027-01-02T10:30:00Z",
+   "image": "http://static.guim.co.uk/sys-images/Guardian/About/General/2013/4/3/1365009243195/Computer-screen-data-008.jpg",
+   "description": "US and UK spy agencies defeat privacy and security on the internet James Ball, Julian Borger and Glenn Greenwald The Guardian,   Thursday 5 September 2013 15.00 EDT Through covert partnerships with…",
+   "topic": "tech",
+   "kind": "original_reporting",
+   "score": 15.97,
+   "newsworthiness": 5,
+   "relevance": 5,
+   "outlet_count": 1,
+   "also_reported_by": []
+  },
+  {
+   "id": "9622cf877ddc116473902f508f71b1fe22831011",
+   "title": "Hackers race to weaponize recently discovered iOS vulnerabilities, researchers say",
+   "url": "https://www.japantimes.co.jp/business/2027/01/01/tech/hackers-ios-vulnerabilities/",
+   "outlet": "japantimes.co.jp",
+   "published_at": "2027-01-01T11:15:00Z",
+   "image": "https://www.japantimes.co.jp/japantimes/uploads/images/2027/01/01/582037.JPG",
+   "description": "One exploit could steal web traffic data that might allow hackers to log into a target’s accounts without a password or additional authentication.",
+   "topic": "tech",
+   "kind": "original_reporting",
+   "score": 15.91,
+   "newsworthiness": 4,
+   "relevance": 5,
+   "outlet_count": 7,
+   "also_reported_by": [
+    {
+     "outlet": "cbsnews.com",
+     "url": "https://www.cbsnews.com/news/iphone-vulnerable-hackers-update-ios-27/"
+    },
+    {
+     "outlet": "dailypakistan.com.pk",
+     "url": "https://en.dailypakistan.com.pk/01-Jan-2027/millions-iphones-potentially-exposed-to-cybersecurity-threat-researchers-warn"
+    },
+    {
+     "outlet": "breakingnews.ie",
+     "url": "https://www.breakingnews.ie/world/up-to-350-million-iphones-could-be-vulnerable-to-hacking-researchers-say-1594849425.html"
+    },
+    {
+     "outlet": "rappler.com",
+     "url": "https://www.rappler.com/technology/hackers-race-weaponize-downpour-recently-discovered-ios-vulnerabilities/"
+    },
+    {
+     "outlet": "shafaqna.com",
+     "url": "https://en.shafaqna.com/504216/iphone-security-vulnerabilities/"
+    },
+    {
+     "outlet": "deccanchronicle.com",
+     "url": "https://www.deccanchronicle.com/technology/hackers-race-to-weaponize-recently-discovered-ios-vulnerabilities-researchers-say-2019103"
+    }
+   ]
+  },
+  {
+   "id": "d0209bbf0eb4418a4da2d4914fbefe437213250a",
+   "title": "Planning commission approves Trump's DC golf course project despite public opposition",
+   "url": "https://abcnews.com/Politics/wireStory/planning-commission-approves-trumps-dc-golf-project-despite-139291120",
+   "outlet": "abcnews.com",
+   "published_at": "2027-01-01T11:00:00Z",
+   "image": "https://s.abcnews.com/images/US/wirestory_983b58e2c0804322a55a67d811a949cb_4x3_384.jpg",
+   "description": "The National Capital Planning Commission has approved the plans pushed by President Donald Trump to convert a historic public park and golf courses into a championship-level golf course despite overwhelming public comment opposing the project",
+   "topic": "politics",
+   "kind": "original_reporting",
+   "score": 15.79,
+   "newsworthiness": 4,
+   "relevance": 5,
+   "outlet_count": 6,
+   "also_reported_by": [
+    {
+     "outlet": "nytimes.com",
+     "url": "https://www.nytimes.com/2026/12/31/us/politics/trump-dc-construction-projects-planning-board.html"
+    },
+    {
+     "outlet": "thehill.com",
+     "url": "https://thehill.com/homenews/administration/6311193-ncpc-approves-trump-golf-course-plans/"
+    },
+    {
+     "outlet": "npr.org",
+     "url": "https://www.npr.org/2026/12/31/nx-s1-6097400/trump-dc-golf-course-planning-commission-approval"
+    },
+    {
+     "outlet": "onenewspage.com",
+     "url": "https://www.onenewspage.com/story/federal-planning-board-meets-to-rush-approval-of-trumps-construction-projects-d1934cc7/"
+    },
+    {
+     "outlet": "wtop.com",
+     "url": "https://wtop.com/dc/2027/01/key-panel-set-to-approve-trumps-washington-projects-days-before-democrats-take-over-congress/"
+    }
+   ]
+  },
+  {
+   "id": "51e7d945427aa2d8f79c2d42323911aed6b527d4",
+   "title": "Raúl Castro says Cuba will 'overcome obstacles' as Trump says Castros could leave country",
+   "url": "https://www.bbc.co.uk/news/articles/c6d99l5721g3o?at_medium=RSS&at_campaign=rss",
+   "outlet": "bbc.co.uk",
+   "published_at": "2027-01-01T10:45:00Z",
+   "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/82e9/live/707c5390-05cc-11f2-83aa-1be806eb3ef7.jpg",
+   "description": "President Trump says he expects Castro family \"would be leaving\" Cuba and \"all options\" remain on the table.",
+   "topic": "world",
+   "kind": "original_reporting",
+   "score": 15.79,
+   "newsworthiness": 4,
+   "relevance": 5,
+   "outlet_count": 6,
+   "also_reported_by": [
+    {
+     "outlet": "france24.com",
+     "url": "https://www.france24.com/en/americas/20270101-raul-castro-says-cuba-can-overcome-as-trump-warns-castros-will-leave"
+    },
+    {
+     "outlet": "aawsat.com",
+     "url": "https://english.aawsat.com/world/5359142-raul-castro-says-cuba-can-overcome-all-obstacles-1st-remarks-us-attack"
+    },
+    {
+     "outlet": "dailymail.com",
+     "url": "https://www.dailymail.com/news/article-16405329/Raul-Castro-statement-US-airstrike-Cuba-president-mocks-Trump-radio-US-strike-hit-pots-pans-factory.html"
+    },
+    {
+     "outlet": "euronews.com",
+     "url": "https://www.euronews.com/2027/01/01/raul-castro-says-cuba-can-overcome-all-obstacles-in-first-remarks-since-us-attack"
+    },
+    {
+     "outlet": "timesofmalta.com",
+     "url": "https://timesofmalta.com/article/raul-castro-says-cuba-overcome-obstacles-first-remarks-since-us-att.1139328"
+    }
+   ]
+  },
+  {
+   "id": "675597f9a943b4241fc42903aa557e3feb5178eb",
+   "title": "Trump signs aviation safety bill based on lessons from 2025 midair collision",
+   "url": "https://www.pbs.org/newshour/politics/trump-signs-aviation-safety-bill-based-on-lessons-from-2025-midair-collision",
+   "outlet": "pbs.org",
+   "published_at": "2027-01-02T11:15:00Z",
+   "image": "https://d3i6fh83elv35t.cloudfront.net/static/2026/12/2026-12-15T211008Z_1023151706_RC2I8PAF9PVL_RTRMADP_3_USA-CRASH-WASHINGTONDC-1024x665.jpg",
+   "description": "The Rotorcraft Operations Transparency and Oversight Reform Act will require all civilian and military aircraft flying in crowded airspace around airports to be equipped with systems that help pilots locate nearby aircraft, with one exception.",
+   "topic": "us",
+   "kind": "original_reporting",
+   "score": 15.67,
+   "newsworthiness": 4,
+   "relevance": 4,
+   "outlet_count": 5,
+   "also_reported_by": [
+    {
+     "outlet": "newzealandstar.com",
+     "url": "http://www.newzealandstar.com/news/279536191/new-us-law-requires-aircraft-systems-showing-nearby-planes"
+    },
+    {
+     "outlet": "dw.com",
+     "url": "https://www.dw.com/en/us-trump-signs-aviation-safety-bill-after-deadly-midair-collision/a-80327175?maca=en-rss-en-all-1573-rdf"
+    },
+    {
+     "outlet": "abcnews.com",
+     "url": "https://abcnews.com/Sports/wireStory/trump-signs-aviation-safety-bill-based-lessons-2025-139281984"
+    },
+    {
+     "outlet": "nwaonline.com",
+     "url": "https://www.nwaonline.com/news/2027/jan/01/trump-signs-aviation-safety-bill-spurred-by/"
+    }
+   ]
+  },
+  {
+   "id": "6f5badaae5f58f919a4e43ce20f22afa0ac1fdeb",
+   "title": "Trump says weapons in Cuba could have come from Iran",
+   "url": "https://www.nbcnews.com/video/trump-says-weapons-in-cuba-could-have-come-from-iran-276067909671",
+   "outlet": "nbcnews.com",
+   "published_at": "2027-01-01T10:45:00Z",
+   "image": "https://prodamdnewsencoding.akamaized.net/NBC_News_Digital/f_mo_la_trump_cuba_weapons_iran_261229/1/abs/index.m3u8",
+   "description": "President Trump said that Cuba could have obtained \"very powerful\" weapons from Iran during remarks at the Shield of Americas leaders meeting. This comes after indicating yesterday that Cuba was being armed by other nations.",
+   "topic": "us",
+   "kind": "original_reporting",
+   "score": 15.66,
+   "newsworthiness": 4,
+   "relevance": 5,
+   "outlet_count": 5,
+   "also_reported_by": [
+    {
+     "outlet": "freemalaysiatoday.com",
+     "url": "https://www.freemalaysiatoday.com/category/world/2027/01/01/iran-denies-us-claim-it-provided-military-aid-to-cuba"
+    },
+    {
+     "outlet": "aawsat.com",
+     "url": "https://english.aawsat.com/world/5359160-iran-denies-us-claim-it-provided-military-aid-cuba"
+    },
+    {
+     "outlet": "npr.org",
+     "url": "https://www.npr.org/2026/12/30/nx-s1-6096041/trump-cuba-meeting-latin-american-allies"
+    },
+    {
+     "outlet": "moneycontrol.com",
+     "url": "https://www.moneycontrol.com/world/trump-suggests-iran-may-be-source-of-powerful-cuban-weapons-article-14113576.html"
+    }
+   ]
+  },
+  {
+   "id": "57cc174002e17cf2f5e9f270e5acbc53b1ca7216",
+   "title": "Xi calls on more people in Taiwan to join 'reunification' cause in New Year message",
+   "url": "https://www.pbs.org/newshour/world/xi-calls-on-more-people-in-taiwan-to-join-reunification-cause-in-new-year-message",
+   "outlet": "pbs.org",
+   "published_at": "2027-01-01T11:15:00Z",
+   "image": "https://d3i6fh83elv35t.cloudfront.net/static/2026/12/2026-11-18T022721Z_481490956_RC22QOAKX91X_RTRMADP_3_APEC-SUMMIT-CEO-1024x683.jpg",
+   "description": "Chinese President Xi Jinping did not elaborate on a timeline or his plans for Taiwan, a self-ruled island Beijing claims as its own.",
+   "topic": "world",
+   "kind": "original_reporting",
+   "score": 15.51,
+   "newsworthiness": 4,
+   "relevance": 5,
+   "outlet_count": 4,
+   "also_reported_by": [
+    {
+     "outlet": "manilatimes.net",
+     "url": "https://www.manilatimes.net/2027/01/01/world/taiwans-lai-calls-for-peace-with-china-as-xi-urges-reunification/2499801"
+    },
+    {
+     "outlet": "nbcnews.com",
+     "url": "https://www.nbcnews.com/world/asia/taiwan-lai-calls-peace-china-xi-urges-reunification-rcna617332"
+    },
+    {
+     "outlet": "japantimes.co.jp",
+     "url": "https://www.japantimes.co.jp/news/2027/01/01/asia-pacific/politics/xi-jinping-china-taiwan-new-year/"
+    }
+   ]
+  },
+  {
+   "id": "0edff32c125a4d765656e478be044656e2024cfd",
+   "title": "US measles outbreak claims 23 lives, touches 10,000 cases in 2026",
+   "url": "https://www.2lt.com.au/us-measles-outbreak-claims-23-lives-touches-10000-cases-in-2026/",
+   "outlet": "2lt.com.au",
+   "published_at": "2027-01-01T11:00:00Z",
+   "image": "https://www.2lt.com.au/wp-content/uploads/2027/01/6-Measles-vaccine-630x420.jpg",
+   "description": "ATLANTA, Georgia: The United States is facing its worst measles outbreak in a generation, with nearly 10,000 confirmed cases reported this year. Health experts warn that the spread of the highly contagious disease is largely driven by falling vaccination rates, and the actual number of infections could be much higher. According to figures released by …",
+   "topic": "health",
+   "kind": "wire_copy",
+   "score": 15.5,
+   "newsworthiness": 5,
+   "relevance": 5,
+   "outlet_count": 2,
+   "also_reported_by": [
+    {
+     "outlet": "baltimorestar.com",
+     "url": "http://www.baltimorestar.com/news/279534106/falling-vaccination-rates-fuel-measles-spread-in-us"
+    }
+   ]
+  },
+  {
+   "id": "f90a2811520f8677ad79a00d2da6cc2634f907f4",
+   "title": "Trump touts \"extremely good talks\" with Cuba, says Rubio in touch with regime",
+   "url": "https://www.cbsnews.com/video/trump-touts-extremely-good-talks-with-cuba-says-rubio-in-touch-with-government/",
+   "outlet": "cbsnews.com",
+   "published_at": "2027-01-01T11:00:00Z",
+   "image": "https://assets2.cbsnewsstatic.com/hub/i/r/2026/12/30/1ff27161-0a9a-48d7-afd6-45c220990ff5/thumbnail/1200x630/20a5654ebace8005dcad28147d4f3007/cbsn-fusion-trump-touts-extremely-good-talks-with-cuba-says-rubio-in-touch-with-government-thumbnail.jpg",
+   "description": "President Trump touted \"extremely good talks\" with Cuba after conducting targeted strikes on the island. Mr. Trump also said Secretary of State Marco Rubio has been in touch with the Cubans on an \"hourly basis.\" CBS News' Ed O'Keefe and Cristian Benavides have more.",
+   "topic": "world",
+   "kind": "original_reporting",
+   "score": 15.5,
+   "newsworthiness": 4,
+   "relevance": 5,
+   "outlet_count": 4,
+   "also_reported_by": [
+    {
+     "outlet": "foreignpolicyjournal.com",
+     "url": "https://www.foreignpolicyjournal.com/2027/01/01/trump-warns-cuba-strike-is-not-over-as-havana-waits-for-washingtons-next-move/"
+    },
+    {
+     "outlet": "aljazeera.com",
+     "url": "https://www.aljazeera.com/news/2027/1/1/cuba-ready-for-serious-us-talks-after-attack-what-do-havana-trump-want?traffic_source=rss"
+    },
+    {
+     "outlet": "france24.com",
+     "url": "https://www.france24.com/en/video/20261230-trump-hails-extremely-good-talks-with-cuba-at-mar-a-lago-dinner"
+    }
+   ]
+  },
+  {
+   "id": "01b87e92cb124c9877f508bc79a60df06a27108d",
+   "title": "Chief Justice Warns of ‘Inappropriate Political Influence’ Over Supreme Court",
+   "url": "https://www.nytimes.com/2026/12/31/us/politics/chief-justice-roberts-supreme-court.html",
+   "outlet": "nytimes.com",
+   "published_at": "2027-01-01T01:20:39Z",
+   "image": "https://static01.nyt.com/images/2026/12/31/multimedia/31dc-scotus-mktv/31dc-scotus-mktv-mediumSquareAt3X.jpg",
+   "description": "In his annual year-end report, Chief Justice Roberts drew on history to insist that the judiciary deserves respect from the other branches.",
+   "topic": "politics",
+   "kind": "original_reporting",
+   "score": 15.5,
+   "newsworthiness": 4,
+   "relevance": 5,
+   "outlet_count": 4,
+   "also_reported_by": [
+    {
+     "outlet": "thehill.com",
+     "url": "https://thehill.com/regulation/court-battles/6310444-john-roberts-supreme-court-2026-report/"
+    },
+    {
+     "outlet": "nbcnews.com",
+     "url": "https://www.nbcnews.com/politics/supreme-court/chief-justice-john-roberts-calls-mutual-respect-divided-washington-rcna617257"
+    },
+    {
+     "outlet": "abcnews.com",
+     "url": "https://abcnews.com/Politics/chief-justice-urges-mutual-respect-close-collaboration-democrats/story?id=139289414"
+    }
+   ]
+  },
+  {
+   "id": "8fce7691b5d11c7ef907cab88a4dedab6119bb21",
+   "title": "Saudi Arabia condemns '⁠irresponsible' Iran strikes",
+   "url": "https://www.bordermail.com.au/story/9416348/saudi-arabia-condemns-irresponsible-iran-strikes/",
+   "outlet": "bordermail.com.au",
+   "published_at": "2027-01-02T11:00:00Z",
+   "image": "https://www.bordermail.com.au/images/transform/v1/crop/frm/silverstone-feed-data/75e27ff2-602b-4765-b5ef-85cb3ea73ac7.jpg/r0_90_800_510_w1200_h630_fmax.jpg",
+   "description": "Iran has launched retaliatory strikes at a US base in Saudi Arabia, angering Riyadh after the crown prince...",
+   "topic": "world",
+   "kind": "original_reporting",
+   "score": 15.5,
+   "newsworthiness": 4,
+   "relevance": 5,
+   "outlet_count": 8,
+   "also_reported_by": [
+    {
+     "outlet": "sana.sy",
+     "url": "https://sana.sy/en/politics/2373155/"
+    },
+    {
+     "outlet": "nytimes.com",
+     "url": "https://www.nytimes.com/live/2027/01/01/world/iran-war-trump-strikes/kuwait-says-it-is-intercepting-missile-attacks-from-iran"
+    },
+    {
+     "outlet": "maitlandmercury.com.au",
+     "url": "https://www.maitlandmercury.com.au/story/9416348/saudi-arabia-condemns-irresponsible-iran-strikes/"
+    },
+    {
+     "outlet": "standard.net.au",
+     "url": "https://www.standard.net.au/story/9416348/saudi-arabia-condemns-irresponsible-iran-strikes/"
+    },
+    {
+     "outlet": "perthnow.com.au",
+     "url": "https://www.perthnow.com.au/news/conflict/saudi-arabia-condemns-irresponsible-iran-strikes-c-23361080"
+    },
+    {
+     "outlet": "canberratimes.com.au",
+     "url": "https://www.canberratimes.com.au/story/9416348/saudi-arabia-condemns-irresponsible-iran-strikes/"
+    },
+    {
+     "outlet": "centralwesterndaily.com.au",
+     "url": "https://www.centralwesterndaily.com.au/story/9416348/saudi-arabia-condemns-irresponsible-iran-strikes/"
+    }
+   ]
+  },
+  {
+   "id": "08d3cc6c3206ab2e2a4625bfd96fc59698531b96",
+   "title": "The growing problem of fabricated scientific research",
+   "url": "https://www.pbs.org/newshour/show/the-growing-problem-of-fabricated-scientific-research",
+   "outlet": "pbs.org",
+   "published_at": "2026-12-31T23:40:11Z",
+   "image": "https://d3i6fh83elv35t.cloudfront.net/static/2026/12/study-1024x683.jpg",
+   "description": "In 2026, thousands of scientific papers were pulled after investigations found fabricated data. A report from the National Academies of Sciences noted that, according to one analysis, approximately 6% of publications are likely fake, and 15% have “suspicious origins.” William Brangham spoke with Brian Nosek, a University of Virginia professor and executive director of the Center for Open Science.",
+   "topic": "science",
+   "kind": "original_reporting",
+   "score": 14.5,
+   "newsworthiness": 4,
+   "relevance": 5,
+   "outlet_count": 1,
+   "also_reported_by": []
+  },
+  {
+   "id": "ff9e451a122cc0a25c16f5f4575c911e6c793dac",
+   "title": "Notable works that entered the public domain in 2027",
+   "url": "https://www.cbsnews.com/video/notable-works-enter-public-domain-2027/",
+   "outlet": "cbsnews.com",
+   "published_at": "2027-01-02T09:30:00Z",
+   "image": "https://assets3.cbsnewsstatic.com/hub/i/r/2026/12/30/f1a915be-c70b-4109-bd42-a0b649559d41/thumbnail/1200x630/407648f1683d96010605476eb7f3062d/thumb-public-domain-no-bug-main.jpg",
+   "description": "A new batch of creative works entered the U.S. public domain on Jan. 1, 2027. Errol Barnett explains the history of the public domain and breaks down some of the most notable pieces of art, music and literature now freely available for the public to remix and use.",
+   "topic": "arts",
+   "kind": "original_reporting",
+   "score": 14.43,
+   "newsworthiness": 3,
+   "relevance": 5,
+   "outlet_count": 4,
+   "also_reported_by": [
+    {
+     "outlet": "artnews.com",
+     "url": "https://www.artnews.com/list/art-news/news/public-domain-2027-artworks-1234812374/"
+    },
+    {
+     "outlet": "theverge.com",
+     "url": "https://www.theverge.com/policy/1063572/public-domain-2027-dracula-frankenstein"
+    },
+    {
+     "outlet": "flipso.com",
+     "url": "https://flipso.com/p/i7et9dpiz"
+    }
+   ]
+  },
+  {
+   "id": "111d6306b1987ed39154a51b1f26d17fb8e8bf13",
+   "title": "Louie Pérez, Los Lobos co-founder, dies at age 73",
+   "url": "https://www.nbcnews.com/news/us-news/louie-perez-los-lobos-co-founder-dies-age-73-rcna617329",
+   "outlet": "nbcnews.com",
+   "published_at": "2027-01-01T11:15:00Z",
+   "image": "https://media-cldnry.s-nbcnews.com/image/upload/t_fit_1500w/rockcms/2027-01/AP26115271165001-3e1762.jpg",
+   "description": "Pérez helped build the East L.A. band that soaked its Mexican American sound in rockabilly, punk, and country. The band won four Grammy Awards.",
+   "topic": "arts",
+   "kind": "original_reporting",
+   "score": 13.3,
+   "newsworthiness": 3,
+   "relevance": 4,
+   "outlet_count": 12,
+   "also_reported_by": [
+    {
+     "outlet": "lbc.co.uk",
+     "url": "https://www.lbc.co.uk/article/los-lobos-louie-perez-dies-5HjdqBW_2/"
+    },
+    {
+     "outlet": "wvtm13.com",
+     "url": "https://www.wvtm13.com/article/louie-perez-los-lobos-dies-at-73/74826095"
+    },
+    {
+     "outlet": "mirror.co.uk",
+     "url": "https://www.mirror.co.uk/3am/louie-perez-dead-la-bamba-38029212"
+    },
+    {
+     "outlet": "wyff4.com",
+     "url": "https://www.wyff4.com/article/louie-perez-los-lobos-dies-at-73/74826095"
+    },
+    {
+     "outlet": "wtae.com",
+     "url": "https://www.wtae.com/article/louie-perez-los-lobos-dies-at-73/74826095"
+    },
+    {
+     "outlet": "koco.com",
+     "url": "https://www.koco.com/article/louie-perez-los-lobos-dies-at-73/74826095"
+    },
+    {
+     "outlet": "kmbc.com",
+     "url": "https://www.kmbc.com/article/louie-perez-los-lobos-dies-at-73/74826095"
+    },
+    {
+     "outlet": "wlky.com",
+     "url": "https://www.wlky.com/article/louie-perez-los-lobos-dies-at-73/74826095"
+    },
+    {
+     "outlet": "thenews.com.pk",
+     "url": "https://www.thenews.com.pk/latest/1429865-los-lobos-primary-lyricist-louie-perez-breathes-his-last-at-73"
+    },
+    {
+     "outlet": "wcvb.com",
+     "url": "https://www.wcvb.com/article/louie-perez-los-lobos-dies-at-73/74826095"
+    }
+   ]
+  },
+  {
+   "id": "b90da38f091bb7b11e31ccb6a6109edca6587372",
+   "title": "Van Gogh’s ‘Starry Night’ at MoMA Splashed with Paint in Protest Against US Support of Israel",
+   "url": "https://www.artnews.com/art-news/news/van-gogh-starry-night-moma-splashed-paint-protest-1234812442/",
+   "outlet": "artnews.com",
+   "published_at": "2027-01-02T01:31:34Z",
+   "image": "https://www.artnews.com/wp-content/uploads/2027/01/GettyImages-2150340435.jpg?w=1024",
+   "description": "Vincent van Gogh's 'Starry Night' at MoMA was splashed with paint in an apparent protest against the US's support of Israel.",
+   "topic": "arts",
+   "kind": "original_reporting",
+   "score": 13.1,
+   "newsworthiness": 3,
+   "relevance": 5,
+   "outlet_count": 1,
+   "also_reported_by": []
+  },
+  {
+   "id": "fad64511b3e03956227c1d5f11ccf7f3d023338b",
+   "title": "Exotic quantum vortexes can be modeled with soap bubbles",
+   "url": "https://arstechnica.com/science/2027/01/exotic-quantum-vortexes-can-be-modeled-with-soap-bubbles/",
+   "outlet": "arstechnica.com",
+   "published_at": "2027-01-01T19:01:50Z",
+   "image": "https://cdn.arstechnica.net/wp-content/uploads/2026/12/GettyImages-1287697251-1152x648.jpg",
+   "description": "Math describing a soap solution flowing past an obstacle matches quantum behavior.",
+   "topic": "science",
+   "kind": "original_reporting",
+   "score": 12.83,
+   "newsworthiness": 3,
+   "relevance": 5,
+   "outlet_count": 1,
+   "also_reported_by": []
+  },
+  {
+   "id": "c963a1607a6f1a902621e53619aa44eac0ea99b9",
+   "title": "Bacterial debris can reset cells' internal clocks",
+   "url": "https://arstechnica.com/science/2027/01/bacterial-debris-can-reset-cells-internal-clocks/",
+   "outlet": "arstechnica.com",
+   "published_at": "2027-01-01T17:01:02Z",
+   "image": "https://cdn.arstechnica.net/wp-content/uploads/2026/12/GettyImages-2189065780-1152x648.jpg",
+   "description": "Different cells respond differently, and we don't know what mediates the effect.",
+   "topic": "science",
+   "kind": "original_reporting",
+   "score": 12.75,
+   "newsworthiness": 3,
+   "relevance": 5,
+   "outlet_count": 1,
+   "also_reported_by": []
+  },
+  {
+   "id": "9ea9f280dbfb7785c02c3cdb24a4dc3ade7c320f",
+   "title": "Wildcats breed in England for first time in a century",
+   "url": "https://www.bbc.co.uk/news/articles/cmx22y85enewo?at_medium=RSS&at_campaign=rss",
+   "outlet": "bbc.co.uk",
+   "published_at": "2027-01-01T10:45:00Z",
+   "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/fd09/live/092ecb80-030b-11ef-9925-2d623391649b.png",
+   "description": "The critically endangered species has been spotted after being released in Somerset in 2025.",
+   "topic": "science",
+   "kind": "original_reporting",
+   "score": 11.66,
+   "newsworthiness": 3,
+   "relevance": 3,
+   "outlet_count": 5,
+   "also_reported_by": [
+    {
+     "outlet": "watoday.com.au",
+     "url": "https://www.watoday.com.au/world/europe/wildcats-breed-in-english-countryside-for-first-time-since-19th-century-20270101-p61plf.html"
+    },
+    {
+     "outlet": "smh.com.au",
+     "url": "https://www.smh.com.au/world/europe/wildcats-breed-in-english-countryside-for-first-time-since-19th-century-20270101-p61plf.html"
+    },
+    {
+     "outlet": "brisbanetimes.com.au",
+     "url": "https://www.brisbanetimes.com.au/world/europe/wildcats-breed-in-english-countryside-for-first-time-since-19th-century-20270101-p61plf.html"
+    },
+    {
+     "outlet": "theage.com.au",
+     "url": "https://www.theage.com.au/world/europe/wildcats-breed-in-english-countryside-for-first-time-since-19th-century-20270101-p61plf.html"
+    }
+   ]
+  }
+ ]
+}
